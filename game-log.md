@@ -1,3 +1,11 @@
+### 2026-11-30 - Werewolf: Hotfix Restore Session Saat Ctrl+R (Hapus Sisa ipKey & Sync Parent URL)
+- **Folder Game:** public/games/werewolf
+- **Deskripsi:** Memperbaiki bug ReferenceError: ipKey is not defined pada estoreSessionOnLoad() di online-supabase.js yang menyebabkan pemulihan sesi gagal secara diam-diam saat halaman di-refresh (Ctrl+R), serta menyinkronkan parameter URL ?room=...&pid=... ke window.parent (jika dimainkan di dalam iframe /play/werewolf).
+- **Fitur Utama:**
+  - [x] Fix ReferenceError: ipKey pada estoreSessionOnLoad()
+  - [x] Sinkronisasi Parameter ?room=&pid= ke Parent Frame
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-11-30 - Werewolf: Per-Tab Session (sessionStorage + URL Param) & Penghapusan IP Lock
 - **Folder Game:** public/games/werewolf
 - **Deskripsi:** Mengubah manajemen sesi online Werewolf di online-supabase.js dari localStorage + IP publik (pi.ipify.org) menjadi kombinasi sessionStorage per-tab dan URL parameter (?room=...&pid=...). Perubahan ini memungkinkan pemain membuka banyak tab Chrome sekaligus untuk testing maupun mabar dalam 1 jaringan WiFi tanpa bentrok *auto-rejoin* IP, sekaligus tetap mempertahankan sesi saat tab di-refresh atau dibuka kembali (Ctrl+Shift+T).

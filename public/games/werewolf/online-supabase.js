@@ -68,17 +68,23 @@
   let isLeavingRoom = false;
 
   function updateSessionUrlParams(roomCode, playerId) {
-    try {
-      const url = new URL(window.location.href);
-      if (roomCode && playerId) {
-        url.searchParams.set('room', roomCode);
-        url.searchParams.set('pid', playerId);
-      } else {
-        url.searchParams.delete('room');
-        url.searchParams.delete('pid');
-      }
-      window.history.replaceState(null, '', url.pathname + url.search + url.hash);
-    } catch {}
+    const applyParams = (win) => {
+      try {
+        const url = new URL(win.location.href);
+        if (roomCode && playerId) {
+          url.searchParams.set('room', roomCode);
+          url.searchParams.set('pid', playerId);
+        } else {
+          url.searchParams.delete('room');
+          url.searchParams.delete('pid');
+        }
+        win.history.replaceState(null, '', url.pathname + url.search + url.hash);
+      } catch {}
+    };
+    applyParams(window);
+    if (window.parent && window.parent !== window) {
+      applyParams(window.parent);
+    }
   }
 
   function saveSessionCache(roomCode, playerId, playerName) {
@@ -103,14 +109,22 @@
 
   async function restoreSessionOnLoad() {
     let session = null;
-    try {
-      const params = new URLSearchParams(window.location.search);
-      const urlRoom = params.get('room');
-      const urlPid = params.get('pid');
-      if (urlRoom && urlPid) {
-        session = { room_code: urlRoom.trim(), player_id: urlPid.trim() };
-      }
-    } catch {}
+    const readParamsFromWin = (win) => {
+      try {
+        const params = new URLSearchParams(win.location.search);
+        const urlRoom = params.get('room');
+        const urlPid = params.get('pid');
+        if (urlRoom && urlPid) {
+          return { room_code: urlRoom.trim(), player_id: urlPid.trim() };
+        }
+      } catch {}
+      return null;
+    };
+
+    session = readParamsFromWin(window);
+    if (!session && window.parent && window.parent !== window) {
+      session = readParamsFromWin(window.parent);
+    }
 
     if (!session) {
       try {
@@ -149,8 +163,7 @@
       myPlayerName = matched.name;
       currentRoomCode = room.room_code;
       isHost = Boolean(matched.is_host);
-      saveSessionCache(room.room_code, myPlayerId, myPlayerName);
-      saveSessionCache(currentRoomCode, myPlayerId, myPlayerName, ipKey);
+      saveSessionCache(currentRoomCode, myPlayerId, myPlayerName);
 
       subscribeToRoom(currentRoomCode);
       handleRoomStateSync(room);
