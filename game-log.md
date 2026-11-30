@@ -1,3 +1,12 @@
+### 2026-11-30 - Werewolf: Per-Tab Session (sessionStorage + URL Param) & Penghapusan IP Lock
+- **Folder Game:** public/games/werewolf
+- **Deskripsi:** Mengubah manajemen sesi online Werewolf di online-supabase.js dari localStorage + IP publik (pi.ipify.org) menjadi kombinasi sessionStorage per-tab dan URL parameter (?room=...&pid=...). Perubahan ini memungkinkan pemain membuka banyak tab Chrome sekaligus untuk testing maupun mabar dalam 1 jaringan WiFi tanpa bentrok *auto-rejoin* IP, sekaligus tetap mempertahankan sesi saat tab di-refresh atau dibuka kembali (Ctrl+Shift+T).
+- **Fitur Utama:**
+  - [x] Isolasi Sesi Per-Tab via sessionStorage + URL Param ?room=&pid=
+  - [x] Tahan Refresh & Reopen Tab tanpa Kehilangan Sesi
+  - [x] Bebas Bentrok Multi-Tab & 1 Jaringan WiFi (Tanpa Lookup pi.ipify.org)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-11-28 - [DELETED] Lembah Bromo: Hang Glider
 - **Folder Game:** public/games/lembah-bromo (DIHAPUS)
 - **Deskripsi:** Game lembah-bromo telah dihapus dari direktori public/games/lembah-bromo/, registrasi katalog di src/lib/games-data.ts, serta output statis out/ atas permintaan pengguna.

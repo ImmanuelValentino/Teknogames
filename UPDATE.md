@@ -138,6 +138,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Preview `.webp` Menyeluruh:** Mengubah `thumbnailUrl` di `games-data.ts` dan sumber gambar di `GameHero.tsx` ke `.webp` (`/games/images/games/<slug>.webp` dengan fallback `.png`).
 - **Pengurangan Beban Blur GPU:** Mengganti `blur-[120px]` di `GameHero.tsx` dengan `radial-gradient` CSS dan menghapus `backdrop-blur` berlapis pada kartu Hero.
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-24
 
 ### Fixed (React Hydration Mismatch pada Head & Hero Game Order)
@@ -145,6 +150,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **AdSense Script (`layout.tsx`):** Memindahkan loader AdSense ke `next/script` dengan `strategy="afterInteractive"` agar injeksi skrip Google (`show_ads_impl`) tidak menggeser DOM `<head>` sebelum React hydration selesai.
 - **Urutan Game (`page.tsx`):** Memindahkan pembacaan `getCachedGameOrder()` dari initializer `useState` ke dalam `useEffect` agar render awal server dan client selalu konsisten.
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-30
 ### Fixed (Landing Page Tracker URL Normalization)
 - **Normalisasi Path Landing Page ([src/app/layout.tsx](src/app/layout.tsx)):**
@@ -155,6 +165,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 - **Auto Ads Only Mode:** Menyembunyikan placeholder `GoogleAdSlot` dan bar `AdBottomAnchor` saat `NEXT_PUBLIC_ADSENSE_CLIENT_ID` atau `adSlot` belum diisi, sehingga tampilan tetap bersih sambil mengandalkan Google AdSense Auto Ads dari `layout.tsx`.
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-30
 ### Fixed (Landing Page Tracker URL Normalization)
 - **Normalisasi Path Landing Page ([src/app/layout.tsx](src/app/layout.tsx)):**
@@ -171,6 +186,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Code-Splitting Komponen Sekunder:** Menggunakan `next/dynamic` untuk `AdBottomAnchor`, `AdSkyscraper`, `AdCompanion`, `AdNativeTile`, dan `GoogleAdSlot`.
 - **Optimasi Iframe & Gambar:** Menambahkan `loading="lazy"` pada `<iframe>` di `GameFrame.tsx`, `fetchPriority="high"` + `decoding="async"` pada gambar hero di `GameHero.tsx`, serta memprioritaskan `.webp` sebelum `.png` di `GameCard.tsx`.
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-30
 ### Fixed (Landing Page Tracker URL Normalization)
 - **Normalisasi Path Landing Page ([src/app/layout.tsx](src/app/layout.tsx)):**
@@ -202,6 +222,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 1. Menyesuaikan warna notifikasi perolehan skor/poin saat menang atau kalah permainan agar lebih mudah terlihat.
 2. Memindahkan posisi tombol tutup (X) pada banner Google AdSense ke sisi kanan di dalam area banner iklan.
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-30
 ### Fixed (Landing Page Tracker URL Normalization)
 - **Normalisasi Path Landing Page ([src/app/layout.tsx](src/app/layout.tsx)):**
@@ -236,6 +261,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **About Portal card:** Matched its dark background to the Papan Skor Saya rank card (`#292a31`).
 - **Files:** [globals.css](src/app/globals.css), [page.tsx](src/app/page.tsx), [AdBottomAnchor.tsx](src/components/ads/AdBottomAnchor.tsx), [GameCard.tsx](src/components/game/GameCard.tsx), [GameFrame.tsx](src/components/game/GameFrame.tsx), [GameGrid.tsx](src/components/game/GameGrid.tsx), [GameHero.tsx](src/components/game/GameHero.tsx), [Footer.tsx](src/components/layout/Footer.tsx), [LayoutWrapper.tsx](src/components/layout/LayoutWrapper.tsx), [Navbar.tsx](src/components/layout/Navbar.tsx)
 
+## [3.15.6] - 2026-11-30
+### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
+- **Manajemen Sesi Multi-Tab ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menghapus pengecekan IP publik (pi.ipify.org) dan *auto-rejoin* berbasis IP di joinRoom agar banyak tab Chrome dan pemain di 1 jaringan WiFi yang sama tidak saling menimpa.
+  - Menyimpan sesi per-tab menggunakan sessionStorage serta menyinkronkan ?room=...&pid=... di URL via history.replaceState agar sesi tetap bertahan saat *refresh* maupun *reopen closed tab*.
 ## [3.15.5] - 2026-11-30
 ### Fixed (Landing Page Tracker URL Normalization)
 - **Normalisasi Path Landing Page ([src/app/layout.tsx](src/app/layout.tsx)):**

@@ -67,84 +67,62 @@
   let roleAdjustDebounceTimer = null;
   let isLeavingRoom = false;
 
-  function getOrCreateDeviceId() {
+  function updateSessionUrlParams(roomCode, playerId) {
     try {
-      let devId = localStorage.getItem(DEVICE_ID_KEY);
-      if (!devId) {
-        devId = 'dev_' + Math.random().toString(36).substring(2, 10) + Date.now().toString(36);
-        localStorage.setItem(DEVICE_ID_KEY, devId);
+      const url = new URL(window.location.href);
+      if (roomCode && playerId) {
+        url.searchParams.set('room', roomCode);
+        url.searchParams.set('pid', playerId);
+      } else {
+        url.searchParams.delete('room');
+        url.searchParams.delete('pid');
       }
-      return devId;
-    } catch {
-      return 'dev_' + Math.random().toString(36).substring(2, 10);
-    }
+      window.history.replaceState(null, '', url.pathname + url.search + url.hash);
+    } catch {}
   }
 
-  async function getClientIdentityKey() {
-    const fallbackId = getOrCreateDeviceId();
+  function saveSessionCache(roomCode, playerId, playerName) {
     try {
-      const rawCache = localStorage.getItem(IP_CACHE_KEY);
-      if (rawCache) {
-        const parsed = JSON.parse(rawCache);
-        if (parsed && parsed.ip && Date.now() - (parsed.ts || 0) < 24 * 60 * 60 * 1000) {
-          return `ip_${parsed.ip}`;
-        }
-      }
-    } catch {
-      // ignore storage error
-    }
-
-    try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), 1800);
-      const res = await fetch('https://api.ipify.org?format=json', { signal: controller.signal });
-      clearTimeout(timer);
-      if (res.ok) {
-        const data = await res.json();
-        if (data && data.ip) {
-          try {
-            localStorage.setItem(IP_CACHE_KEY, JSON.stringify({ ip: data.ip, ts: Date.now() }));
-          } catch {}
-          return `ip_${data.ip}`;
-        }
-      }
-    } catch {
-      // Network/CORS blocked: fallback to persistent device ID
-    }
-    return fallbackId;
-  }
-
-  function saveSessionCache(roomCode, playerId, playerName, ipKey) {
-    try {
-      localStorage.setItem(SESSION_CACHE_KEY, JSON.stringify({
+      sessionStorage.setItem(SESSION_CACHE_KEY, JSON.stringify({
         room_code: roomCode,
         player_id: playerId,
         player_name: playerName,
-        ip_key: ipKey,
         saved_at: Date.now()
       }));
     } catch {}
+    updateSessionUrlParams(roomCode, playerId);
   }
 
   function clearSessionCache() {
     try {
+      sessionStorage.removeItem(SESSION_CACHE_KEY);
       localStorage.removeItem(SESSION_CACHE_KEY);
     } catch {}
+    updateSessionUrlParams(null, null);
   }
 
   async function restoreSessionOnLoad() {
     let session = null;
     try {
-      const raw = localStorage.getItem(SESSION_CACHE_KEY);
-      if (raw) session = JSON.parse(raw);
+      const params = new URLSearchParams(window.location.search);
+      const urlRoom = params.get('room');
+      const urlPid = params.get('pid');
+      if (urlRoom && urlPid) {
+        session = { room_code: urlRoom.trim(), player_id: urlPid.trim() };
+      }
     } catch {}
+
+    if (!session) {
+      try {
+        const raw = sessionStorage.getItem(SESSION_CACHE_KEY);
+        if (raw) session = JSON.parse(raw);
+      } catch {}
+    }
 
     if (!session || !session.room_code || !session.player_id) return false;
 
     const client = initClient();
     if (!client) return false;
-
-    const ipKey = session.ip_key || await getClientIdentityKey();
 
     try {
       // 1x SELECT saat restore session
@@ -160,9 +138,7 @@
       }
 
       const players = room.game_state.players || [];
-      const matched = players.find(
-        p => p.id === session.player_id || (ipKey && p.player_ip === ipKey)
-      );
+      const matched = players.find(p => p.id === session.player_id);
 
       if (!matched) {
         clearSessionCache();
@@ -173,6 +149,7 @@
       myPlayerName = matched.name;
       currentRoomCode = room.room_code;
       isHost = Boolean(matched.is_host);
+      saveSessionCache(room.room_code, myPlayerId, myPlayerName);
       saveSessionCache(currentRoomCode, myPlayerId, myPlayerName, ipKey);
 
       subscribeToRoom(currentRoomCode);
@@ -232,7 +209,6 @@
     }
 
     hostName = hostName.trim() || 'Host';
-    const ipKey = await getClientIdentityKey();
     myPlayerId = generateUUID();
     myPlayerName = hostName;
     isHost = true;
@@ -274,7 +250,6 @@
         {
           id: myPlayerId,
           name: hostName,
-          player_ip: ipKey,
           is_host: true,
           alive: true,
           role: null,
@@ -316,7 +291,7 @@
     }
 
     currentRoomData = insertedRoom || { room_code: code, status: 'lobby', game_state: initialGameState };
-    saveSessionCache(code, myPlayerId, hostName, ipKey);
+    saveSessionCache(code, myPlayerId, hostName);
     subscribeToRoom(code);
     handleRoomStateSync(currentRoomData);
   }
@@ -356,22 +331,6 @@
     }
 
     const gameState = room.game_state;
-    const ipKey = await getClientIdentityKey();
-
-    // Auto-rejoin jika IP sama dengan pemain yang sudah ada di lobi
-    const existingByIp = gameState.players.find(p => p.player_ip && p.player_ip === ipKey);
-    if (existingByIp) {
-      myPlayerId = existingByIp.id;
-      myPlayerName = existingByIp.name;
-      isHost = Boolean(existingByIp.is_host);
-      currentRoomCode = roomCode;
-      currentRoomData = room;
-      saveSessionCache(roomCode, myPlayerId, myPlayerName, ipKey);
-      subscribeToRoom(roomCode);
-      handleRoomStateSync(room);
-      return;
-    }
-
     const maxPlayers = getMaxPlayers(gameState);
     if (gameState.players.length >= maxPlayers) {
       alert(t('room_full', { max: maxPlayers }));
@@ -386,7 +345,6 @@
     gameState.players.push({
       id: myPlayerId,
       name: playerName,
-      player_ip: ipKey,
       is_host: false,
       alive: true,
       role: null,
@@ -410,7 +368,7 @@
       .single();
 
     currentRoomData = updatedRoom || { ...room, game_state: gameState };
-    saveSessionCache(roomCode, myPlayerId, myPlayerName, ipKey);
+    saveSessionCache(roomCode, myPlayerId, myPlayerName);
     subscribeToRoom(roomCode);
     handleRoomStateSync(currentRoomData);
   }
