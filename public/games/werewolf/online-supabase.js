@@ -628,13 +628,39 @@
       .subscribe();
   }
 
+  function showOnlineNotice(message) {
+    const modal = document.getElementById('onlineNoticeModal');
+    const msgEl = document.getElementById('onlineNoticeText');
+    const btnClose = document.getElementById('btnCloseOnlineNotice');
+    if (!modal || !msgEl) return;
+    msgEl.textContent = message;
+    modal.classList.remove('hidden');
+    modal.style.display = 'flex';
+    const closeFn = () => {
+      modal.classList.add('hidden');
+      modal.style.display = 'none';
+    };
+    if (btnClose) btnClose.onclick = closeFn;
+    modal.onclick = (e) => {
+      if (e.target === modal) closeFn();
+    };
+  }
+
   function handleRoomStateSync(roomRecord) {
     currentRoomData = roomRecord;
     const state = roomRecord.game_state;
     const status = roomRecord.status;
 
-    // Sinkronisasi status Host
+    // Sinkronisasi status Host & deteksi jika pemain di-kick
     const me = state.players.find(p => p.id === myPlayerId);
+    if (!me && myPlayerId && currentRoomCode === roomRecord.room_code) {
+      const wasKicked = Array.isArray(state.kicked_ids) && state.kicked_ids.includes(myPlayerId);
+      leaveRoom(false);
+      if (wasKicked) {
+        showOnlineNotice(t('kicked_by_host'));
+      }
+      return;
+    }
     if (me) {
       isHost = Boolean(me.is_host);
     }
@@ -677,6 +703,7 @@
 
     state.players.forEach(p => {
       const isMe = (p.id === myPlayerId);
+      const canKick = isHost && !p.is_host && !isMe;
       const row = document.createElement('div');
       row.className = 'roster-item' + (isMe ? ' is-me' : '');
       row.innerHTML = `
@@ -684,10 +711,22 @@
           ${p.is_host ? `<span class="roster-host-icon">${window.WerewolfIcons.get('crown')}</span>` : ''}
           <span class="roster-name">${p.name} ${isMe ? t('you_tag') : ''}</span>
         </div>
-        <span class="roster-status-badge ${p.ready ? 'ready' : ''}">
-          ${p.is_host ? t('badge_host') : (p.ready ? t('badge_ready') : t('badge_waiting'))}
-        </span>
+        <div style="display:flex; align-items:center; gap:6px;">
+          <span class="roster-status-badge ${p.ready ? 'ready' : ''}">
+            ${p.is_host ? t('badge_host') : (p.ready ? t('badge_ready') : t('badge_waiting'))}
+          </span>
+          ${canKick ? `<button type="button" class="btn-kick-player" title="${t('kick_player_btn')}" aria-label="${t('kick_player_btn')}">${window.WerewolfIcons.get('cross')}</button>` : ''}
+        </div>
       `;
+      if (canKick) {
+        const kickBtn = row.querySelector('.btn-kick-player');
+        if (kickBtn) {
+          kickBtn.onclick = () => {
+            window.WerewolfAudio.play('click');
+            kickOnlinePlayer(p.id);
+          };
+        }
+      }
       rosterList.appendChild(row);
     });
 
@@ -831,6 +870,24 @@
         return { status: st, state: freshState };
       });
     }, 300);
+  }
+
+  async function kickOnlinePlayer(targetId) {
+    if (!isHost || !currentRoomData || !targetId || targetId === myPlayerId) return;
+    await updateRoomStateAtomically((freshState, st) => {
+      if (st !== 'lobby' || freshState.host_id !== myPlayerId) {
+        return { abort: 'not_allowed' };
+      }
+      const idx = freshState.players.findIndex(p => p.id === targetId && !p.is_host);
+      if (idx === -1) return { abort: 'player_not_found' };
+      freshState.players.splice(idx, 1);
+      if (!Array.isArray(freshState.kicked_ids)) freshState.kicked_ids = [];
+      if (!freshState.kicked_ids.includes(targetId)) {
+        freshState.kicked_ids.push(targetId);
+      }
+      autoBalanceOnlineRoles(freshState);
+      return { status: st, state: freshState };
+    });
   }
 
   let maxPlayersDebounceTimer = null;

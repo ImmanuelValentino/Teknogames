@@ -1,3 +1,12 @@
+### 2026-11-30 - Werewolf: Fitur Host Kick Pemain di Lobi Online
+- **Folder Game:** public/games/werewolf
+- **Deskripsi:** Menambahkan tombol Kick (cross SVG) di daftar pemain lobi khusus Host untuk mengeluarkan pemain tamu secara real-time (kickOnlinePlayer) beserta auto-balance role dan modal pemberitahuan #onlineNoticeModal untuk pemain yang dikeluarkan.
+- **Fitur Utama:**
+  - [x] Tombol Kick Pemain di Lobi Khusus Host (cross SVG)
+  - [x] Sinkronisasi Hapus Pemain & Auto-Balance Role via OCC
+  - [x] Modal Pemberitahuan In-Game untuk Pemain yang Di-Kick
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-11-30 - Werewolf: Hotfix Restore Session Saat Ctrl+R (Hapus Sisa ipKey & Sync Parent URL)
 - **Folder Game:** public/games/werewolf
 - **Deskripsi:** Memperbaiki bug ReferenceError: ipKey is not defined pada estoreSessionOnLoad() di online-supabase.js yang menyebabkan pemulihan sesi gagal secara diam-diam saat halaman di-refresh (Ctrl+R), serta menyinkronkan parameter URL ?room=...&pid=... ke window.parent (jika dimainkan di dalam iframe /play/werewolf).
