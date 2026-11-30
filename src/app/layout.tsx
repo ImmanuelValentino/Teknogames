@@ -108,6 +108,13 @@ export default function RootLayout({
                 document.documentElement.dataset.lang = "id";
                 document.documentElement.lang = "id";
               }
+              if (window.location.pathname === "/games/") {
+                window.history.replaceState(
+                  null,
+                  "",
+                  "/games" + window.location.search + window.location.hash
+                );
+              }
             } catch {
               document.documentElement.dataset.theme = "light";
               document.documentElement.dataset.lang = "id";
