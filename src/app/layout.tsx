@@ -3,7 +3,6 @@ import "./globals.css";
 import ClientLayout from "@/components/layout/ClientLayout";
 import {
   GAME_BASE_PATH,
-  getGamePortalUrl,
   SITE_URL,
 } from "@/lib/site";
 

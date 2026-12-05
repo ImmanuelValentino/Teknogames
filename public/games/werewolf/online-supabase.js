@@ -55,8 +55,6 @@
   let nightStepCountdownTimer = null;
 
   // Session & Identity Cache Keys
-  const DEVICE_ID_KEY = 'teknogame_werewolf_device_id';
-  const IP_CACHE_KEY = 'teknogame_werewolf_ip_cache';
   const SESSION_CACHE_KEY = 'teknogame_werewolf_session';
 
   // Ephemeral Broadcast Chat State

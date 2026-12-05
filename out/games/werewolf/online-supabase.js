@@ -3,7 +3,7 @@
 // TeknoGame Portal - travelista-game
 // ====================================================================
 
-(function() {
+(function () {
   'use strict';
 
   function t(key, vars) {
@@ -55,8 +55,6 @@
   let nightStepCountdownTimer = null;
 
   // Session & Identity Cache Keys
-  const DEVICE_ID_KEY = 'teknogame_werewolf_device_id';
-  const IP_CACHE_KEY = 'teknogame_werewolf_ip_cache';
   const SESSION_CACHE_KEY = 'teknogame_werewolf_session';
 
   // Ephemeral Broadcast Chat State
@@ -79,7 +77,7 @@
           url.searchParams.delete('pid');
         }
         win.history.replaceState(null, '', url.pathname + url.search + url.hash);
-      } catch {}
+      } catch { }
     };
     applyParams(window);
     if (window.parent && window.parent !== window) {
@@ -95,7 +93,7 @@
         player_name: playerName,
         saved_at: Date.now()
       }));
-    } catch {}
+    } catch { }
     updateSessionUrlParams(roomCode, playerId);
   }
 
@@ -103,7 +101,7 @@
     try {
       sessionStorage.removeItem(SESSION_CACHE_KEY);
       localStorage.removeItem(SESSION_CACHE_KEY);
-    } catch {}
+    } catch { }
     updateSessionUrlParams(null, null);
   }
 
@@ -117,7 +115,7 @@
         if (urlRoom && urlPid) {
           return { room_code: urlRoom.trim(), player_id: urlPid.trim() };
         }
-      } catch {}
+      } catch { }
       return null;
     };
 
@@ -130,7 +128,7 @@
       try {
         const raw = sessionStorage.getItem(SESSION_CACHE_KEY);
         if (raw) session = JSON.parse(raw);
-      } catch {}
+      } catch { }
     }
 
     if (!session || !session.room_code || !session.player_id) return false;
@@ -236,7 +234,7 @@
     try {
       window.history.pushState({ werewolfRoom: roomCode }, '', window.location.href);
       hasHistoryGuard = true;
-    } catch {}
+    } catch { }
   }
 
   function setButtonLoadingState(btnId, loading, loadingText, defaultHtml) {
@@ -283,8 +281,8 @@
           game_state: clonedState,
           updated_at: new Date().toISOString()
         })
-      }).catch(() => {});
-    } catch {}
+      }).catch(() => { });
+    } catch { }
   }
 
   window.addEventListener('popstate', () => {
@@ -1487,7 +1485,7 @@
           }
           targetList.appendChild(card);
         });
-      } 
+      }
       else if (currentStep === 'werewolf') {
         promptWrap.textContent = t('prompt_werewolf');
         window.WerewolfAudio.play('howl');
@@ -1513,7 +1511,7 @@
           }
           targetList.appendChild(card);
         });
-      } 
+      }
       else if (currentStep === 'seer') {
         promptWrap.textContent = t('prompt_seer');
         window.WerewolfAudio.play('seer');
@@ -2340,7 +2338,7 @@
       if (activeChannel && supabaseClient) {
         try {
           await supabaseClient.removeChannel(activeChannel);
-        } catch {}
+        } catch { }
         activeChannel = null;
       }
 

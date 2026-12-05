@@ -1,10 +1,10 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React, { useState, useMemo } from "react";
 import Link from "next/link";
 import { X, Play, Trash2, Trophy, Gamepad2 } from "lucide-react";
 import { getLocalScores, clearLocalScores } from "@/lib/local-storage";
-import { getCategoryLabel, INITIAL_GAMES } from "@/lib/games-data";
+import { INITIAL_GAMES } from "@/lib/games-data";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 
 interface LeaderboardModalProps {
@@ -13,14 +13,14 @@ interface LeaderboardModalProps {
 }
 
 export default function LeaderboardModal({ isOpen, onClose }: LeaderboardModalProps) {
-  const [localScores, setLocalScores] = useState<Record<string, number>>({});
+  const [refreshTick, setRefreshTick] = useState(0);
   const { lang, t } = useTranslation();
 
-  useEffect(() => {
-    if (isOpen) {
-      setLocalScores(getLocalScores());
-    }
-  }, [isOpen]);
+  const localScores = useMemo<Record<string, number>>(() => {
+    if (!isOpen) return {};
+    void refreshTick;
+    return getLocalScores();
+  }, [isOpen, refreshTick]);
 
   if (!isOpen) return null;
 
@@ -44,7 +44,7 @@ export default function LeaderboardModal({ isOpen, onClose }: LeaderboardModalPr
   const handleClear = () => {
     if (window.confirm(t.leaderboard.clearConfirm)) {
       clearLocalScores();
-      setLocalScores({});
+      setRefreshTick((n) => n + 1);
     }
   };
 

@@ -29,8 +29,6 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-rose-400 via-rose-500 to-red-600";
     case "kopi-klotok":
       return "from-amber-500 via-amber-600 to-orange-700";
-    case "lembah-bromo":
-      return "from-rose-400 via-emerald-500 to-green-600";
     case "pasar-terapung":
       return "from-rose-500 via-pink-600 to-purple-600";
     case "werewolf":
