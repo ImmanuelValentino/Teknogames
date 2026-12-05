@@ -86,6 +86,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Layar Hasil Voting (`#screenVoteResult`):** Menampilkan perolehan suara per pemain dan pengumuman pemain yang tereliminasi sebelum lanjut ke fase berikutnya.
 - **Badge Role In-Game HUD (`app.js`):** Menampilkan peran pemain yang sedang aktif di HUD atas agar tidak lupa selama permainan.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-24
 
 ### Fixed (Kontras Teks Breadcrumb pada Dark Mode)
@@ -121,10 +129,26 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Layar Hasil Voting (`#screenVoteResult`):** Menampilkan perolehan suara per pemain dan pengumuman pemain yang tereliminasi sebelum lanjut ke fase berikutnya.
 - **Badge Role In-Game HUD (`app.js`):** Menampilkan peran pemain yang sedang aktif di HUD atas agar tidak lupa selama permainan.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-24
 ### Fixed (Race Condition Pick Card Werewolf Online)
 - **Optimistic Concurrency Control (`online-supabase.js`):** Menambahkan `updateRoomStateAtomically` (fetch state terbaru + CAS `updated_at` + retry jitter) untuk `pickCardAtomically` dan `syncPlayerReadyState`, serta lock `isPickingCard` agar pemain yang memilih kartu bersamaan tidak saling menimpa `game_state` atau kehabisan kartu.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -136,6 +160,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 - **`.htaccess` Rewrite Rule:** Menghapus syarat `!-d` dan mengabaikan trailing slash (`^(.+?)/?$`) pada rewrite `.html` di `public/.htaccess`, sehingga URL seperti `/games/manage-games/` langsung melayani `manage-games.html` alih-alih terkena `403 Forbidden` dari `Options -Indexes`.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -153,6 +185,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Preview `.webp` Menyeluruh:** Mengubah `thumbnailUrl` di `games-data.ts` dan sumber gambar di `GameHero.tsx` ke `.webp` (`/games/images/games/<slug>.webp` dengan fallback `.png`).
 - **Pengurangan Beban Blur GPU:** Mengganti `blur-[120px]` di `GameHero.tsx` dengan `radial-gradient` CSS dan menghapus `backdrop-blur` berlapis pada kartu Hero.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -175,6 +215,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **AdSense Script (`layout.tsx`):** Memindahkan loader AdSense ke `next/script` dengan `strategy="afterInteractive"` agar injeksi skrip Google (`show_ads_impl`) tidak menggeser DOM `<head>` sebelum React hydration selesai.
 - **Urutan Game (`page.tsx`):** Memindahkan pembacaan `getCachedGameOrder()` dari initializer `useState` ke dalam `useEffect` agar render awal server dan client selalu konsisten.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -200,6 +248,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 - **Auto Ads Only Mode:** Menyembunyikan placeholder `GoogleAdSlot` dan bar `AdBottomAnchor` saat `NEXT_PUBLIC_ADSENSE_CLIENT_ID` atau `adSlot` belum diisi, sehingga tampilan tetap bersih sambil mengandalkan Google AdSense Auto Ads dari `layout.tsx`.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -231,6 +287,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **Code-Splitting Komponen Sekunder:** Menggunakan `next/dynamic` untuk `AdBottomAnchor`, `AdSkyscraper`, `AdCompanion`, `AdNativeTile`, dan `GoogleAdSlot`.
 - **Optimasi Iframe & Gambar:** Menambahkan `loading="lazy"` pada `<iframe>` di `GameFrame.tsx`, `fetchPriority="high"` + `decoding="async"` pada gambar hero di `GameHero.tsx`, serta memprioritaskan `.webp` sebelum `.png` di `GameCard.tsx`.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -277,6 +341,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 1. Menyesuaikan warna notifikasi perolehan skor/poin saat menang atau kalah permainan agar lebih mudah terlihat.
 2. Memindahkan posisi tombol tutup (X) pada banner Google AdSense ke sisi kanan di dalam area banner iklan.
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**
@@ -326,6 +398,14 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 - **About Portal card:** Matched its dark background to the Papan Skor Saya rank card (`#292a31`).
 - **Files:** [globals.css](src/app/globals.css), [page.tsx](src/app/page.tsx), [AdBottomAnchor.tsx](src/components/ads/AdBottomAnchor.tsx), [GameCard.tsx](src/components/game/GameCard.tsx), [GameFrame.tsx](src/components/game/GameFrame.tsx), [GameGrid.tsx](src/components/game/GameGrid.tsx), [GameHero.tsx](src/components/game/GameHero.tsx), [Footer.tsx](src/components/layout/Footer.tsx), [LayoutWrapper.tsx](src/components/layout/LayoutWrapper.tsx), [Navbar.tsx](src/components/layout/Navbar.tsx)
 
+## [3.15.9] - 2026-12-05
+### Added & Fixed (Werewolf Anti-Spam Create/Join, Browser Back/Ghost Handling, & 10s Voting Warning)
+- **Anti-Spam Create & Join Room ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menambahkan lock isCreatingRoom dan isJoiningRoom beserta disable tombol + teks loading (*"Membuat Room..."* / *"Bergabung..."*) dan loop CAS (eq('updated_at', ...)) dengan pengecekan duplikat id pada joinRoom.
+- **Browser Back & Ghost Player Cleanup ([online-supabase.js](public/games/werewolf/online-supabase.js), [app.js](public/games/werewolf/app.js)):**
+  - Menangkap popstate saat berada di room aktif untuk memicu modal konfirmasi keluar room, mengirim PATCH keepalive: true saat pagehide/eforeunload untuk menandai disconnected: true, serta mengimplementasikan cleanupGhostPlayers dan migrateHostIfNeeded otomatis.
+- **Indikator 10 Detik Terakhir Voting ([index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css), [svg-icons.js](public/games/werewolf/svg-icons.js), [online-supabase.js](public/games/werewolf/online-supabase.js)):**
+  - Menampilkan #votingUrgentWarning dengan ikon lertTriangle SVG dan daftar #votingPendingNames ketika sisa waktu voting <= 10 detik, terupdate instan saat suara masuk.
 ## [3.15.8] - 2026-11-30
 ### Added (Werewolf Host Kick Player in Online Lobby)
 - **Fitur Kick Pemain oleh Host ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js), [index.html](public/games/werewolf/index.html), [styles.css](public/games/werewolf/styles.css)):**

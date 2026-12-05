@@ -1,3 +1,12 @@
+### 2026-12-05 - Werewolf: Anti-Spam Create/Join, Browser Back & Ghost Cleanup, serta Indikator 10 Detik Voting
+- **Folder Game:** public/games/werewolf
+- **Deskripsi:** Menerapkan 3 perbaikan dan fitur pada Mode Online Werewolf: (1) Lock isCreatingRoom/isJoiningRoom dengan disable tombol + status loading dan CAS idempotency check di joinRoom untuk mencegah spam click membuat room ganda atau duplikat pemain, (2) Penanganan tombol Back browser (popstate) dengan modal konfirmasi keluar room, sinyal darurat pagehide/eforeunload via etch(..., { keepalive: true }), serta pembersihan/skip *ghost player* dan migrasi Host otomatis saat timeout atau transisi ronde, dan (3) Banner peringatan 10 detik terakhir pada fase voting (#votingUrgentWarning) yang menampilkan daftar nama pemain hidup yang belum memilih secara real-time dengan ikon lertTriangle SVG.
+- **Fitur Utama:**
+  - [x] Anti-Spam Lock & CAS Idempotency pada Create/Join Room
+  - [x] Penanganan Browser Back (popstate), Keepalive pagehide, & Ghost Player Auto-Cleanup
+  - [x] Indikator Pemain Belum Voting pada 10 Detik Terakhir (Zero-Emoji SVG)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-11-30 - Werewolf: Fitur Host Kick Pemain di Lobi Online
 - **Folder Game:** public/games/werewolf
 - **Deskripsi:** Menambahkan tombol Kick (cross SVG) di daftar pemain lobi khusus Host untuk mengeluarkan pemain tamu secara real-time (kickOnlinePlayer) beserta auto-balance role dan modal pemberitahuan #onlineNoticeModal untuk pemain yang dikeluarkan.
