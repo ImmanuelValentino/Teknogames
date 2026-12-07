@@ -1,5 +1,5 @@
-:HL["/games/_next/static/css/34cc32cf18d25730.css","style"]
+:HL["/games/_next/static/css/780e9664d1e9efb4.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"nusantara-runner","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
-0:{"b":"nP9idoM2WqcUySCdc57bz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"fYJuTnhO7QLHIHZilF7SX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

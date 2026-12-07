@@ -1,3 +1,11 @@
+### [2026-12-07 09:38] - [Fullstack] - Pembuatan Game Baru: Tekno Tetris (Single-File TETR.IO Stacker)
+- **Kondisi Sebelum:** Portal TeknoGame belum memiliki game puzzle stacker bergaya TETR.IO.
+- **Perubahan Sesudah:**
+  1. Membuat public/games/tetris/index.html (Single-File HTML5) dengan fisika SRS+, 7-Bag, 10x20+20 buffer, Lock Delay 500ms (15-move reset), sub-frame DAS/ARR/SDF handling + modal Handling Settings, T-Spin/B2B/Combo/All Clear, Web Audio synth, kontrol keyboard & mobile touch, serta header AdSense ca-pub-2185327779136938.
+  2. Menghasilkan aset preview.png (600x400) & .webp di seluruh path portal dan mendaftarkan 	etris di src/lib/games-data.ts dan GameCard.tsx.
+- **Masalah yang Ditemukan:** Pada uji E2E 360x800, .board-wrap perlu lex: 1; min-width: 0; agar kanvas menyesuaikan lebar sisa kolom mobile.
+- **Penyelesaian:** Menambahkan lex: 1; min-width: 0; pada .board-wrap, lolos uji E2E headless Chrome (360x800 & 1920x1080) dengan 0 error, 0 emoji, dan 	sc --noEmit sukses.
+- **File Terdampak:** public/games/tetris/index.html, public/games/tetris/preview.png, public/tetris/preview.png, public/images/games/tetris.*, public/games/images/games/tetris.webp, src/lib/games-data.ts, src/components/game/GameCard.tsx, game-log.md, UPDATE.md, game/UPDATE.md, laporan.md, out/*
 ### [2026-12-07 09:25] - [Fullstack] - Pembuatan Game Baru: Undercover (Offline & Online Multiplayer)
 - **Kondisi Sebelum:** Portal TeknoGame belum memiliki game Social Deduction bertema kata (*Undercover*).
 - **Perubahan Sesudah:**

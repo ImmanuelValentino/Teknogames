@@ -1,3 +1,14 @@
+### 2026-12-07 - Tekno Tetris: Cyber Neon Competitive Stacker (SRS+, 7-Bag, Handling)
+- **Folder Game:** public/games/tetris
+- **Deskripsi:** Game baru bergenre Puzzle / Arcade kompetitif Single-File HTML5 (public/games/tetris/index.html) mengadopsi standar fisika TETR.IO: board 10x20 + 20 baris buffer, 7-Bag randomizer, SRS+ wall kick (termasuk I-piece simetris dan rotasi 180 derajat), Lock Delay 500ms (maks 15 move reset), sub-frame DAS/ARR/SDF handling dengan menu pengaturan (	eknogames_tetris_handling), deteksi T-Spin (Mini/Single/Double/Triple), B2B 1.5x, Combo, All Clear, Web Audio API synth, dan skor 	eknogames_tetris_highscore + postMessage GAME_OVER.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone + Header AdSense Auto Ads ca-pub-2185327779136938
+  - [x] Fisika SRS+, 7-Bag, Lock Delay 500ms (15-Move Reset), & Sub-Frame DAS/ARR/SDF
+  - [x] Kontrol Keyboard Penuh (preventDefault Arrow/Space) + Gestur & Tombol Virtual Mobile
+  - [x] T-Spin, B2B, Combo, All Clear & Web Audio API Synth
+  - [x] Preview Thumbnail 600x400 (preview.png & .webp) + Terdaftar di src/lib/games-data.ts
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-12-07 - Undercover: Classified Dossier (Offline & Online Multiplayer Supabase)
 - **Folder Game:** public/games/undercover
 - **Deskripsi:** Game baru bergenre Social Deduction / Party Game bertema Modern Spy / Classified Dossier untuk 4–20 pemain dalam Mode Offline (Pass-and-Play 1 perangkat) maupun Mode Online Multiplayer via Supabase Realtime (undercover_rooms). Dilengkapi 64 pasang kata universal dalam 4 kategori, peran Civilian, Undercover, dan Mr. White (beserta kesempatan tebakan terakhir 20 detik), anti-spam Create/Join CAS, isolasi sesi multi-tab (sessionStorage + URL param), penanganan Back browser & ghost player, countdown voting 45 detik dengan indikator 10 detik terakhir, rekap voting 6 detik, Room Chat Realtime Broadcast, dan toggle Hide/Unhide kata pribadi.

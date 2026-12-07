@@ -12,6 +12,13 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.17.0] - 2026-12-07
+### Added (New Game: Tekno Tetris - Cyber Neon SRS+ Stacker)
+- **Game Baru Single-File Tekno Tetris ([public/games/tetris/index.html](public/games/tetris/index.html)):**
+  - Mengimplementasikan stacker kompetitif standar TETR.IO: board 10x20 (+20 buffer), 7-Bag randomizer, SRS+ wall kicks (JLSTZ, I simetris, dan 180 derajat), Lock Delay 500ms (maks 15 reset), serta sub-frame performance.now() DAS/ARR/SDF dengan modal Handling Settings (	eknogames_tetris_handling).
+  - Mendukung T-Spin (Mini/Single/Double/Triple), B2B 1.5x, Combo, All Clear, kontrol keyboard penuh (preventDefault), gestur & tombol virtual mobile 360x800, Web Audio API synth, localStorage high score (	eknogames_tetris_highscore), postMessage GAME_OVER, dan tag AdSense Auto Ads ca-pub-2185327779136938.
+- **Preview & Katalog ([src/lib/games-data.ts](src/lib/games-data.ts), [GameCard.tsx](src/components/game/GameCard.tsx)):**
+  - Menghasilkan preview.png (600x400) & .webp di seluruh jalur fallback portal dan mendaftarkan 	etris di kategori puzzle.
 ## [3.16.0] - 2026-12-07
 ### Added (New Game: Undercover - Classified Dossier)
 - **Game Baru Undercover ([public/games/undercover/](public/games/undercover/)):**

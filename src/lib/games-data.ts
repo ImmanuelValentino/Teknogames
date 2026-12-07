@@ -251,6 +251,23 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Tap kartu pemain & ketik petunjuk di layar perangkat",
     },
   },
+  {
+    id: "tetris",
+    slug: "tetris",
+    title: "Tekno Tetris",
+    description: "Stacker puzzle kompetitif bergaya cyber neon dengan fisika SRS+, 7-Bag, T-Spin, Back-to-Back, dan kustomisasi DAS/ARR/SDF.",
+    category: "puzzle",
+    thumbnailUrl: "/games/tetris/preview.png",
+    gamePath: "/games/tetris/index.html",
+    playCount: 1500,
+    likesCount: 210,
+    rating: 4.9,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: ["Panah Kiri/Kanan : Geser", "Panah Atas/X : Putar CW", "Z/Ctrl : CCW", "A : 180", "Space : Hard Drop", "C/Shift : Hold"],
+      touch: "Geser & tap kanvas atau gunakan tombol kontrol virtual di layar",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {
