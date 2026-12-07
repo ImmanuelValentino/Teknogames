@@ -234,6 +234,23 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Tahan dan geser jari antar kotak terminal untuk menyambung jalur",
     },
   },
+  {
+    id: "undercover",
+    slug: "undercover",
+    title: "Undercover: Classified Dossier",
+    description: "Permainan deduksi kata dan penyamaran agen rahasia untuk 4-20 pemain secara online maupun pass-and-play.",
+    category: "casual",
+    thumbnailUrl: "/games/undercover/preview.png",
+    gamePath: "/games/undercover/index.html",
+    playCount: 1200,
+    likesCount: 150,
+    rating: 4.9,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: ["Klik & Ketik Petunjuk / Pilihan Voting"],
+      touch: "Tap kartu pemain & ketik petunjuk di layar perangkat",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

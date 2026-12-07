@@ -1,3 +1,15 @@
+### 2026-12-07 - Undercover: Classified Dossier (Offline & Online Multiplayer Supabase)
+- **Folder Game:** public/games/undercover
+- **Deskripsi:** Game baru bergenre Social Deduction / Party Game bertema Modern Spy / Classified Dossier untuk 4–20 pemain dalam Mode Offline (Pass-and-Play 1 perangkat) maupun Mode Online Multiplayer via Supabase Realtime (undercover_rooms). Dilengkapi 64 pasang kata universal dalam 4 kategori, peran Civilian, Undercover, dan Mr. White (beserta kesempatan tebakan terakhir 20 detik), anti-spam Create/Join CAS, isolasi sesi multi-tab (sessionStorage + URL param), penanganan Back browser & ghost player, countdown voting 45 detik dengan indikator 10 detik terakhir, rekap voting 6 detik, Room Chat Realtime Broadcast, dan toggle Hide/Unhide kata pribadi.
+- **Fitur Utama:**
+  - [x] Arsitektur Modular Multi-File (index.html, styles.css, config.js, words-data.js, svg-icons.js, udio.js, pp.js, offline-engine.js, online-supabase.js, supabase-undercover-schema.sql)
+  - [x] 64 Pasang Kata Universal (4 Kategori + Campuran) & Auto-Balance 4–20 Pemain
+  - [x] Mode Online Multiplayer Supabase CAS + Realtime + Broadcast Room Chat
+  - [x] Mode Offline Pass-and-Play 1 Perangkat + Layar Transisi Aman
+  - [x] Preview Thumbnail 600x400 (preview.png & .webp) + Terdaftar di src/lib/games-data.ts
+  - [x] Zero-Emoji Policy 100% Ikon SVG Kustom & ca-pub-2185327779136938 AdSense Header
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 ### 2026-12-05 - Werewolf: Anti-Spam Create/Join, Browser Back & Ghost Cleanup, serta Indikator 10 Detik Voting
 - **Folder Game:** public/games/werewolf
 - **Deskripsi:** Menerapkan 3 perbaikan dan fitur pada Mode Online Werewolf: (1) Lock isCreatingRoom/isJoiningRoom dengan disable tombol + status loading dan CAS idempotency check di joinRoom untuk mencegah spam click membuat room ganda atau duplikat pemain, (2) Penanganan tombol Back browser (popstate) dengan modal konfirmasi keluar room, sinyal darurat pagehide/eforeunload via etch(..., { keepalive: true }), serta pembersihan/skip *ghost player* dan migrasi Host otomatis saat timeout atau transisi ronde, dan (3) Banner peringatan 10 detik terakhir pada fase voting (#votingUrgentWarning) yang menampilkan daftar nama pemain hidup yang belum memilih secara real-time dengan ikon lertTriangle SVG.

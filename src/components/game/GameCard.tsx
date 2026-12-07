@@ -33,6 +33,8 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-rose-500 via-pink-600 to-purple-600";
     case "werewolf":
       return "from-rose-600 via-purple-700 to-pink-800";
+    case "undercover":
+      return "from-cyan-600 via-slate-800 to-amber-600";
     case "cyber-bird":
       return "from-fuchsia-500 via-pink-600 to-rose-600";
     case "tekno-memory":

@@ -1,3 +1,13 @@
+### [2026-12-07 09:25] - [Fullstack] - Pembuatan Game Baru: Undercover (Offline & Online Multiplayer)
+- **Kondisi Sebelum:** Portal TeknoGame belum memiliki game Social Deduction bertema kata (*Undercover*).
+- **Perubahan Sesudah:**
+  1. Membuat game modular public/games/undercover/ (index.html, styles.css, config.js, words-data.js berisi 64 pasang kata universal, svg-icons.js zero-emoji, udio.js, pp.js, offline-engine.js, online-supabase.js, dan supabase-undercover-schema.sql).
+  2. Mengimplementasikan seluruh mekanisme inti: 3 peran (Civilian, Undercover, Mr. White dengan tebakan 20s), auto-balance 4–20 pemain, speakingOrder bebas Mr. White di giliran 1 Ronde 1, toggle Hide/Unhide kata pribadi, Room Chat Realtime Broadcast, anti-spam Create/Join CAS, sesi sessionStorage + URL param, handler popstate/pagehide anti-ghost, countdown voting 45s + banner 10s terakhir, dan jeda rekap 6s.
+  3. Menghasilkan aset preview.png (600x400) & .webp di seluruh path portal dan mendaftarkan undercover di src/lib/games-data.ts dan GameCard.tsx.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Audit sintaks JS, audit zero-emoji/console.log, 	sc --noEmit, dan 
+pm run build berjalan lancar.
+- **File Terdampak:** public/games/undercover/*, public/undercover/preview.png, public/images/games/undercover.*, public/games/images/games/undercover.webp, src/lib/games-data.ts, src/components/game/GameCard.tsx, game-log.md, UPDATE.md, game/UPDATE.md, laporan.md, out/*
 ### [2026-12-05 08:05] - [Fullstack] - Audit Teknis Menyeluruh (End-to-End Web & 12 Game)
 - **Kondisi Sebelum:**
   1. **[Sedang]** Seluruh 12 game di src/lib/games-data.ts masih memakai 	humbnailUrl: "/games/images/games/.webp" (path rusak/tidak ada), dan GameCard.tsx masih menyimpan sisa case lembah-bromo.

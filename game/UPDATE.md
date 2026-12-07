@@ -1,4 +1,11 @@
 # Update Game
+## [3.16.0] - 2026-12-07
+### Added (New Game: Undercover - Classified Dossier)
+- **Game Baru Undercover ([public/games/undercover/](public/games/undercover/)):**
+  - Mengimplementasikan arsitektur modular multi-file (index.html, styles.css, config.js, words-data.js, svg-icons.js, udio.js, pp.js, offline-engine.js, online-supabase.js, supabase-undercover-schema.sql) bertema Modern Spy / Classified Dossier dengan tag AdSense Auto Ads ca-pub-2185327779136938.
+  - Mendukung Mode Offline (Pass-and-Play 4â€“20 pemain) dan Mode Online Multiplayer Supabase (undercover_rooms dengan CAS updated_at, anti-spam Create/Join, kontrol Host max_players/Mr. White/Chat/Kategori/Kick, sesi sessionStorage + URL param, handler popstate/pagehide, countdown voting 45s + banner 10s terakhir, jeda rekap 6s, tebakan Mr. White 20s, Room Chat Broadcast, dan auto-cleanup).
+- **Katalog & Preview Assets ([src/lib/games-data.ts](src/lib/games-data.ts), [GameCard.tsx](src/components/game/GameCard.tsx)):**
+  - Menambahkan undercover ke kategori casual serta menghasilkan preview.png (600x400) dan .webp di seluruh jalur fallback portal.
 ## [3.15.42] - 2026-11-24
 ### Fixed (Latar Badge Hero Dikembalikan)
 - Mengembalikan latar badge seperti semula dan mempertahankan warna merah pada teks serta ikon saja.
@@ -68,8 +75,8 @@
 
 
 ## [3.15.21] - 2026-11-24
-### Changed (Tampilan Ringkas Peringkat 2–5)
-- Menghapus thumbnail pada peringkat 2–5 dan menyesuaikan ukuran font skor agar daftar lebih ringkas.
+### Changed (Tampilan Ringkas Peringkat 2ï¿½5)
+- Menghapus thumbnail pada peringkat 2ï¿½5 dan menyesuaikan ukuran font skor agar daftar lebih ringkas.
 
 
 ## [3.15.22] - 2026-11-24
