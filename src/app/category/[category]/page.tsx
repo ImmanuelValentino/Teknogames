@@ -1,9 +1,8 @@
 import React from "react";
 import { notFound } from "next/navigation";
-import Link from "next/link";
 import type { Metadata } from "next";
 import { getGamesByCategory, CATEGORIES } from "@/lib/games-data";
-import { getGamePortalPath } from "@/lib/site";
+import { getGamePortalUrl } from "@/lib/site";
 import CategoryView from "@/components/game/CategoryView";
 
 interface CategoryPageProps {
@@ -29,11 +28,16 @@ export async function generateMetadata({
     };
   }
 
+  const games = getGamesByCategory(category);
+  const title = `Game ${validCat.label} Online Gratis`;
+  const description = `Mainkan ${games.length} game ${validCat.label.toLowerCase()} HTML5 gratis tanpa download langsung di browser melalui portal Teknogames.`;
+  const canonicalUrl = getGamePortalUrl(`/category/${validCat.id}`);
+
   return {
-    title: `Permainan Kategori ${validCat.label}`,
-    description: `Mainkan aneka permainan kategori ${validCat.label} secara gratis di portal resmi Tekno Game oleh PT Teknotama Prakarsa Mulia.`,
+    title,
+    description,
     alternates: {
-      canonical: getGamePortalPath(`/category/${validCat.id}`),
+      canonical: canonicalUrl,
     },
     robots: {
       index: true,
@@ -43,6 +47,26 @@ export async function generateMetadata({
         follow: true,
         "max-image-preview": "large",
       },
+    },
+    openGraph: {
+      type: "website",
+      locale: "id_ID",
+      siteName: "Teknogames",
+      url: canonicalUrl,
+      title: `${title} | Teknogames`,
+      description,
+      images: [
+        {
+          url: getGamePortalUrl(games[0]?.thumbnailUrl || "/TeknoGame_logo_red.png"),
+          alt: `Kategori Game ${validCat.label} - Teknogames`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | Teknogames`,
+      description,
+      images: [getGamePortalUrl(games[0]?.thumbnailUrl || "/TeknoGame_logo_red.png")],
     },
   };
 }
@@ -56,13 +80,62 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   }
 
   const games = getGamesByCategory(category);
+  const canonicalUrl = getGamePortalUrl(`/category/${validCat.id}`);
+
+  const jsonLdCollection = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `Game ${validCat.label} Online Gratis - Teknogames`,
+    description: `Kumpulan game ${validCat.label.toLowerCase()} HTML5 gratis tanpa instalasi di Teknogames.`,
+    url: canonicalUrl,
+    inLanguage: "id-ID",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: games.length,
+      itemListElement: games.map((game, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: game.title,
+        url: getGamePortalUrl(`/play/${game.slug}`),
+      })),
+    },
+  };
+
+  const jsonLdBreadcrumb = {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    itemListElement: [
+      {
+        "@type": "ListItem",
+        position: 1,
+        name: "Teknogames",
+        item: getGamePortalUrl(""),
+      },
+      {
+        "@type": "ListItem",
+        position: 2,
+        name: validCat.label,
+        item: canonicalUrl,
+      },
+    ],
+  };
 
   return (
-    <CategoryView
-      categoryId={validCat.id}
-      defaultLabel={validCat.label}
-      games={games}
-      adSlot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_CATEGORY || ""}
-    />
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdCollection) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
+      />
+      <CategoryView
+        categoryId={validCat.id}
+        defaultLabel={validCat.label}
+        games={games}
+        adSlot={process.env.NEXT_PUBLIC_ADSENSE_SLOT_CATEGORY || ""}
+      />
+    </>
   );
 }

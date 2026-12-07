@@ -1,4 +1,4 @@
 :HL["/games/_next/static/css/780e9664d1e9efb4.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"fYJuTnhO7QLHIHZilF7SX","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3SVEON5qNTKs-Amf0vPLz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

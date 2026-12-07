@@ -15,33 +15,16 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
+  applicationName: "Teknogames",
   title: {
-    default: "Game Online Gratis Tanpa Download – TeknoGame",
-    template: "%s | TeknoGame",
+    default: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    template: "%s | Teknogames",
   },
   description:
-    "Mainkan game online gratis tanpa download di TeknoGame! Nikmati game HTML5 arcade, petualangan, puzzle, balap, aksi, dan santai langsung di browser.",
-  keywords: [
-    "TeknoGame",
-    "Game Online Gratis Tanpa Download",
-    "game web",
-    "game online gratis",
-    "game html5 indonesia",
-    "Tekno Game Teknotama",
-    "PT Teknotama Prakarsa Mulia",
-    "game peramban gratis",
-    "game tanpa download",
-    "arcade",
-    "puzzle",
-    "petualangan",
-    "balap",
-  ],
+    "Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.",
   authors: [{ name: "PT Teknotama Prakarsa Mulia", url: "https://teknotama.com" }],
   creator: "PT Teknotama Prakarsa Mulia",
   publisher: "PT Teknotama Prakarsa Mulia",
-  alternates: {
-    canonical: "https://www.teknotama.com/games/",
-  },
   robots: {
     index: true,
     follow: true,
@@ -61,24 +44,24 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://www.teknotama.com/games/",
-    siteName: "TeknoGame",
-    title: "Game Online Gratis Tanpa Download – TeknoGame",
+    url: "https://teknotama.com/games",
+    siteName: "Teknogames",
+    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
     description:
       "Jelajahi game HTML5 gratis: arcade, petualangan, puzzle, balap, dan aksi. Main langsung dari browser tanpa instalasi.",
     images: [
       {
-        url: "https://www.teknotama.com/path-gambar-og-games.jpg",
-        alt: "TeknoGame - Portal Game Online Gratis",
+        url: "https://teknotama.com/games/TeknoGame_logo_red.png",
+        alt: "Teknogames - Portal Game Web HTML5 Gratis",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Game Online Gratis Tanpa Download – TeknoGame",
+    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
     description:
       "Mainkan game HTML5 gratis langsung di browser. Pilih arcade, puzzle, petualangan, balap, dan lainnya.",
-    images: ["https://www.teknotama.com/path-gambar-og-games.jpg"],
+    images: ["https://teknotama.com/games/TeknoGame_logo_red.png"],
   },
 };
 
@@ -121,47 +104,25 @@ export default function RootLayout({
             }`,
           }}
         />
-        <title>Game Online Gratis Tanpa Download – TeknoGame</title>
-
-        <meta name="description" content="Mainkan game online gratis tanpa download di TeknoGame! Nikmati game HTML5 arcade, petualangan, puzzle, balap, aksi, dan santai langsung di browser." />
-
-        <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-
-        <link rel="canonical" href="https://www.teknotama.com/games/" />
-
-        <meta property="og:type" content="website" />
-        <meta property="og:locale" content="id_ID" />
-        <meta property="og:site_name" content="TeknoGame" />
-        <meta property="og:title" content="Game Online Gratis Tanpa Download – TeknoGame" />
-        <meta property="og:description" content="Jelajahi game HTML5 gratis: arcade, petualangan, puzzle, balap, dan aksi. Main langsung dari browser tanpa instalasi." />
-        <meta property="og:url" content="https://www.teknotama.com/games/" />
-        <meta property="og:image" content="https://www.teknotama.com/path-gambar-og-games.jpg" />
-        <meta property="og:image:alt" content="TeknoGame - Portal Game Online Gratis" />
-
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Game Online Gratis Tanpa Download – TeknoGame" />
-        <meta name="twitter:description" content="Mainkan game HTML5 gratis langsung di browser. Pilih arcade, puzzle, petualangan, balap, dan lainnya." />
-        <meta name="twitter:image" content="https://www.teknotama.com/path-gambar-og-games.jpg" />
-
-        {/* SEO Improvement Baris Baru: Schema.org JSON-LD Structured Data */}
+        {/* Schema.org JSON-LD WebSite */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "WebSite",
-              "name": "TeknoGame",
-              "alternateName": "Teknotama Games",
-              "url": "https://www.teknotama.com/games/",
-              "description":
-                "Mainkan game online gratis tanpa download di TeknoGame! Nikmati game HTML5 arcade, petualangan, puzzle, balap, aksi, dan santai langsung di browser.",
-              "inLanguage": "id-ID",
-              "publisher": {
+              name: "Teknogames",
+              alternateName: "Teknotama Games",
+              url: "https://teknotama.com/games",
+              description:
+                "Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.",
+              inLanguage: "id-ID",
+              publisher: {
                 "@type": "Organization",
-                "name": "PT Teknotama Prakarsa Mulia",
-                "url": "https://teknotama.com"
-              }
-            })
+                name: "PT Teknotama Prakarsa Mulia",
+                url: "https://teknotama.com",
+              },
+            }),
           }}
         />
 

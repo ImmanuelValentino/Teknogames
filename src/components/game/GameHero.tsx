@@ -100,7 +100,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
             >
               <img
                 src={`/games/images/games/${secondaryHero.slug}.webp`}
-                alt=""
+                alt={`Preview game ${secondaryHero.title} di Teknogames`}
                 decoding="async"
                 className="absolute inset-0 w-full h-full object-cover opacity-60 z-0"
                 onError={(e) => {
@@ -157,7 +157,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
               {/* Cover Preview Image */}
               <img
                 src={`/games/images/games/${mainHero.slug}.webp`}
-                alt=""
+                alt={`Preview game ${mainHero.title} di Teknogames`}
                 decoding="async"
                 fetchPriority="high"
                 className="absolute inset-0 w-full h-full object-cover z-0 transition-transform duration-500 group-hover:scale-110"

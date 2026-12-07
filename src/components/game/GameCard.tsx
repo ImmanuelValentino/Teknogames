@@ -104,7 +104,7 @@ export default function GameCard({ game, showInitials = true }: GameCardProps) {
         {!imgFailed ? (
           <img
             src={candidateSources[srcIndex]}
-            alt=""
+            alt={`Preview game ${game.title} di Teknogames`}
             loading="lazy"
             decoding="async"
             className="absolute inset-0 w-full h-full object-cover z-0 transition-transform duration-300 group-hover:scale-105"

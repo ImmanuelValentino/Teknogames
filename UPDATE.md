@@ -12,6 +12,20 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.18.0] - 2026-12-07
+### Changed (SEO Technical Overhaul & Deduplication)
+- **Root Layout & Homepage ([src/app/layout.tsx](src/app/layout.tsx), [src/app/page.tsx](src/app/page.tsx), [src/components/game/HomeView.tsx](src/components/game/HomeView.tsx)):**
+  - Menghapus duplikasi tag `<title>`, `<meta name="description">`, `<meta name="robots">`, `<link rel="canonical">`, `og:*`, dan `twitter:*` yang sebelumnya di-hardcode di `<head>` `layout.tsx`.
+  - Mengganti URL placeholder gambar OG dengan aset valid `https://teknotama.com/games/TeknoGame_logo_red.png` dan menyeragamkan domain kanonik `https://teknotama.com/games`.
+  - Memisahkan `HomeView.tsx` sebagai Client Component sehingga `src/app/page.tsx` menjadi Server Component dengan `metadata` khusus beranda dan JSON-LD `CollectionPage` (`ItemList` 14 game).
+- **Halaman Kategori, Play & Admin ([src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx), [src/app/play/[slug]/page.tsx](src/app/play/[slug]/page.tsx), [src/app/manage-games/layout.tsx](src/app/manage-games/layout.tsx)):**
+  - Menambahkan metadata lengkap (`openGraph`, `twitter`, `canonical` absolut) serta JSON-LD `CollectionPage` & `BreadcrumbList` pada halaman kategori.
+  - Memperbarui format judul/deskripsi halaman `/play/[slug]`, menambahkan `gamePlatform` pada schema `VideoGame`, serta menghapus `aggregateRating` dan `FAQPage`.
+  - Menambahkan `src/app/manage-games/layout.tsx` dengan `robots: noindex, nofollow`.
+- **Aksesibilitas Thumbnail, Robots & Noindex Iframe ([src/components/game/GameCard.tsx](src/components/game/GameCard.tsx), [src/components/game/GameHero.tsx](src/components/game/GameHero.tsx), [public/robots.txt](public/robots.txt), [public/.htaccess](public/.htaccess), `public/games/*/index.html`):**
+  - Menambahkan `alt` deskriptif (`Preview game ... di Teknogames`) pada seluruh thumbnail `GameCard` dan `GameHero`.
+  - Membuat `public/robots.txt`, menambahkan `X-Robots-Tag: noindex, follow` di `public/.htaccess`, dan menyisipkan `<meta name="robots" content="noindex, follow">` ke seluruh 14 `public/games/*/index.html` tanpa mengubah konfigurasi AdSense `ca-pub-2185327779136938` maupun `ads.txt`.
+
 ## [3.17.0] - 2026-12-07
 ### Added (New Game: Tekno Tetris - Cyber Neon SRS+ Stacker)
 - **Game Baru Single-File Tekno Tetris ([public/games/tetris/index.html](public/games/tetris/index.html)):**
