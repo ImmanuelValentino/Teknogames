@@ -1,3 +1,3 @@
 :HL["/games/_next/static/css/780e9664d1e9efb4.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"3SVEON5qNTKs-Amf0vPLz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mIIMxJQ3jFNEIX5YuUKbF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
