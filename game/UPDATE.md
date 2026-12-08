@@ -1,4 +1,8 @@
 # Update Game
+## [3.19.1] - 2026-12-08
+### Added (Google Search Console Site Verification)
+- **Verifikasi GSC (`src/app/layout.tsx`):** Menambahkan `verification.google` (`Ah1PLcbGLxlQMDSBQG6VOTwoCrGjzWJOaTLr8d6L8g0`) pada `metadata` RootLayout agar tag `<meta name="google-site-verification" ... />` ter-render di seluruh halaman.
+
 ## [3.19.0] - 2026-12-08
 ### Added (3 New HTML5 Games, 4 AdSense Trust Pages, Editorial Guides & FAQ Schema)
 - **3 Game HTML5 Standalone Baru (0 CDN, 0 Emoji, Dual-Input, Web Audio Synth, ID/EN):**

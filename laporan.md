@@ -1,3 +1,9 @@
+### [2026-12-08 11:22] - [Frontend] - Penambahan Meta Tag Verifikasi Google Search Console
+- **Kondisi Sebelum:** `src/app/layout.tsx` belum memiliki meta tag `google-site-verification` untuk verifikasi kepemilikan di Google Search Console.
+- **Perubahan Sesudah:** Menambahkan `verification: { google: "Ah1PLcbGLxlQMDSBQG6VOTwoCrGjzWJOaTLr8d6L8g0" }` pada `export const metadata` di `src/app/layout.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Menggunakan Metadata API Next.js agar tag `<meta name="google-site-verification" ... />` otomatis dirender rapi di `<head>` seluruh halaman.
+- **File Terdampak:** `src/app/layout.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`
 ### [2026-12-08 10:35] - [SEO & Fullstack] - Upgrade SEO/AdSense Portal, 4 Halaman Trust, Editorial 17 Game & 3 Game Baru (v3.19.0)
 - **Kondisi Sebelum:** Pada `v3.18.0`, beranda kanonik masih memakai `/games` tanpa trailing slash disertai `history.replaceState` yang memotong `/` dan JSON-LD `WebSite` ganda di `HomeView.tsx`; URL gambar OG memakai `/games/games/...` melalui `getGamePortalUrl`; regex `X-Robots-Tag` di `public/.htaccess` belum mencocokkan `/games/games/<slug>/index.html`; `Navbar.tsx` meluap `+10px` pada viewport `360px`; kategori `sports` masih kosong (`0` game); portal belum memiliki 4 halaman kebijakan/trust Google AdSense (`/about`, `/privacy-policy`, `/terms`, `/contact`); serta seluruh halaman game memakai template teks generik tanpa `FAQPage` JSON-LD spesifik game.
 - **Perubahan Sesudah:**

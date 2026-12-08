@@ -36,6 +36,9 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
+  verification: {
+    google: "Ah1PLcbGLxlQMDSBQG6VOTwoCrGjzWJOaTLr8d6L8g0",
+  },
   icons: {
     icon: [{ url: `${GAME_BASE_PATH}/TeknoGame_logo_red.png`, type: "image/png" }],
     shortcut: `${GAME_BASE_PATH}/TeknoGame_logo_red.png`,
