@@ -53,6 +53,8 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-red-950 via-amber-900 to-stone-900";
     case "mech-protocol-overdrive":
       return "from-cyan-600 via-slate-900 to-indigo-900";
+    case "nightmarket-defender":
+      return "from-amber-700 via-purple-900 to-slate-950";
     default:
       switch (category) {
         case "arcade":

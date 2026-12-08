@@ -581,6 +581,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "nightmarket-defender": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Night Market Defender adalah game aksi pertahanan 2D bergaya pixel-art Nusantara. Anda bertugas menjaga gerobak pasar malam dari serbuan makhluk mistis ikonik seperti Pocong, Kuntilanak, Nenek Gayung, hingga bos Genderuwo di tengah suasana malam yang mencekam.",
+      "Pilih satu dari 4 penjaga pasar (Audrey, Hyorie, April, atau Richardo) yang masing-masing punya animasi serangan dan skill khusus, lalu kumpulkan koin untuk membeli upgrade kuliner lokal seperti Jahe Hangat, Kopi Jos, Sambal Pedas, Wedang Uwuh, dan Ronde Kilat.",
+    ],
+    mechanicsGuide:
+      "Bergerak di sepanjang jalur pasar malam (A/D atau Panah) untuk menghadang musuh yang datang dari kiri dan kanan sebelum mereka merusak gerobak. Gunakan Spasi untuk serangan utama, tekan E saat skill siap untuk menyapu gelombang besar, serta pilih kartu upgrade (1/2/3) di sela gelombang.",
+    strategyTips: [
+      "Simpan tombol Skill (E) untuk momen saat Kuntilanak atau Genderuwo muncul bersamaan dengan gerombolan Pocong.",
+      "Prioritaskan upgrade daya serang (Sambal Pedas / Kopi Jos) di gelombang awal sebelum memperkuat ketahanan gerobak (Kuah Gerobak).",
+      "Perhatikan perubahan cuaca malam dan arah suara musuh agar sempat berpindah sisi menjaga gerobak.",
+    ],
+    faqs: [
+      {
+        q: "Siapa saja karakter yang bisa dimainkan di Night Market Defender?",
+        a: "Tersedia 4 karakter penjaga yaitu Audrey, Hyorie, April, dan Richardo dengan gaya serangan serta skill khusus masing-masing.",
+      },
+      {
+        q: "Apakah progres dan skor tersimpan di browser?",
+        a: "Ya, build web Night Market Defender berjalan mandiri tanpa server eksternal dan menyimpan progres Anda langsung di localStorage browser.",
+      },
+      {
+        q: "Bagaimana cara memilih upgrade saat jeda gelombang?",
+        a: "Tekan angka 1, 2, atau 3 (atau klik kartu upgrade yang muncul di layar) untuk memperkuat karakter maupun gerobak.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -962,6 +990,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "How do weapon evolutions work?", a: "Max out a base weapon alongside its paired passive trait to unlock its ultimate evolution." },
       { q: "Are Nano-Coins and Armory upgrades saved?", a: "Yes, coins, permanent upgrades, unlocked skins, and quest progress are saved automatically in browser localStorage." },
       { q: "Can I speed up combat waves?", a: "Yes, press TAB during a run to cycle between 1x, 2x, and 3x game speed." },
+    ],
+  },
+  "nightmarket-defender": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Night Market Defender is a 2D pixel-art Indonesian folklore action defense game. Protect the night market cart against waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo bosses across atmospheric night stages.",
+      "Choose among 4 unique defenders—Audrey, Hyorie, April, or Richardo—and power up with street-food upgrades like Jahe Hangat, Kopi Jos, Sambal Pedas, and Wedang Uwuh.",
+    ],
+    mechanicsGuide:
+      "Patrol both sides of the cart with A/D or Arrow keys, strike enemies with Space, unleash your character skill with E to clear dense waves, and pick upgrades with keys 1, 2, or 3.",
+    strategyTips: [
+      "Hold your E skill for multi-lane surges when Kuntilanak or Genderuwo arrive.",
+      "Invest in offense upgrades early so waves clear before reaching the cart.",
+      "Listen for directional audio cues and weather shifts to anticipate incoming enemies.",
+    ],
+    faqs: [
+      { q: "Which playable characters are available?", a: "You can play as Audrey, Hyorie, April, or Richardo, each with unique attacks and skills." },
+      { q: "Does Night Market Defender save progress offline?", a: "Yes, the browser build stores your progress locally in browser localStorage with no external server required." },
+      { q: "How do I pick upgrades between waves?", a: "Press 1, 2, or 3—or click an upgrade card—to boost your defender and cart." },
     ],
   },
 };

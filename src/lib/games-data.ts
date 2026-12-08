@@ -391,6 +391,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
     },
   },
+  // 21. Night Market Defender (Action / Nusantara Defense)
+  {
+    id: "nightmarket-defender",
+    slug: "nightmarket-defender",
+    title: "Night Market Defender",
+    description: "Lindungi gerobak pasar malam dari serangan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter unik dan racik upgrade kuliner Nusantara.",
+    category: "action",
+    thumbnailUrl: "/games/nightmarket-defender/preview.png",
+    gamePath: "/games/nightmarket-defender/index.html",
+    playCount: 1180,
+    likesCount: 185,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "A / D atau Panah Kiri/Kanan : Bergerak",
+        "Spasi : Serang | E : Aktifkan Skill Karakter",
+        "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

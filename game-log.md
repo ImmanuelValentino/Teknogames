@@ -1,3 +1,14 @@
+### 2026-12-08 - Night Market Defender (Nusantara Action Defense)
+- **Folder Game:** public/games/nightmarket-defender
+- **Deskripsi:** Game aksi pertahanan 2D pixel-art Nusantara melawan gelombang Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo. Dibangun dari source Python/Pygame ke WebAssembly via `tools/build_web.py` (Pygbag, mode offline `localStorage` tanpa backend server) dengan 4 karakter penjaga dan upgrade kuliner lokal.
+- **Fitur Utama:**
+  - [x] Build WebAssembly Pygbag (`nightmarketdefender.apk` + `nightmarketdefender.tar.gz` + `index.html`)
+  - [x] Mode Offline Browser `localStorage` Tanpa Ketergantungan Backend Server
+  - [x] Meta `noindex, follow` + Canonical `/games/play/nightmarket-defender`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (di-build & diintegrasikan oleh AI Agent)
+
 ### 2026-12-08 - Mech Protocol: Overdrive (Sci-Fi Horde Survival)
 - **Folder Game:** public/games/mech-protocol-overdrive
 - **Deskripsi:** Game aksi bertahan hidup sci-fi single-file HTML5 (`public/games/mech-protocol-overdrive/index.html`, 0 CDN): 5 karakter Mech, 12 senjata dasar + 8 evolusi ultimate + 10 passive trait, 3 sektor pertempuran, 6 skin Mech, Hangar Armory upgrade permanen, Daily/Weekly Directives, percepatan 1x/2x/3x (`TAB`), dan Auto-Upgrade (`Z`). Disesuaikan ke mode statis (`localStorage` + `postMessage` `GAME_OVER` tanpa endpoint `/api/*`).

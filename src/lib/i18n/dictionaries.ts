@@ -384,6 +384,17 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
       },
     },
+    "nightmarket-defender": {
+      description: "Lindungi gerobak pasar malam dari serangan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter unik dan racik upgrade kuliner Nusantara.",
+      controlsGuide: {
+        keyboard: [
+          "A / D atau Panah Kiri/Kanan : Bergerak",
+          "Spasi : Serang | E : Aktifkan Skill Karakter",
+          "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -762,6 +773,17 @@ export const enDictionary: Dictionary = {
           "ESC / P : Pause | Mouse Click : Pick Upgrades, Mech & Armory",
         ],
         touch: "Best played on PC/Laptop with keyboard and mouse",
+      },
+    },
+    "nightmarket-defender": {
+      description: "Defend the night market cart from waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo! Pick from 4 unique defenders and unlock Indonesian street-food upgrades.",
+      controlsGuide: {
+        keyboard: [
+          "A / D or Left/Right Arrows : Move",
+          "Space : Attack | E : Trigger Character Skill",
+          "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
+        ],
+        touch: "Best played on PC/Laptop with keyboard",
       },
     },
   },

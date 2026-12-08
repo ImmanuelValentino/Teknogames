@@ -1,4 +1,8 @@
 # Update Game
+## [3.23.0] - 2026-12-08
+### Added (Integrasi Game Baru: Night Market Defender)
+- **Night Market Defender (`public/games/nightmarket-defender/`, kategori `action`):** Mem-build source Python/Pygame `nightmarket-defender` menggunakan `tools/build_web.py` (mode offline `localStorage` tanpa backend server) ke `public/games/nightmarket-defender/`, menambahkan meta `noindex, follow` + canonical `/games/play/nightmarket-defender`, membuat thumbnail `600x400` (`preview.png` & `.webp`) dari `assets/artwork/market_scene.jpg`, serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.22.0] - 2026-12-08
 ### Added (Integrasi Game Baru: Mech Protocol: Overdrive)
 - **Mech Protocol: Overdrive (`public/games/mech-protocol-overdrive/`, kategori `action`):** Mengintegrasikan single-file HTML5 Web Edition (`index.html`, 0 CDN) dengan meta `noindex, follow` + canonical `/games/play/mech-protocol-overdrive`, penyimpanan `localStorage` tanpa ketergantungan `/api/save` & `/api/run_log` Python/SQLite, sinkronisasi `postMessage` `GAME_OVER` ke portal, thumbnail `600x400` (`preview.png` & `.webp`), serta metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).

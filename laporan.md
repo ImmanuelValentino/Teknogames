@@ -1,3 +1,9 @@
+### [2026-12-08 15:00] - [Fullstack] - Build Pygbag & Integrasi Game Night Market Defender
+- **Kondisi Sebelum:** Folder `nightmarket-defender/` berada di root repo dalam bentuk source Python/Pygame dan belum di-build ke web maupun terdaftar di portal Teknogames.
+- **Perubahan Sesudah:** Menjalankan `tools/build_web.py --output ../public/games/nightmarket-defender` (Pygbag, mode offline `localStorage` tanpa backend), menambahkan meta `noindex, follow` & canonical `/games/play/nightmarket-defender`, membuat thumbnail `600x400` dari `assets/artwork/market_scene.jpg`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Mengompilasi Python/Pygame ke WASM via `build_web.py` dan mengintegrasikan aset serta metadata ke portal static export.
+- **File Terdampak:** `public/games/nightmarket-defender/*`, `public/images/games/nightmarket-defender.*`, `public/games/images/games/nightmarket-defender.webp`, `src/lib/games-data.ts`, `src/lib/i18n/dictionaries.ts`, `src/lib/games-editorial.ts`, `src/components/game/GameCard.tsx`, `UPDATE.md`, `game/UPDATE.md`, `game-log.md`, `laporan.md`
 ### [2026-12-08 13:57] - [Fullstack] - Integrasi Game Mech Protocol: Overdrive
 - **Kondisi Sebelum:** Folder `MECH_PROTOCOL_OVERDRIVE/` berada di root repo bersama server lokal Python/SQLite (`run_web.py`, `main.py`) dan belum terintegrasi ke portal Teknogames.
 - **Perubahan Sesudah:** Menyalin single-file HTML5 Web Edition ke `public/games/mech-protocol-overdrive/index.html`, menambahkan meta `noindex, follow` & canonical `/games/play/mech-protocol-overdrive`, mengganti fetch `/api/save` & `/api/run_log` menjadi `localStorage` lokal + `postMessage` `GAME_OVER`, membuat thumbnail `600x400` dari `docs/screenshots/gameplay_ironclad.png`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.

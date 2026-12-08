@@ -1,5 +1,5 @@
-:HL["/games/_next/static/css/7c6b15cf2b47807e.css","style"]
+:HL["/games/_next/static/css/001fb63f472eb57b.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"kapal-feri","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
-0:{"b":"WJzeYkV9Mrq9VT6u0MUsz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"HaxtQI9l3xcEb7-e2l4F_","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
