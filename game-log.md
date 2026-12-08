@@ -1,3 +1,14 @@
+### 2026-12-08 - Ashes of Oakhaven: The Hollow Crown (2D Action RPG)
+- **Folder Game:** public/games/ashes-of-oakhaven
+- **Deskripsi:** Game 2D Action RPG berlatar dunia fantasi gelap Oakhaven (desa aman, 5 stage wilayah, 2 dungeon, pertarungan bos, NPC quest, toko, tas inventaris, tebasan pedang, skill Ash Cleave, dan Perfect Dodge Slow-Mo). Diintegrasikan ke struktur slug portal dengan penyimpanan `localStorage` (`oakhaven_save_v1`) tanpa ketergantungan endpoint PHP.
+- **Fitur Utama:**
+  - [x] Integrasi HTML5 Canvas 2D + Aset Lokal (0 CDN Eksternal, 0 `alert`/`confirm`)
+  - [x] Auto-Save Progres RPG di `localStorage` (`js/storage.js` mode statis tanpa 404 PHP)
+  - [x] Meta `noindex, follow` + Canonical `/games/play/ashes-of-oakhaven`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (diintegrasikan oleh AI Agent)
+
 ### 2026-12-08 - Buah Nusantara Merge (Physics Drop & Merge Tropical Puzzle)
 - **Folder Game:** public/games/buah-nusantara-merge
 - **Deskripsi:** Game Teka-Teki / Kasual Single-File HTML5 (public/games/buah-nusantara-merge/index.html) dengan fisika tumbukan lingkaran 2D multi-substep: menggabungkan 9 tingkatan buah Nusantara (Duku, Rambutan, Salak, Manggis, Belimbing, Jambu Merah, Mangga Harumanis, Nanas, hingga Durian Raja), ledakan jackpot Double Durian +150, garis batas bahaya 2 detik, combo berantai, Web Audio synth + mute toggle, kontrol sentuh & keyboard (A/D/Panah + Spasi), skor `teknogames_buah-nusantara-merge_highscore` + `postMessage` `GAME_OVER`.

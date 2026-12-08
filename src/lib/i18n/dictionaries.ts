@@ -352,6 +352,17 @@ export const idDictionary = {
         touch: "Geser jari di atas keranjang untuk membidik lalu lepas untuk menjatuhkan",
       },
     },
+    "ashes-of-oakhaven": {
+      description: "Petualangan Action RPG 2D gelap di reruntuhan Oakhaven! Kuasai tebasan pedang, dodge roll slow-mo, skill Ash Cleave, dan kalahkan para bos.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Panah : Gerak 8 Arah | Shift : Sprint | Spasi : Dodge Roll",
+          "Klik Kiri : Tebas Pedang | Klik Kanan : Ash Cleave | 1-4 : Hotbar Item",
+          "E : Interaksi NPC/Portal | B/I : Tas | TAB : Minimap | M : Mute",
+        ],
+        touch: "Direkomendasikan dimainkan di PC/Laptop dengan keyboard dan mouse",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -698,6 +709,17 @@ export const enDictionary: Dictionary = {
       controlsGuide: {
         keyboard: ["Left/Right Arrows or A/D : Aim Drop", "Space / Down Arrow : Drop Fruit"],
         touch: "Slide finger over the basket to aim and release to drop",
+      },
+    },
+    "ashes-of-oakhaven": {
+      description: "Dark 2D Action RPG set in the ruins of Oakhaven! Master sword combos, slow-mo dodge rolls, Ash Cleave skills, and epic boss battles.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Arrows : 8-Way Move | Shift : Sprint | Space : Dodge Roll",
+          "Left Click : Light Slash | Right Click : Ash Cleave | 1-4 : Hotbar Items",
+          "E : Interact NPC/Portal | B/I : Backpack | TAB : Minimap | M : Mute",
+        ],
+        touch: "Best played on PC/Laptop with keyboard and mouse",
       },
     },
   },

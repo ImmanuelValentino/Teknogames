@@ -1,3 +1,9 @@
+### [2026-12-08 13:39] - [Fullstack] - Integrasi Game Ashes of Oakhaven: The Hollow Crown
+- **Kondisi Sebelum:** Folder `ashes-of-oakhaven/` berada di root repo dengan struktur project PHP terpisah (`api/*.php`, `GDD/`, `Dockerfile`) dan belum terdaftar di katalog portal Teknogames.
+- **Perubahan Sesudah:** Menyalin file runtime (`index.html`, `css/`, `js/`, `assets/`) ke `public/games/ashes-of-oakhaven/`, menonaktifkan pemanggilan `api/load.php` & `api/save.php` di `js/storage.js` agar memakai `localStorage` tanpa error 404, menambahkan meta `noindex, follow` & canonical di `index.html`, membuat thumbnail `600x400` (`preview.png` & `.webp`) dari `title_bg.png`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Menyesuaikan struktur dan storage game ke standar static export portal.
+- **File Terdampak:** `public/games/ashes-of-oakhaven/*`, `public/images/games/ashes-of-oakhaven.*`, `public/games/images/games/ashes-of-oakhaven.webp`, `src/lib/games-data.ts`, `src/lib/i18n/dictionaries.ts`, `src/lib/games-editorial.ts`, `src/components/game/GameCard.tsx`, `UPDATE.md`, `game/UPDATE.md`, `game-log.md`, `laporan.md`
 ### [2026-12-08 11:22] - [Frontend] - Penambahan Meta Tag Verifikasi Google Search Console
 - **Kondisi Sebelum:** `src/app/layout.tsx` belum memiliki meta tag `google-site-verification` untuk verifikasi kepemilikan di Google Search Console.
 - **Perubahan Sesudah:** Menambahkan `verification: { google: "Ah1PLcbGLxlQMDSBQG6VOTwoCrGjzWJOaTLr8d6L8g0" }` pada `export const metadata` di `src/app/layout.tsx`.

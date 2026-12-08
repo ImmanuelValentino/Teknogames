@@ -324,6 +324,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Geser jari di atas keranjang untuk membidik lalu lepas untuk menjatuhkan",
     },
   },
+  // 18. Ashes of Oakhaven (Adventure)
+  {
+    id: "ashes-of-oakhaven",
+    slug: "ashes-of-oakhaven",
+    title: "Ashes of Oakhaven: The Hollow Crown",
+    description: "Petualangan Action RPG 2D gelap di reruntuhan Oakhaven! Kuasai tebasan pedang, dodge roll slow-mo, skill Ash Cleave, dan kalahkan para bos.",
+    category: "adventure",
+    thumbnailUrl: "/games/ashes-of-oakhaven/preview.png",
+    gamePath: "/games/ashes-of-oakhaven/index.html",
+    playCount: 1280,
+    likesCount: 195,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "WASD / Panah : Gerak 8 Arah | Shift : Sprint | Spasi : Dodge Roll",
+        "Klik Kiri : Tebas Pedang | Klik Kanan : Ash Cleave | 1-4 : Hotbar Item",
+        "E : Interaksi NPC/Portal | B/I : Tas | TAB : Minimap | M : Mute",
+      ],
+      touch: "Direkomendasikan dimainkan di PC/Laptop dengan keyboard dan mouse",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

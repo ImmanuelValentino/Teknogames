@@ -497,6 +497,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "ashes-of-oakhaven": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Ashes of Oakhaven: The Hollow Crown membawa Anda menjelajahi desa Oakhaven yang diselimuti hujan abu serta berbagai wilayah berbahaya mulai dari rawa beracun, hutan spora, lembah api, dataran es, hingga ruang takhta.",
+      "Sebagai penyintas, Anda berinteraksi dengan NPC seperti Elara, Vektor, Gael, Brog, dan Aell untuk mengambil misi, meningkatkan perlengkapan, serta menaklukkan bos penjaga di tiap dungeon demi mengungkap rahasia Mahkota Hampa.",
+    ],
+    mechanicsGuide:
+      "Pertarungan mengandalkan manajemen Stamina yang ketat: tebasan pedang ringan (Klik Kiri), skill berat Ash Cleave (Klik Kanan), serta Dodge Roll (Spasi) yang memicu i-frame dan Perfect Dodge Slow-Mo bila timing menghindar tepat. Progres karakter, inventaris, dan misi tersimpan otomatis di browser.",
+    strategyTips: [
+      "Sisakan minimal 15 Stamina saat menghadapi bos agar selalu bisa melakukan Dodge Roll dan tidak terkena status Fatigue.",
+      "Manfaatkan Perfect Dodge (Spasi tepat sebelum serangan musuh mendarat) untuk memicu efek slow-motion dan membalas dengan Ash Cleave.",
+      "Selalu isi slot hotbar 1 sampai 4 dengan potion HP dan Stamina sebelum memasuki portal stage atau dungeon baru.",
+    ],
+    faqs: [
+      {
+        q: "Apakah progres petualangan di Ashes of Oakhaven tersimpan otomatis?",
+        a: "Ya, level karakter, posisi peta, item tas, dan status quest otomatis tersimpan di localStorage browser Anda.",
+      },
+      {
+        q: "Bagaimana cara mengaktifkan Perfect Dodge Slow-Mo?",
+        a: "Tekan Spasi tepat saat serangan musuh hampir mengenai karakter Anda untuk mengaktifkan i-frame dan perlambatan waktu singkat.",
+      },
+      {
+        q: "Perangkat apa yang paling cocok untuk memainkan Ashes of Oakhaven?",
+        a: "Game ini dirancang untuk kontrol penuh keyboard (WASD, Spasi, Shift, 1-4, E, B/I) dan mouse (Klik Kiri/Kanan) di PC atau laptop.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -821,6 +849,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "How many fruit tiers exist?", a: "Nine tropical tiers progress from tiny Duku at tier 1 up to King Durian at tier 9." },
       { q: "What happens when two King Durians collide?", a: "Both clear in a festive +150 point burst that frees crucial basket space." },
       { q: "When does the game trigger Game Over?", a: "If settled fruits remain above the top danger line for 2 continuous seconds." },
+    ],
+  },
+  "ashes-of-oakhaven": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Ashes of Oakhaven: The Hollow Crown drops you into an ash-covered dark fantasy world spanning haunted swamps, spore forests, fiery depths, frozen wastes, and the final throne room.",
+      "Speak with village survivors, complete quests, upgrade weapons and potions, and challenge multi-phase bosses across dungeons directly in your browser.",
+    ],
+    mechanicsGuide:
+      "Combat revolves around disciplined stamina management: weave light slashes (Left Click), heavy Ash Cleave strikes (Right Click), and timed Dodge Rolls (Space) that reward Perfect Dodges with brief slow-motion.",
+    strategyTips: [
+      "Keep at least 15 stamina in reserve during boss patterns so you never get caught in Fatigue without a dodge.",
+      "Trigger Perfect Dodge right before an enemy blow lands to open a slow-mo window for Ash Cleave.",
+      "Equip HP and Stamina potions in hotbar slots 1 to 4 before entering new stage portals.",
+    ],
+    faqs: [
+      { q: "Does Ashes of Oakhaven save my RPG progress?", a: "Yes, your character stats, inventory, quests, and map progress are automatically stored in browser localStorage." },
+      { q: "How do I trigger Perfect Dodge slow-motion?", a: "Press Space right as an enemy attack is about to connect to gain invulnerability frames and brief slow-mo." },
+      { q: "What controls are recommended?", a: "Keyboard (WASD, Space, Shift, 1-4, E, B/I) and mouse (Left/Right Click) on desktop or laptop give the best experience." },
     ],
   },
 };

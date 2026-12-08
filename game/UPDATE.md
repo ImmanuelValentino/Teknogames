@@ -1,4 +1,8 @@
 # Update Game
+## [3.20.0] - 2026-12-08
+### Added (Integrasi Game Baru: Ashes of Oakhaven: The Hollow Crown)
+- **Ashes of Oakhaven (`public/games/ashes-of-oakhaven/`, kategori `adventure`):** Mengintegrasikan game 2D Action RPG ke portal Teknogames dengan penyesuaian `noindex, follow` + canonical `/games/play/ashes-of-oakhaven`, penyimpanan `localStorage` tanpa ketergantungan endpoint PHP `api/*.php`, thumbnail `600x400` (`preview.png` & `.webp`), serta metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.19.1] - 2026-12-08
 ### Added (Google Search Console Site Verification)
 - **Verifikasi GSC (`src/app/layout.tsx`):** Menambahkan `verification.google` (`Ah1PLcbGLxlQMDSBQG6VOTwoCrGjzWJOaTLr8d6L8g0`) pada `metadata` RootLayout agar tag `<meta name="google-site-verification" ... />` ter-render di seluruh halaman.

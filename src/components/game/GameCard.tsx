@@ -47,6 +47,8 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-teal-500 via-emerald-700 to-slate-800";
     case "buah-nusantara-merge":
       return "from-amber-500 via-orange-600 to-yellow-600";
+    case "ashes-of-oakhaven":
+      return "from-stone-700 via-red-900 to-amber-800";
     default:
       switch (category) {
         case "arcade":
