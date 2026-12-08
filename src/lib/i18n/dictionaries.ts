@@ -127,6 +127,10 @@ export const idDictionary = {
     randomPlay: "Main Acak",
     leaderboard: "Papan Skor",
     favorites: "Favorit",
+    about: "Tentang TeknoGame",
+    privacyPolicy: "Kebijakan Privasi",
+    terms: "Syarat & Ketentuan",
+    contact: "Hubungi Kami",
     partnerTitle: "Partner Teknologi Resmi",
     partnerDesc: "Didukung oleh PT Teknotama Prakarsa Mulia, penyedia solusi infrastruktur teknologi informasi, sistem awan, keamanan data, dan pengembangan perangkat lunak khusus untuk mendukung bisnis Anda.",
     visitButton: "Kunjungi teknotama.com",
@@ -313,6 +317,41 @@ export const idDictionary = {
         touch: "Tahan dan geser jari antar kotak terminal untuk menyambung jalur",
       },
     },
+    "undercover": {
+      description: "Game deduksi sosial berburu kata rahasia! Tebak siapa agen Undercover dan Mr. White di antara pemain secara offline maupun room online.",
+      controlsGuide: {
+        keyboard: ["Klik Kartu Pemain & Ketik Petunjuk / Pilihan Voting"],
+        touch: "Tap kartu pemain & pilih tersangka lewat layar perangkat",
+      },
+    },
+    "tetris": {
+      description: "Stacker puzzle kompetitif bergaya cyber neon dengan fisika SRS+, 7-Bag, T-Spin, Back-to-Back, dan kustomisasi DAS/ARR/SDF.",
+      controlsGuide: {
+        keyboard: ["Panah Kiri/Kanan : Geser", "Panah Atas/X : Putar CW", "Z/Ctrl : CCW", "A : 180", "Space : Hard Drop", "C/Shift : Hold"],
+        touch: "Geser & tap kanvas atau gunakan tombol kontrol virtual di layar",
+      },
+    },
+    "garuda-penalty": {
+      description: "Adu penalti dramatis di stadion Gelora malam hari! Taklukkan 3 babak turnamen melawan kiper AI progresif atau duel lokal 2 pemain.",
+      controlsGuide: {
+        keyboard: ["Panah / WASD : Arahkan Target Tendangan", "Tahan Spasi : Atur Kekuatan & Lepas untuk Menendang", "Q/W/E/A/S/D : Lompatan Kiper Saat Bertahan"],
+        touch: "Klik atau geser langsung ke sudut gawang untuk menendang atau menepis bola",
+      },
+    },
+    "smash-badminton": {
+      description: "Duel bulu tangkis 2D cepat ala Istora Senayan! Padukan pukulan Lob jauh, Dropshot tipis di net, dan Jumping Smash melawan AI atau 2 pemain.",
+      controlsGuide: {
+        keyboard: ["P1: A/D Gerak, W Lompat, Space/F Lob, R Drop, G Smash", "P2 (Duel): Panah Kiri/Kanan/Atas, K Lob, J Drop, L Smash"],
+        touch: "Gunakan tombol arah gerak, Jump, Drop, Lob, dan Smash di bawah arena",
+      },
+    },
+    "buah-nusantara-merge": {
+      description: "Jatuhkan dan gabungkan buah tropis Indonesia berfisika 2D mulai dari Duku, Rambutan, Salak, Manggis, hingga menjadi Durian Raja!",
+      controlsGuide: {
+        keyboard: ["Panah Kiri/Kanan atau A/D : Geser Posisi Buah", "Spasi / Panah Bawah : Jatuhkan Buah"],
+        touch: "Geser jari di atas keranjang untuk membidik lalu lepas untuk menjatuhkan",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -436,6 +475,10 @@ export const enDictionary: Dictionary = {
     randomPlay: "Random Play",
     leaderboard: "Leaderboard",
     favorites: "Favorites",
+    about: "About TeknoGame",
+    privacyPolicy: "Privacy Policy",
+    terms: "Terms of Service",
+    contact: "Contact Us",
     partnerTitle: "Official Technology Partner",
     partnerDesc: "Backed by PT Teknotama Prakarsa Mulia, a trusted provider of enterprise IT infrastructure, cloud systems, cyber security, and bespoke software development to empower your business.",
     visitButton: "Visit teknotama.com",
@@ -620,6 +663,41 @@ export const enDictionary: Dictionary = {
       controlsGuide: {
         keyboard: ["Click & Drag mouse between terminals"],
         touch: "Hold and swipe between terminal nodes to wire",
+      },
+    },
+    "undercover": {
+      description: "Word-based social deduction party game! Uncover hidden Undercover agents and Mr. White across offline pass-and-play or online rooms.",
+      controlsGuide: {
+        keyboard: ["Click & Type Clues / Vote Suspects"],
+        touch: "Tap player cards & submit clues on screen",
+      },
+    },
+    "tetris": {
+      description: "Competitive neon stacker puzzle featuring SRS+ wall kicks, 7-Bag generator, T-Spin bonuses, Back-to-Back chains, and custom DAS/ARR/SDF.",
+      controlsGuide: {
+        keyboard: ["Left/Right Arrows : Move", "Up/X : Rotate CW", "Z/Ctrl : Rotate CCW", "A : 180 Spin", "Space : Hard Drop", "C/Shift : Hold"],
+        touch: "Swipe and tap canvas or use virtual mobile buttons on screen",
+      },
+    },
+    "garuda-penalty": {
+      description: "Dramatic night-stadium penalty shootout! Conquer 3 progressive AI tournament stages or challenge friends in local 2-player duels.",
+      controlsGuide: {
+        keyboard: ["Arrows / WASD : Aim Corner", "Hold Space : Power & Shoot", "Q/W/E/A/S/D : Keeper Dive"],
+        touch: "Tap or swipe directly toward any goal corner to shoot or dive",
+      },
+    },
+    "smash-badminton": {
+      description: "Fast-paced 2D Istora badminton duel! Combine deep clears, tight net dropshots, and jumping smashes against AI or 2-player local rival.",
+      controlsGuide: {
+        keyboard: ["P1: A/D Move, W Jump, Space/F Clear, R Drop, G Smash", "P2: Arrow keys, K Clear, J Drop, L Smash"],
+        touch: "Use on-screen movement, Jump, Drop, Clear, and Smash buttons",
+      },
+    },
+    "buah-nusantara-merge": {
+      description: "Physics drop-and-merge tropical puzzle! Combine Duku, Rambutan, Snake Fruit, and Mangosteen all the way to King Durian!",
+      controlsGuide: {
+        keyboard: ["Left/Right Arrows or A/D : Aim Drop", "Space / Down Arrow : Drop Fruit"],
+        touch: "Slide finger over the basket to aim and release to drop",
       },
     },
   },

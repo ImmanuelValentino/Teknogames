@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import { ArrowLeft, Gamepad2, Compass, Puzzle, Zap, Coffee, Dumbbell } from "lucide-react";
 import { Game, GameCategory } from "@/types/game";
+import { getCategoryEditorial } from "@/lib/games-editorial";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 import GameGrid from "@/components/game/GameGrid";
 
@@ -27,6 +28,7 @@ export default function CategoryView({
 }: CategoryViewProps) {
   const { lang, t } = useTranslation();
   const catLabel = getLocalizedCategoryLabel(categoryId, lang);
+  const editorial = getCategoryEditorial(categoryId, lang);
 
   const getCategoryHeroIcon = (id: GameCategory) => {
     switch (id) {
@@ -112,6 +114,29 @@ export default function CategoryView({
           title={lang === "en" ? `${catLabel} Games` : `Permainan ${catLabel}`}
         />
       )}
+
+      {/* Editorial Panduan Kategori */}
+      <article className="card-natural p-6 sm:p-8 space-y-3">
+        <span className="section-kicker">{editorial.kicker}</span>
+        <h2 className="font-heading text-lg sm:text-xl font-bold text-white">
+          {editorial.title}
+        </h2>
+        <div className="space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed max-w-4xl">
+          {editorial.paragraphs.map((p, idx) => (
+            <p key={idx}>{p}</p>
+          ))}
+        </div>
+        <div className="pt-1 flex flex-wrap gap-2">
+          {editorial.highlights.map((h, idx) => (
+            <span
+              key={idx}
+              className="inline-flex items-center rounded-full border border-[#d9141d]/40 px-3 py-1 text-[11px] font-semibold text-[#d9141d]"
+            >
+              {h}
+            </span>
+          ))}
+        </div>
+      </article>
     </div>
   );
 }

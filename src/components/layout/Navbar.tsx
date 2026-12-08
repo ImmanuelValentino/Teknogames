@@ -85,16 +85,16 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 glass-nav">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-[68px]">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between gap-2 h-[68px] min-w-0">
           {/* Brand */}
-          <div className="flex items-center shrink-0">
+          <div className="flex items-center min-w-0 shrink-0">
             <Link
               href="/"
-              className="navbar-brand flex items-center gap-2.5 group select-none"
+              className="navbar-brand flex items-center gap-1.5 sm:gap-2.5 group select-none"
               title="Tekno Game"
             >
-              <div className="relative w-9 h-9 sm:w-10 sm:h-10 shrink-0">
+              <div className="relative w-8 h-8 sm:w-10 sm:h-10 shrink-0">
                 <Image
                   src="/games/TeknoGame_logo_red.png"
                   alt="Logo Tekno Game"
@@ -106,10 +106,10 @@ export default function Navbar() {
               </div>
               <div className="leading-tight">
                 <div className="flex items-baseline gap-1">
-                  <span className="font-heading text-xl font-bold tracking-tight text-white sm:text-[1.35rem]">
+                  <span className="font-heading text-lg sm:text-[1.35rem] font-bold tracking-tight text-white">
                     Tekno
                   </span>
-                  <span className="navbar-brand-accent font-heading text-xl font-bold tracking-tight sm:text-[1.35rem]">
+                  <span className="navbar-brand-accent font-heading text-lg sm:text-[1.35rem] font-bold tracking-tight">
                     Game
                   </span>
                 </div>
@@ -202,10 +202,10 @@ export default function Navbar() {
           </nav>
 
           {/* Sisi Kanan: Theme Toggle, Language Switcher, Link Sponsor teknotama.com */}
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {/* Language Switcher ID | EN */}
             <div
-              className={`flex h-11 items-center rounded-full border p-1 text-xs font-bold transition-colors ${
+              className={`flex h-10 sm:h-11 items-center rounded-full border p-0.5 sm:p-1 text-[11px] sm:text-xs font-bold transition-colors ${
                 theme === "dark"
                     ? "border-[#51535c] bg-[#2b2d34]"
                     : "border-[#e5d9d5] bg-[#fffafa]"
@@ -216,7 +216,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLang("id")}
-                className={`h-full px-2.5 rounded-full transition-all text-xs font-bold ${
+                className={`h-full px-2 sm:px-2.5 rounded-full transition-all text-[11px] sm:text-xs font-bold ${
                   lang === "id"
                     ? "bg-[#d9141d] text-white shadow-sm"
                     : theme === "dark"
@@ -231,7 +231,7 @@ export default function Navbar() {
               <button
                 type="button"
                 onClick={() => setLang("en")}
-                className={`h-full px-2.5 rounded-full transition-all text-xs font-bold ${
+                className={`h-full px-2 sm:px-2.5 rounded-full transition-all text-[11px] sm:text-xs font-bold ${
                   lang === "en"
                     ? "bg-[#d9141d] text-white shadow-sm"
                     : theme === "dark"
@@ -248,7 +248,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={toggleTheme}
-              className={`navbar-theme-toggle flex h-11 w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors ${
+              className={`navbar-theme-toggle flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors ${
                 theme === "dark"
                   ? "border-[#51535c] bg-[#2b2d34] text-[#fffafa]"
                   : "border-[#e5d9d5] bg-[#fffafa] text-[#101010]"

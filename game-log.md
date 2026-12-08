@@ -1,3 +1,36 @@
+### 2026-12-08 - Buah Nusantara Merge (Physics Drop & Merge Tropical Puzzle)
+- **Folder Game:** public/games/buah-nusantara-merge
+- **Deskripsi:** Game Teka-Teki / Kasual Single-File HTML5 (public/games/buah-nusantara-merge/index.html) dengan fisika tumbukan lingkaran 2D multi-substep: menggabungkan 9 tingkatan buah Nusantara (Duku, Rambutan, Salak, Manggis, Belimbing, Jambu Merah, Mangga Harumanis, Nanas, hingga Durian Raja), ledakan jackpot Double Durian +150, garis batas bahaya 2 detik, combo berantai, Web Audio synth + mute toggle, kontrol sentuh & keyboard (A/D/Panah + Spasi), skor `teknogames_buah-nusantara-merge_highscore` + `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji) + AdSense Auto Ads `ca-pub-2185327779136938`
+  - [x] 9 Tingkat Buah Nusantara dengan Grafis Vektor Canvas 2D & Animasi Roll
+  - [x] Web Audio Pop Synth, Dukungan ID/EN (`LANG_CHANGE`), & UI Adaptif `360x640`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `src/lib/games-data.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-08 - Smash Badminton: Istora Clash (Sports Badminton 1P & 2P)
+- **Folder Game:** public/games/smash-badminton
+- **Deskripsi:** Game Olahraga Bulu Tangkis 2D Single-File HTML5 (public/games/smash-badminton/index.html) berlatar arena Istora dengan fisika hambatan udara shuttlecock (*exponential drag + gravity*), 3 variasi pukulan (Lob, Net Dropshot, Jumping Smash), 3 level AI (Klub, Pelatnas, Juara Dunia), Mode Duel Lokal 2 Pemain (1 keyboard), kontrol tombol sentuh mobile lengkap, Web Audio synth, skor `teknogames_smash-badminton_highscore` + `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji) + AdSense Auto Ads `ca-pub-2185327779136938`
+  - [x] Fisika Shuttlecock Aerodinamis, Net Tape Bounce, Jumping Smash + Camera Shake
+  - [x] Mode Turnamen 1P (3 Tier AI) & Mode 2P Lokal + Kontrol Sentuh `360x640`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Kategori `sports` di `src/lib/games-data.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-08 - Garuda Penalty: Adu Penalti Nusantara (Sports Shootout 1P & 2P)
+- **Folder Game:** public/games/garuda-penalty
+- **Deskripsi:** Game Olahraga Sepak Bola Single-File HTML5 (public/games/garuda-penalty/index.html) berlatar stadion malam Gelora: 3 babak turnamen melawan kiper AI progresif (Zona Nusantara, Semifinal Asia, Final Dunia) dengan format best-of-5 + sudden death, peran bergantian Penendang (drag/swipe/powerbar/curve) & Kiper (membaca *telegraph* gerak penendang), serta Mode Duel Lokal 2 Pemain (*blind pick* bergantian), Web Audio synth, skor `teknogames_garuda-penalty_highscore` + `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji) + AdSense Auto Ads `ca-pub-2185327779136938`
+  - [x] Mode Turnamen 1P (3 Babak Progresif) & Mode 2P Lokal Blind-Pick + Sudden Death
+  - [x] Efek Jaring Melentur, Penonton Stadion, Kontrol Sentuh & Keyboard Lengkap
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Kategori `sports` di `src/lib/games-data.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-07 - Tekno Tetris: Cyber Neon Competitive Stacker (SRS+, 7-Bag, Handling)
 - **Folder Game:** public/games/tetris
 - **Deskripsi:** Game baru bergenre Puzzle / Arcade kompetitif Single-File HTML5 (public/games/tetris/index.html) mengadopsi standar fisika TETR.IO: board 10x20 + 20 baris buffer, 7-Bag randomizer, SRS+ wall kick (termasuk I-piece simetris dan rotasi 180 derajat), Lock Delay 500ms (maks 15 move reset), sub-frame DAS/ARR/SDF handling dengan menu pengaturan (	eknogames_tetris_handling), deteksi T-Spin (Mini/Single/Double/Triple), B2B 1.5x, Combo, All Clear, Web Audio API synth, dan skor 	eknogames_tetris_highscore + postMessage GAME_OVER.
@@ -41,9 +74,11 @@
 - **Dibuat oleh:** AI Agent
 ### 2026-11-30 - Werewolf: Hotfix Restore Session Saat Ctrl+R (Hapus Sisa ipKey & Sync Parent URL)
 - **Folder Game:** public/games/werewolf
-- **Deskripsi:** Memperbaiki bug ReferenceError: ipKey is not defined pada estoreSessionOnLoad() di online-supabase.js yang menyebabkan pemulihan sesi gagal secara diam-diam saat halaman di-refresh (Ctrl+R), serta menyinkronkan parameter URL ?room=...&pid=... ke window.parent (jika dimainkan di dalam iframe /play/werewolf).
+- **Deskripsi:** Memperbaiki bug ReferenceError: ipKey is not defined pada 
+estoreSessionOnLoad() di online-supabase.js yang menyebabkan pemulihan sesi gagal secara diam-diam saat halaman di-refresh (Ctrl+R), serta menyinkronkan parameter URL ?room=...&pid=... ke window.parent (jika dimainkan di dalam iframe /play/werewolf).
 - **Fitur Utama:**
-  - [x] Fix ReferenceError: ipKey pada estoreSessionOnLoad()
+  - [x] Fix ReferenceError: ipKey pada 
+estoreSessionOnLoad()
   - [x] Sinkronisasi Parameter ?room=&pid= ke Parent Frame
 - **Status Akhir:** READY
 - **Dibuat oleh:** AI Agent

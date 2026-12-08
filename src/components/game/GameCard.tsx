@@ -41,6 +41,12 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-fuchsia-500 via-pink-600 to-rose-600";
     case "tekno-memory":
       return "from-red-600 via-rose-700 to-purple-800";
+    case "garuda-penalty":
+      return "from-emerald-600 via-green-700 to-red-700";
+    case "smash-badminton":
+      return "from-teal-500 via-emerald-700 to-slate-800";
+    case "buah-nusantara-merge":
+      return "from-amber-500 via-orange-600 to-yellow-600";
     default:
       switch (category) {
         case "arcade":

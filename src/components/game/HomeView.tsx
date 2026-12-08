@@ -23,7 +23,6 @@ const GoogleAdSlot = dynamic(() => import("@/components/ads/GoogleAdSlot"), {
 import { CATEGORIES, INITIAL_GAMES } from "@/lib/games-data";
 import { GameCategory, Game } from "@/types/game";
 import { getLocalScores, getLocalFavorites } from "@/lib/local-storage";
-import { getGamePortalUrl } from "@/lib/site";
 import { fetchGameOrder, getCachedGameOrder } from "@/lib/cms-supabase";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 
@@ -185,35 +184,8 @@ export default function HomePage() {
       ? games
       : games.filter((g) => g.category === selectedCategory);
 
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: "Tekno Game",
-    alternateName: "Portal Permainan Tekno Game",
-    url: getGamePortalUrl(),
-    description:
-      "Portal permainan web HTML5 resmi persembahan PT Teknotama Prakarsa Mulia. Mainkan permainan gratis tanpa instalasi.",
-    publisher: {
-      "@type": "Organization",
-      name: "PT Teknotama Prakarsa Mulia",
-      url: "https://teknotama.com",
-      logo: getGamePortalUrl("/TeknoGame_logo_red.png"),
-    },
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${getGamePortalUrl()}/?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
-  };
-
   return (
     <div className="pt-5 sm:pt-8">
-      {/* Skrip SEO JSON-LD Structured Data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-
       {/* 1. Hero Section (Split-Hero Modern Sesuai Desain Figma) */}
       <GameHero featuredGames={featuredGames} />
 

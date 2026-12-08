@@ -102,6 +102,26 @@ export default function Footer() {
                   {t.footer.favorites}
                 </Link>
               </li>
+              <li>
+                <Link href="/about" className="hover:text-white transition-colors">
+                  {t.footer.about}
+                </Link>
+              </li>
+              <li>
+                <Link href="/privacy-policy" className="hover:text-white transition-colors">
+                  {t.footer.privacyPolicy}
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" className="hover:text-white transition-colors">
+                  {t.footer.terms}
+                </Link>
+              </li>
+              <li>
+                <Link href="/contact" className="hover:text-white transition-colors">
+                  {t.footer.contact}
+                </Link>
+              </li>
             </ul>
           </div>
 
@@ -130,7 +150,19 @@ export default function Footer() {
         {/* Baris Bawah */}
         <div className="flex flex-col items-center justify-between gap-2 pt-4 text-slate-400 text-[11px] sm:flex-row">
           <p>{t.footer.copyright}</p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+            <Link href="/about" className="hover:text-white transition-colors">
+              {t.footer.about}
+            </Link>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              {t.footer.privacyPolicy}
+            </Link>
+            <Link href="/terms" className="hover:text-white transition-colors">
+              {t.footer.terms}
+            </Link>
+            <Link href="/contact" className="hover:text-white transition-colors">
+              {t.footer.contact}
+            </Link>
             <a
               href="https://teknotama.com"
               target="_blank"

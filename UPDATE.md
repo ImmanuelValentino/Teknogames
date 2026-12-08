@@ -12,6 +12,26 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.19.0] - 2026-12-08
+### Added (3 New HTML5 Games, 4 AdSense Trust Pages, Editorial Guides & FAQ Schema)
+- **3 Game HTML5 Standalone Baru (0 CDN, 0 Emoji, Dual-Input, Web Audio Synth, ID/EN):**
+  - **Garuda Penalty (`public/games/garuda-penalty/index.html`, kategori `sports`):** Turnamen adu penalti 3 babak (Zona Nusantara -> Asia -> Dunia) + Sudden Death & Duel Lokal 2 Pemain (*blind-pick*), tendangan *curve/spin*, *powerbar*, *telegraph* kiper, skor `teknogames_garuda-penalty_highscore`, dan `postMessage` `GAME_OVER`.
+  - **Smash Badminton: Istora Clash (`public/games/smash-badminton/index.html`, kategori `sports`):** Bulu tangkis 2D berfisika *air-drag* shuttlecock dengan Lob, Dropshot, dan Jumping Smash, 3 tier AI + Duel Lokal 2 Pemain (1 keyboard) + kontrol sentuh mobile.
+  - **Buah Nusantara Merge (`public/games/buah-nusantara-merge/index.html`, kategori `casual`):** Teka-teki fisika *drop-and-merge* 9 tingkat evolusi buah lokal (Duku hingga Durian Raja), combo berantai, ledakan *Double Durian Raja* `+150`, dan batas bahaya 2 detik.
+  - Seluruh thumbnail `600x400` (`preview.png` & `.webp`) dibuat pada seluruh jalur aset portal (`public/games/<slug>/preview.png`, `public/images/games/<slug>.*`, `public/games/images/games/<slug>.webp`) dan didaftarkan di `src/lib/games-data.ts` & `GameCard.tsx`.
+- **4 Halaman Kepercayaan & Kebijakan AdSense (`src/components/layout/TrustPageView.tsx`):**
+  - Menambahkan rute `/about`, `/privacy-policy` (memuat pengungkapan cookie periklanan Google AdSense `ca-pub-2185327779136938` & opt-out `adssettings.google.com` + `aboutads.info`, penyimpanan lokal tanpa login, serta kontak `admin@teknotama.com`), `/terms`, dan `/contact`, lengkap dengan tautan di `Footer.tsx` & `sitemap.ts` (28 URL total).
+- **Konten Editorial Unik 17 Game & Pengantar Kategori (`src/lib/games-editorial.ts`, `PlayPageView.tsx`, `CategoryView.tsx`):**
+  - Menulis panduan cerita, mekanik skor, 3 tips taktis, dan 3 FAQ spesifik (ID & EN) untuk seluruh 17 game (14 eksisting + 3 baru), serta menyinkronkan JSON-LD `FAQPage` pada `src/app/play/[slug]/page.tsx`.
+
+### Changed & Fixed (Technical SEO, Canonical URL & Mobile UI Polish)
+- **Canonical & URL Helpers (`src/lib/site.ts`, `src/app/layout.tsx`, `src/app/page.tsx`, `src/components/game/HomeView.tsx`):**
+  - Menyeragamkan URL kanonik beranda menjadi `https://teknotama.com/games/` (mengakhiri 301 loop), menghapus skrip `window.history.replaceState` yang memotong trailing slash, menghapus duplikat JSON-LD `WebSite` di `HomeView.tsx`, serta menambahkan `getGameAssetUrl` / `getGameThumbnailUrl` untuk mencegah path gambar `/games/games/`.
+- **Metadata Kategori & Game (`src/app/category/[category]/page.tsx`, `src/app/play/[slug]/page.tsx`):**
+  - Memastikan kategori kosong otomatis diset `noindex, follow`, menambahkan `isAccessibleForFree: true` & `playMode` pada schema `VideoGame`, serta menjaga panjang `<title>` (`<= 62` karakter) dan `description` (`<= 158` karakter).
+- **Keamanan Indeks Iframe (`public/.htaccess`):** Memperbaiki regex `X-Robots-Tag "noindex, follow"` menjadi `m#^/games/(?:games/)?[^/]+/index\.html$#`.
+- **Responsive Mobile 360px (`src/components/layout/Navbar.tsx`):** Mengoptimalkan padding/gap/logo header pada viewport `360x640` sehingga bebas *horizontal overflow*.
+
 ## [3.18.0] - 2026-12-07
 ### Changed (SEO Technical Overhaul & Deduplication)
 - **Root Layout & Homepage ([src/app/layout.tsx](src/app/layout.tsx), [src/app/page.tsx](src/app/page.tsx), [src/components/game/HomeView.tsx](src/components/game/HomeView.tsx)):**
@@ -253,7 +273,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-24
 
@@ -285,7 +306,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
@@ -322,7 +344,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
@@ -362,7 +385,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
@@ -408,7 +432,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
@@ -469,7 +494,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)
@@ -533,7 +559,8 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 ## [3.15.7] - 2026-11-30
 ### Fixed (Werewolf Restore Session ReferenceError & Parent URL Sync)
 - **Hotfix Restore Session ([public/games/werewolf/online-supabase.js](public/games/werewolf/online-supabase.js)):**
-  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam estoreSessionOnLoad() saat Ctrl+R.
+  - Menghapus sisa pemanggilan saveSessionCache(..., ipKey) yang memicu ReferenceError: ipKey is not defined di dalam 
+estoreSessionOnLoad() saat Ctrl+R.
   - Menyinkronkan parameter URL ?room=...&pid=... ke window.parent (same-origin iframe /play/werewolf) agar sesi tetap pulih setelah refresh maupun reopen tab.
 ## [3.15.6] - 2026-11-30
 ### Changed (Werewolf Per-Tab Session via sessionStorage + URL Params)

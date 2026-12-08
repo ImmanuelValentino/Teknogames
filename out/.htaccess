@@ -22,7 +22,7 @@ Options -Indexes
 # 3. NOINDEX HEADER UNTUK IFRAME GAME & ADMIN
 <IfModule mod_headers.c>
   <FilesMatch "^index\.html$">
-    <If "%{REQUEST_URI} =~ m#^/games/[^/]+/index\.html$#">
+    <If "%{REQUEST_URI} =~ m#^/games/(?:games/)?[^/]+/index\.html$#">
       Header set X-Robots-Tag "noindex, follow"
     </If>
   </FilesMatch>

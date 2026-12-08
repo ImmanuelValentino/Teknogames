@@ -2,7 +2,7 @@ import React from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { getGamesByCategory, CATEGORIES } from "@/lib/games-data";
-import { getGamePortalUrl } from "@/lib/site";
+import { getGamePortalUrl, getGameThumbnailUrl } from "@/lib/site";
 import CategoryView from "@/components/game/CategoryView";
 
 interface CategoryPageProps {
@@ -29,9 +29,21 @@ export async function generateMetadata({
   }
 
   const games = getGamesByCategory(category);
-  const title = `Game ${validCat.label} Online Gratis`;
-  const description = `Mainkan ${games.length} game ${validCat.label.toLowerCase()} HTML5 gratis tanpa download langsung di browser melalui portal Teknogames.`;
+  const isEmpty = games.length === 0;
+  const title = `Game ${validCat.label} Online Gratis Tanpa Download`;
+  const featuredList = games
+    .slice(0, 3)
+    .map((g) => g.title.split(":")[0])
+    .join(", ");
+  const rawDescription = isEmpty
+    ? `Koleksi game ${validCat.label.toLowerCase()} HTML5 gratis di Teknogames sedang disiapkan.`
+    : `Mainkan ${games.length} game ${validCat.label.toLowerCase()} online gratis seperti ${featuredList} langsung di browser tanpa download.`;
+  const description =
+    rawDescription.length > 158
+      ? `${rawDescription.slice(0, 155).trimEnd()}...`
+      : rawDescription;
   const canonicalUrl = getGamePortalUrl(`/category/${validCat.id}`);
+  const previewImage = getGameThumbnailUrl(games[0]?.slug || "");
 
   return {
     title,
@@ -40,10 +52,10 @@ export async function generateMetadata({
       canonical: canonicalUrl,
     },
     robots: {
-      index: true,
+      index: !isEmpty,
       follow: true,
       googleBot: {
-        index: true,
+        index: !isEmpty,
         follow: true,
         "max-image-preview": "large",
       },
@@ -57,7 +69,7 @@ export async function generateMetadata({
       description,
       images: [
         {
-          url: getGamePortalUrl(games[0]?.thumbnailUrl || "/TeknoGame_logo_red.png"),
+          url: previewImage,
           alt: `Kategori Game ${validCat.label} - Teknogames`,
         },
       ],
@@ -66,7 +78,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${title} | Teknogames`,
       description,
-      images: [getGamePortalUrl(games[0]?.thumbnailUrl || "/TeknoGame_logo_red.png")],
+      images: [previewImage],
     },
   };
 }

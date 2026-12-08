@@ -268,6 +268,62 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Geser & tap kanvas atau gunakan tombol kontrol virtual di layar",
     },
   },
+  // 15. Garuda Penalty (Sports)
+  {
+    id: "garuda-penalty",
+    slug: "garuda-penalty",
+    title: "Garuda Penalty: Adu Penalti Nusantara",
+    description: "Adu penalti dramatis di stadion Gelora malam hari! Taklukkan 3 babak turnamen melawan kiper AI progresif atau duel lokal 2 pemain.",
+    category: "sports",
+    thumbnailUrl: "/games/garuda-penalty/preview.png",
+    gamePath: "/games/garuda-penalty/index.html",
+    playCount: 1850,
+    likesCount: 240,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: ["Panah / WASD : Arahkan Target Tendangan", "Tahan Spasi : Atur Kekuatan & Lepas untuk Menendang", "Q/W/E/A/S/D : Lompatan Kiper Saat Bertahan"],
+      touch: "Klik atau geser langsung ke sudut gawang untuk menendang atau menepis bola",
+    },
+  },
+  // 16. Smash Badminton (Sports)
+  {
+    id: "smash-badminton",
+    slug: "smash-badminton",
+    title: "Smash Badminton: Istora Clash",
+    description: "Duel bulu tangkis 2D cepat ala Istora Senayan! Padukan pukulan Lob jauh, Dropshot tipis di net, dan Jumping Smash melawan AI atau 2 pemain.",
+    category: "sports",
+    thumbnailUrl: "/games/smash-badminton/preview.png",
+    gamePath: "/games/smash-badminton/index.html",
+    playCount: 1640,
+    likesCount: 215,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: ["P1: A/D Gerak, W Lompat, Space/F Lob, R Drop, G Smash", "P2 (Duel): Panah Kiri/Kanan/Atas, K Lob, J Drop, L Smash"],
+      touch: "Gunakan tombol arah gerak, Jump, Drop, Lob, dan Smash di bawah arena",
+    },
+  },
+  // 17. Buah Nusantara Merge (Casual)
+  {
+    id: "buah-nusantara-merge",
+    slug: "buah-nusantara-merge",
+    title: "Buah Nusantara Merge",
+    description: "Jatuhkan dan gabungkan buah tropis Indonesia berfisika 2D mulai dari Duku, Rambutan, Salak, Manggis, hingga menjadi Durian Raja!",
+    category: "casual",
+    thumbnailUrl: "/games/buah-nusantara-merge/preview.png",
+    gamePath: "/games/buah-nusantara-merge/index.html",
+    playCount: 2120,
+    likesCount: 280,
+    rating: 4.9,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: ["Panah Kiri/Kanan atau A/D : Geser Posisi Buah", "Spasi / Panah Bawah : Jatuhkan Buah"],
+      touch: "Geser jari di atas keranjang untuk membidik lalu lepas untuk menjatuhkan",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

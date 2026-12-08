@@ -4,6 +4,7 @@ import React from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { Game } from "@/types/game";
+import { getGameEditorial } from "@/lib/games-editorial";
 import GameFrame from "@/components/game/GameFrame";
 import CategoryIcon from "@/components/game/CategoryIcon";
 import GameCard from "@/components/game/GameCard";
@@ -41,6 +42,9 @@ export default function PlayPageView({
   const { lang, t } = useTranslation();
   const localized = getLocalizedGame(game, lang);
   const catLabel = getLocalizedCategoryLabel(game.category, lang);
+  const editorial = getGameEditorial(game.slug, lang);
+  const tipsToShow = editorial?.strategyTips?.length ? editorial.strategyTips : t.play.tips;
+  const faqsToShow = editorial?.faqs?.length ? editorial.faqs : t.play.faqs;
 
   return (
     <div className="pt-6 space-y-6">
@@ -75,17 +79,26 @@ export default function PlayPageView({
 
           {/* Kartu Informasi & Panduan Kendali */}
           <div className="rounded-2xl card-natural p-6 space-y-6 text-slate-300">
-            {/* Bagian 1: Tentang Permainan */}
-            <div>
+            {/* Bagian 1: Tentang Permainan & Mekanik Unik */}
+            <div className="space-y-3">
               <h3 className="font-heading text-base font-bold text-white flex items-center gap-2">
                 <Info className="w-4 h-4 text-[#d9141d]" />
                 <span>
                   {t.play.aboutTitle} {game.title}
                 </span>
               </h3>
-              <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
-                {localized.description} {t.play.aboutSuffix}
-              </p>
+              {editorial ? (
+                <div className="space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+                  {editorial.storyOverview.map((para, idx) => (
+                    <p key={idx}>{para}</p>
+                  ))}
+                  <p>{editorial.mechanicsGuide}</p>
+                </div>
+              ) : (
+                <p className="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                  {localized.description} {t.play.aboutSuffix}
+                </p>
+              )}
             </div>
 
             {/* Bagian 2: Panduan Tombol Kendali */}
@@ -165,14 +178,14 @@ export default function PlayPageView({
               </div>
             </div>
 
-            {/* Bagian 4: Tips Bermain */}
+            {/* Bagian 4: Tips Strategi Spesifik Permainan */}
             <div className="pt-4 border-t border-white/10 space-y-2">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
                 <Lightbulb className="w-4 h-4 text-amber-300" />
                 <span>{t.play.tipsTitle}</span>
               </h4>
-              <ul className="list-disc list-inside space-y-1.5 text-xs text-slate-300 leading-relaxed bg-black/20 p-3.5 rounded-xl border border-white/10">
-                {t.play.tips.map((tip, idx) => (
+              <ul className="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed bg-black/20 p-3.5 rounded-xl border border-white/10">
+                {tipsToShow.map((tip, idx) => (
                   <li key={idx}>{tip}</li>
                 ))}
               </ul>
@@ -215,15 +228,15 @@ export default function PlayPageView({
               </div>
             </div>
 
-            {/* Bagian 6: Pertanyaan Umum (FAQ) */}
+            {/* Bagian 6: Pertanyaan Umum (FAQ Spesifik Game) */}
             <div className="pt-4 border-t border-white/10 space-y-3">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
                 <HelpCircle className="w-4 h-4 text-violet-400" />
                 <span>{t.play.faqTitle}</span>
               </h4>
-              <div className="space-y-2 text-xs">
-                {t.play.faqs.map((faq, idx) => (
-                  <div key={idx} className="bg-black/20 p-3 rounded-xl border border-white/10 space-y-1">
+              <div className="space-y-2 text-xs sm:text-sm">
+                {faqsToShow.map((faq, idx) => (
+                  <div key={idx} className="bg-black/20 p-3.5 rounded-xl border border-white/10 space-y-1">
                     <span className="font-semibold text-white block">{faq.q}</span>
                     <p className="text-slate-300 leading-relaxed">{faq.a}</p>
                   </div>

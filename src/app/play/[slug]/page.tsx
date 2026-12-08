@@ -7,7 +7,8 @@ import {
   getGameBySlug,
   INITIAL_GAMES,
 } from "@/lib/games-data";
-import { getGamePortalPath, getGamePortalUrl } from "@/lib/site";
+import { getGamePortalPath, getGamePortalUrl, getGameThumbnailUrl } from "@/lib/site";
+import { getGameEditorial } from "@/lib/games-editorial";
 import PlayPageView from "@/components/game/PlayPageView";
 
 interface PlayPageProps {
@@ -33,9 +34,10 @@ export async function generateMetadata({
     };
   }
 
-  const seoTitle = `Main ${game.title} Gratis Online`;
+  const seoTitle = `Main ${game.title} Gratis`;
   const rawDesc = `${game.description} Mainkan langsung di browser tanpa instalasi di Teknogames.`;
-  const seoDesc = rawDesc.length > 160 ? `${rawDesc.slice(0, 157).trimEnd()}...` : rawDesc;
+  const seoDesc = rawDesc.length > 158 ? `${rawDesc.slice(0, 155).trimEnd()}...` : rawDesc;
+  const thumbUrl = getGameThumbnailUrl(game.slug, game.thumbnailUrl);
 
   return {
     title: seoTitle,
@@ -60,7 +62,7 @@ export async function generateMetadata({
       type: "website",
       images: [
         {
-          url: getGamePortalUrl(game.thumbnailUrl || "/TeknoGame_logo_red.png"),
+          url: thumbUrl,
           width: 600,
           height: 400,
           alt: `Preview game ${game.title} di Teknogames`,
@@ -71,7 +73,7 @@ export async function generateMetadata({
       card: "summary_large_image",
       title: `${seoTitle} | Teknogames`,
       description: seoDesc,
-      images: [getGamePortalUrl(game.thumbnailUrl || "/TeknoGame_logo_red.png")],
+      images: [thumbUrl],
     },
   };
 }
@@ -88,14 +90,19 @@ export default async function PlayPage({ params }: PlayPageProps) {
     (g) => g.id !== game.id && (g.category === game.category || g.featured)
   ).slice(0, 4);
 
+  const thumbUrl = getGameThumbnailUrl(game.slug, game.thumbnailUrl);
+  const editorial = getGameEditorial(game.slug, "id");
+
   const jsonLdGame = {
     "@context": "https://schema.org",
     "@type": "VideoGame",
     name: game.title,
     description: game.description,
-    image: getGamePortalUrl(game.thumbnailUrl),
+    image: thumbUrl,
     genre: getCategoryLabel(game.category),
     applicationCategory: "Game",
+    playMode: editorial?.playMode || "SinglePlayer",
+    isAccessibleForFree: true,
     gamePlatform: ["Web Browser", "Mobile", "Desktop"],
     operatingSystem: "Peramban web modern yang mendukung HTML5",
     url: getGamePortalUrl(`/play/${game.slug}`),
@@ -126,7 +133,7 @@ export default async function PlayPage({ params }: PlayPageProps) {
         "@type": "ListItem",
         position: 1,
         name: "Teknotama",
-        item: "https://teknotama.com",
+        item: "https://teknotama.com/",
       },
       {
         "@type": "ListItem",
@@ -149,6 +156,22 @@ export default async function PlayPage({ params }: PlayPageProps) {
     ],
   };
 
+  const jsonLdFaq =
+    editorial?.faqs?.length
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: editorial.faqs.map((item) => ({
+            "@type": "Question",
+            name: item.q,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: item.a,
+            },
+          })),
+        }
+      : null;
+
   return (
     <>
       <script
@@ -159,6 +182,12 @@ export default async function PlayPage({ params }: PlayPageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
+      {jsonLdFaq && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
+        />
+      )}
 
       <PlayPageView
         game={game}

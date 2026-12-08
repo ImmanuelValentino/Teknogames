@@ -1,79 +1,55 @@
 1:"$Sreact.fragment"
-3:"static/chunks/246-765138ac6b8e4102.js"
-4:"static/chunks/166-ffd81ba8b38adf3d.js"
-5:"static/chunks/772-7b3b04b120cfcdc3.js"
-6:"static/chunks/804-a07d4cdcbd67094f.js"
-7:"static/chunks/app/layout-989c3a670db694f4.js"
-8:I[5237,["246","$3","166","$4","772","$5","804","$6","177","$7"],"default"]
-9:I[7121,[],""]
-a:I[4581,[],""]
-b:"static/chunks/app/not-found-75e16455e0090d47.js"
-c:I[5589,["246","$3","804","$6","345","$b"],"default"]
-18:"ViewportBoundary"
-19:I[484,[],"$18"]
-1a:"MetadataBoundary"
-1b:I[484,[],"$1a"]
-1c:"$Sreact.suspense"
-:HL["/games/_next/static/css/780e9664d1e9efb4.css","style"]
-2:T409,try {
-              document.documentElement.dataset.theme =
-                localStorage.getItem("teknogame-theme") === "dark" ? "dark" : "light";
-              var savedLang = localStorage.getItem("teknogame-lang");
-              if (savedLang === "en" || savedLang === "id") {
-                document.documentElement.dataset.lang = savedLang;
-                document.documentElement.lang = savedLang;
-              } else {
-                document.documentElement.dataset.lang = "id";
-                document.documentElement.lang = "id";
-              }
-              if (window.location.pathname === "/games/") {
-                window.history.replaceState(
-                  null,
-                  "",
-                  "/games" + window.location.search + window.location.hash
-                );
-              }
-            } catch {
-              document.documentElement.dataset.theme = "light";
-              document.documentElement.dataset.lang = "id";
-              document.documentElement.lang = "id";
-            }e:X
-11:X
-11:C
-14:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Game Petualangan Online Gratis - Teknogames\",\"description\":\"Kumpulan game petualangan HTML5 gratis tanpa instalasi di Teknogames.\",\"url\":\"https://teknotama.com/games/category/adventure\",\"inLanguage\":\"id-ID\",\"mainEntity\":{\"@type\":\"ItemList\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kapal Feri: Island Hopper\",\"url\":\"https://teknotama.com/games/play/kapal-feri\"}]}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Teknogames\",\"item\":\"https://teknotama.com/games\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Petualangan\",\"item\":\"https://teknotama.com/games/category/adventure\"}]}"}}],"$L15"],null,"$L16"]}],"p":"$@17","v":null,"s":"$e"}}]]
-12:[["children",{"s":{"n":"category","t":"d","k":"adventure","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@13","v":"$11","s":"$e"},"c":"$Q14"}]]
-f:[["children",{"s":"category","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@10","v":"$11","s":"$e"},"c":"$Q12"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/games/_next/static/css/780e9664d1e9efb4.css","precedence":"next"}]],["$","html",null,{"lang":"id","suppressHydrationWarning":true,"className":"antialiased dark","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Teknogames\",\"alternateName\":\"Teknotama Games\",\"url\":\"https://teknotama.com/games\",\"description\":\"Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.\",\"inLanguage\":\"id-ID\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","link",null,{"rel":"preconnect","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"preconnect","href":"https://teknotama.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://teknotama.com"}],["$","meta",null,{"name":"google-adsense-account","content":"ca-pub-2185327779136938"}],["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2185327779136938","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"min-h-full","suppressHydrationWarning":true,"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[["$","$Lc",null,{}],[]]}]}]}]]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#170b0d"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Game Petualangan Online Gratis | Teknogames"}],["$","meta","1",{"name":"description","content":"Mainkan 1 game petualangan HTML5 gratis tanpa download langsung di browser melalui portal Teknogames."}],["$","meta","2",{"name":"application-name","content":"Teknogames"}],["$","link","3",{"rel":"author","href":"https://teknotama.com"}],["$","meta","4",{"name":"author","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","5",{"name":"creator","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","6",{"name":"publisher","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-image-preview:large"}],["$","link","9",{"rel":"canonical","href":"https://teknotama.com/games/category/adventure"}],["$","meta","10",{"property":"og:title","content":"Game Petualangan Online Gratis | Teknogames"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}],null]}],null]}],"p":"$@2c","v":null,"s":"$e"}},"a":"$@2d","u":"$@2e","b":"mIIMxJQ3jFNEIX5YuUKbF"}
-2f:"static/chunks/11-bb5e2060912a0682.js"
-30:"static/chunks/413-78cc029f6b369132.js"
-31:"static/chunks/app/category/%5Bcategory%5D/page-dbe4a9b43514bcca.js"
-32:I[4768,["246","$3","11","$2f","804","$6","413","$30","956","$31"],"default"]
-33:I[484,[],"OutletBoundary"]
-35:I[6869,[],"IconMark"]
-15:["$","$L32",null,{"categoryId":"adventure","defaultLabel":"Petualangan","games":[{"id":"kapal-feri","slug":"kapal-feri","title":"Kapal Feri: Island Hopper","description":"Kemudikan kapal penyeberangan antar pulau Merak - Bakauheni. Arungi ombak dan sandar di dermaga!","category":"adventure","thumbnailUrl":"/games/kapal-feri/preview.png","gamePath":"/games/kapal-feri/index.html","playCount":9820,"likesCount":890,"rating":4.8,"badge":"BARU","featured":true,"controlsGuide":{"keyboard":["W / Panah Atas : Maju","A/D : Belok Kemudi","S : Rem / Mundur"],"touch":"Gunakan setir di layar dan tombol gas"}}],"adSlot":""}]
-16:["$","$L33",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]
-1d:["$","meta","11",{"property":"og:description","content":"Mainkan 1 game petualangan HTML5 gratis tanpa download langsung di browser melalui portal Teknogames."}]
-1e:["$","meta","12",{"property":"og:url","content":"https://teknotama.com/games/category/adventure"}]
-1f:["$","meta","13",{"property":"og:site_name","content":"Teknogames"}]
-20:["$","meta","14",{"property":"og:locale","content":"id_ID"}]
-21:["$","meta","15",{"property":"og:image","content":"https://teknotama.com/games/games/kapal-feri/preview.png"}]
-22:["$","meta","16",{"property":"og:image:alt","content":"Kategori Game Petualangan - Teknogames"}]
-23:["$","meta","17",{"property":"og:type","content":"website"}]
-24:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
-25:["$","meta","19",{"name":"twitter:title","content":"Game Petualangan Online Gratis | Teknogames"}]
-26:["$","meta","20",{"name":"twitter:description","content":"Mainkan 1 game petualangan HTML5 gratis tanpa download langsung di browser melalui portal Teknogames."}]
-27:["$","meta","21",{"name":"twitter:image","content":"https://teknotama.com/games/games/kapal-feri/preview.png"}]
-28:["$","link","22",{"rel":"shortcut icon","href":"/games/TeknoGame_logo_red.png"}]
-29:["$","link","23",{"rel":"icon","href":"/games/TeknoGame_logo_red.png","type":"image/png"}]
-2a:["$","link","24",{"rel":"apple-touch-icon","href":"/games/TeknoGame_logo_red.png"}]
-2b:["$","$L35","25",{}]
-e:300
-34:null
-2e:true
-e:C
-2d:0
-13:"$undefined"
-10:"$undefined"
-d:"$undefined"
-2c:"$undefined"
-17:"$undefined"
+2:"static/chunks/246-765138ac6b8e4102.js"
+3:"static/chunks/166-ffd81ba8b38adf3d.js"
+4:"static/chunks/772-7b3b04b120cfcdc3.js"
+5:"static/chunks/804-0ccd33543a8da625.js"
+6:"static/chunks/app/layout-bb1bab18725d60e3.js"
+7:I[5237,["246","$2","166","$3","772","$4","804","$5","177","$6"],"default"]
+8:I[7121,[],""]
+9:I[4581,[],""]
+a:"static/chunks/app/not-found-cad0a89dccacd913.js"
+b:I[4572,["246","$2","804","$5","345","$a"],"default"]
+14:"static/chunks/11-bb5e2060912a0682.js"
+15:"static/chunks/932-561593479021c61d.js"
+16:"static/chunks/413-2318b268a68d1778.js"
+17:"static/chunks/app/category/%5Bcategory%5D/page-cc6a7bddf64e3300.js"
+18:I[4768,["246","$2","11","$14","804","$5","932","$15","413","$16","956","$17"],"default"]
+1b:"ViewportBoundary"
+1c:I[484,[],"$1b"]
+1d:"MetadataBoundary"
+1e:I[484,[],"$1d"]
+1f:"$Sreact.suspense"
+:HL["/games/_next/static/css/01abd43b34f62ad1.css","style"]
+d:X
+10:X
+10:C
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"CollectionPage\",\"name\":\"Game Petualangan Online Gratis - Teknogames\",\"description\":\"Kumpulan game petualangan HTML5 gratis tanpa instalasi di Teknogames.\",\"url\":\"https://teknotama.com/games/category/adventure\",\"inLanguage\":\"id-ID\",\"mainEntity\":{\"@type\":\"ItemList\",\"numberOfItems\":1,\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Kapal Feri: Island Hopper\",\"url\":\"https://teknotama.com/games/play/kapal-feri\"}]}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Teknogames\",\"item\":\"https://teknotama.com/games/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Petualangan\",\"item\":\"https://teknotama.com/games/category/adventure\"}]}"}}],["$","$L18",null,{"categoryId":"adventure","defaultLabel":"Petualangan","games":[{"id":"kapal-feri","slug":"kapal-feri","title":"Kapal Feri: Island Hopper","description":"Kemudikan kapal penyeberangan antar pulau Merak - Bakauheni. Arungi ombak dan sandar di dermaga!","category":"adventure","thumbnailUrl":"/games/kapal-feri/preview.png","gamePath":"/games/kapal-feri/index.html","playCount":9820,"likesCount":890,"rating":4.8,"badge":"BARU","featured":true,"controlsGuide":{"keyboard":["W / Panah Atas : Maju","A/D : Belok Kemudi","S : Rem / Mundur"],"touch":"Gunakan setir di layar dan tombol gas"}}],"adSlot":""}]],null,"$L19"]}],"p":"$@1a","v":null,"s":"$d"}}]]
+11:[["children",{"s":{"n":"category","t":"d","k":"adventure","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@12","v":"$10","s":"$d"},"c":"$Q13"}]]
+e:[["children",{"s":"category","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/games/_next/static/css/01abd43b34f62ad1.css","precedence":"next"}]],["$","html",null,{"lang":"id","suppressHydrationWarning":true,"className":"antialiased dark","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try {\n              document.documentElement.dataset.theme =\n                localStorage.getItem(\"teknogame-theme\") === \"dark\" ? \"dark\" : \"light\";\n              var savedLang = localStorage.getItem(\"teknogame-lang\");\n              if (savedLang === \"en\" || savedLang === \"id\") {\n                document.documentElement.dataset.lang = savedLang;\n                document.documentElement.lang = savedLang;\n              } else {\n                document.documentElement.dataset.lang = \"id\";\n                document.documentElement.lang = \"id\";\n              }\n            } catch {\n              document.documentElement.dataset.theme = \"light\";\n              document.documentElement.dataset.lang = \"id\";\n              document.documentElement.lang = \"id\";\n            }"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Teknogames\",\"alternateName\":\"Teknotama Games\",\"url\":\"https://teknotama.com/games/\",\"description\":\"Portal game web HTML5 gratis tanpa download resmi PT Teknotama Prakarsa Mulia. Pilihan game arcade, olahraga, puzzle, petualangan, dan sosial ringan di browser.\",\"inLanguage\":\"id-ID\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","link",null,{"rel":"preconnect","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"preconnect","href":"https://teknotama.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://teknotama.com"}],["$","meta",null,{"name":"google-adsense-account","content":"ca-pub-2185327779136938"}],["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2185327779136938","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"min-h-full","suppressHydrationWarning":true,"children":["$","$L7",null,{"children":["$","$L8",null,{"parallelRouterKey":"children","template":["$","$L9",null,{}],"notFound":[["$","$Lb",null,{}],[]]}]}]}]]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#170b0d"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Game Petualangan Online Gratis Tanpa Download | Teknogames"}],["$","meta","1",{"name":"description","content":"Mainkan 1 game petualangan online gratis seperti Kapal Feri langsung di browser tanpa download."}],["$","meta","2",{"name":"application-name","content":"Teknogames"}],["$","link","3",{"rel":"author","href":"https://teknotama.com"}],["$","meta","4",{"name":"author","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","5",{"name":"creator","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","6",{"name":"publisher","content":"PT Teknotama Prakarsa Mulia"}],["$","meta","7",{"name":"robots","content":"index, follow"}],["$","meta","8",{"name":"googlebot","content":"index, follow, max-image-preview:large"}],["$","link","9",{"rel":"canonical","href":"https://teknotama.com/games/category/adventure"}],["$","meta","10",{"property":"og:title","content":"Game Petualangan Online Gratis Tanpa Download | Teknogames"}],["$","meta","11",{"property":"og:description","content":"Mainkan 1 game petualangan online gratis seperti Kapal Feri langsung di browser tanpa download."}],["$","meta","12",{"property":"og:url","content":"https://teknotama.com/games/category/adventure"}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c"]}]}],null]}],null]}],"p":"$@2d","v":null,"s":"$d"}},"a":"$@2e","u":"$@2f","b":"_aylOwbc_Spxv89lgTDXu"}
+30:I[484,[],"OutletBoundary"]
+32:I[6869,[],"IconMark"]
+19:["$","$L30",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@31"}]}]
+20:["$","meta","13",{"property":"og:site_name","content":"Teknogames"}]
+21:["$","meta","14",{"property":"og:locale","content":"id_ID"}]
+22:["$","meta","15",{"property":"og:image","content":"https://teknotama.com/games/images/games/kapal-feri.webp"}]
+23:["$","meta","16",{"property":"og:image:alt","content":"Kategori Game Petualangan - Teknogames"}]
+24:["$","meta","17",{"property":"og:type","content":"website"}]
+25:["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}]
+26:["$","meta","19",{"name":"twitter:title","content":"Game Petualangan Online Gratis Tanpa Download | Teknogames"}]
+27:["$","meta","20",{"name":"twitter:description","content":"Mainkan 1 game petualangan online gratis seperti Kapal Feri langsung di browser tanpa download."}]
+28:["$","meta","21",{"name":"twitter:image","content":"https://teknotama.com/games/images/games/kapal-feri.webp"}]
+29:["$","link","22",{"rel":"shortcut icon","href":"/games/TeknoGame_logo_red.png"}]
+2a:["$","link","23",{"rel":"icon","href":"/games/TeknoGame_logo_red.png","type":"image/png"}]
+2b:["$","link","24",{"rel":"apple-touch-icon","href":"/games/TeknoGame_logo_red.png"}]
+2c:["$","$L32","25",{}]
+d:300
+31:null
+2f:true
+d:C
+2e:0
+12:"$undefined"
+f:"$undefined"
+c:"$undefined"
+2d:"$undefined"
+1a:"$undefined"

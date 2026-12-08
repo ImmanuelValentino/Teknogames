@@ -17,11 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   applicationName: "Teknogames",
   title: {
-    default: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    default: "Teknogames - Game Online Gratis Tanpa Download",
     template: "%s | Teknogames",
   },
   description:
-    "Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.",
+    "Mainkan 17+ game online HTML5 gratis tanpa download di Teknogames! Arcade, olahraga, puzzle, strategi & multiplayer ringan langsung dari browser.",
   authors: [{ name: "PT Teknotama Prakarsa Mulia", url: "https://teknotama.com" }],
   creator: "PT Teknotama Prakarsa Mulia",
   publisher: "PT Teknotama Prakarsa Mulia",
@@ -44,11 +44,11 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://teknotama.com/games",
+    url: "https://teknotama.com/games/",
     siteName: "Teknogames",
-    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    title: "Teknogames - Game Online Gratis Tanpa Download",
     description:
-      "Jelajahi game HTML5 gratis: arcade, petualangan, puzzle, balap, dan aksi. Main langsung dari browser tanpa instalasi.",
+      "Mainkan 17+ game HTML5 gratis: arcade, olahraga, puzzle, petualangan, aksi & kasual langsung di browser tanpa instalasi.",
     images: [
       {
         url: "https://teknotama.com/games/TeknoGame_logo_red.png",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    title: "Teknogames - Game Online Gratis Tanpa Download",
     description:
-      "Mainkan game HTML5 gratis langsung di browser. Pilih arcade, puzzle, petualangan, balap, dan lainnya.",
+      "Mainkan 17+ game HTML5 gratis langsung di browser. Pilih arcade, olahraga, puzzle, petualangan, dan kasual.",
     images: ["https://teknotama.com/games/TeknoGame_logo_red.png"],
   },
 };
@@ -90,13 +90,6 @@ export default function RootLayout({
                 document.documentElement.dataset.lang = "id";
                 document.documentElement.lang = "id";
               }
-              if (window.location.pathname === "/games/") {
-                window.history.replaceState(
-                  null,
-                  "",
-                  "/games" + window.location.search + window.location.hash
-                );
-              }
             } catch {
               document.documentElement.dataset.theme = "light";
               document.documentElement.dataset.lang = "id";
@@ -113,9 +106,9 @@ export default function RootLayout({
               "@type": "WebSite",
               name: "Teknogames",
               alternateName: "Teknotama Games",
-              url: "https://teknotama.com/games",
+              url: "https://teknotama.com/games/",
               description:
-                "Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.",
+                "Portal game web HTML5 gratis tanpa download resmi PT Teknotama Prakarsa Mulia. Pilihan game arcade, olahraga, puzzle, petualangan, dan sosial ringan di browser.",
               inLanguage: "id-ID",
               publisher: {
                 "@type": "Organization",

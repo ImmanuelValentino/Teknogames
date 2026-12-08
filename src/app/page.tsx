@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import HomeView from "@/components/game/HomeView";
 import { INITIAL_GAMES } from "@/lib/games-data";
-import { getGamePortalUrl } from "@/lib/site";
+import { getGameAssetUrl, getGamePortalUrl } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    absolute: "Teknogames - Game Online Gratis Tanpa Download",
   },
   description:
-    "Mainkan 14+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, puzzle, balap, strategi, dan sosial langsung dari browser.",
+    "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
   alternates: {
     canonical: getGamePortalUrl(""),
   },
@@ -17,22 +17,22 @@ export const metadata: Metadata = {
     locale: "id_ID",
     url: getGamePortalUrl(""),
     siteName: "Teknogames",
-    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    title: "Teknogames - Game Online Gratis Tanpa Download",
     description:
-      "Mainkan 14+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, puzzle, balap, strategi, dan sosial langsung dari browser.",
+      "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
     images: [
       {
-        url: getGamePortalUrl("/TeknoGame_logo_red.png"),
-        alt: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+        url: getGameAssetUrl("/TeknoGame_logo_red.png"),
+        alt: "Teknogames - Portal Game Web HTML5 Gratis Tanpa Download",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    title: "Teknogames - Game Online Gratis Tanpa Download",
     description:
-      "Mainkan 14+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, puzzle, balap, strategi, dan sosial langsung dari browser.",
-    images: [getGamePortalUrl("/TeknoGame_logo_red.png")],
+      "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
+    images: [getGameAssetUrl("/TeknoGame_logo_red.png")],
   },
 };
 
@@ -40,7 +40,7 @@ export default function HomePage() {
   const jsonLdCollection = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Teknogames - Kumpulan Game Web HTML5 Gratis & Ringan",
+    name: "Teknogames - Game Online Gratis Tanpa Download",
     description:
       "Koleksi game web HTML5 gratis tanpa instalasi di portal resmi Teknogames.",
     url: getGamePortalUrl(""),
