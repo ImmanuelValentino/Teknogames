@@ -553,6 +553,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "mech-protocol-overdrive": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Mech Protocol: Overdrive adalah game aksi bertahan hidup bergaya Vampire Survivors bertema sci-fi. Pilih satu dari 5 unit Mech (Vanguard, Ironclad, Specter, Nova, Tesla) dengan senjata awal serta perk frame unik untuk menghadapi gelombang musuh tanpa henti.",
+      "Kumpulkan Energy Core untuk naik level, padukan 12 senjata dasar dengan 10 passive trait demi membuka 8 evolusi senjata ultimate, serta kumpulkan Nano-Coins untuk upgrade permanen di Hangar Armory dan buka skin kosmetik Mech.",
+    ],
+    mechanicsGuide:
+      "Mech menembak musuh terdekat secara otomatis sehingga fokus utama Anda adalah manuver menghindar, memungut EXP gem dan peti pasokan dari musuh Elite, serta meracik sinergi evolusi senjata. Tersedia mode percepatan 1x/2x/3x (TAB), Auto-Upgrade (Z), serta Daily & Weekly Directives yang tersimpan otomatis di browser.",
+    strategyTips: [
+      "Periksa Arsenal Codex untuk memadukan senjata dasar dengan passive trait pasangannya agar evolusi ultimate cepat terbuka.",
+      "Prioritaskan mengalahkan musuh Elite untuk mendapatkan Supply Crate emas dan lonjakan upgrade besar.",
+      "Belanjakan Nano-Coins di Hangar Armory setelah sesi selesai agar HP, damage, dan kecepatan gerak Mech meningkat permanen.",
+    ],
+    faqs: [
+      {
+        q: "Bagaimana cara membuka Evolusi Senjata Ultimate di Mech Protocol: Overdrive?",
+        a: "Tingkatkan senjata dasar ke level maksimal sambil memiliki passive trait pasangannya, lalu ambil upgrade dari Supply Crate atau level-up berikutnya.",
+      },
+      {
+        q: "Apakah Nano-Coins dan upgrade Hangar Armory tersimpan permanen?",
+        a: "Ya, seluruh koin, upgrade permanen, skin yang dimiliki, dan progres quest otomatis tersimpan di localStorage browser.",
+      },
+      {
+        q: "Apakah bisa mempercepat tempo permainan?",
+        a: "Bisa, tekan tombol TAB selama pertempuran untuk beralih antara kecepatan 1x, 2x, dan 3x.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -915,6 +943,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "What roles are featured in CAHIK?", a: "Roles include Cindaku, Villager, Seer, Bodyguard, Hunter, and Mayor." },
       { q: "Is CAHIK playable online with friends?", a: "Yes, CAHIK runs real-time multiplayer rooms directly in the browser once you sign in." },
       { q: "Why does initial loading take a few seconds?", a: "CAHIK initializes a WebAssembly runtime to load the village tilemap and character sprites in-browser." },
+    ],
+  },
+  "mech-protocol-overdrive": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Mech Protocol: Overdrive delivers fast-paced Vampire Survivors-style sci-fi action. Pilot 5 distinct Mechs across 3 battle sectors with unique starting weapons and frame perks.",
+      "Combine 12 base weapons and 10 passive traits to unlock 8 ultimate weapon evolutions, complete daily directives, and invest Nano-Coins into permanent Hangar Armory upgrades.",
+    ],
+    mechanicsGuide:
+      "Auto-aiming weapons let you focus on positioning, dodging enemy swarms, collecting EXP gems and Elite Supply Crates, and building evolution synergies. Use TAB for 1x/2x/3x speed and Z for Auto-Upgrade.",
+    strategyTips: [
+      "Check the Arsenal Codex to pair base weapons with matching passive traits for early ultimate evolutions.",
+      "Hunt Elite enemies to claim golden Supply Crates for rapid power spikes.",
+      "Spend earned Nano-Coins in the Hangar Armory between runs for permanent stat boosts.",
+    ],
+    faqs: [
+      { q: "How do weapon evolutions work?", a: "Max out a base weapon alongside its paired passive trait to unlock its ultimate evolution." },
+      { q: "Are Nano-Coins and Armory upgrades saved?", a: "Yes, coins, permanent upgrades, unlocked skins, and quest progress are saved automatically in browser localStorage." },
+      { q: "Can I speed up combat waves?", a: "Yes, press TAB during a run to cycle between 1x, 2x, and 3x game speed." },
     ],
   },
 };

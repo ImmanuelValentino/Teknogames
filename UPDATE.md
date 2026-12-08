@@ -12,6 +12,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.22.0] - 2026-12-08
+### Added (Integrasi Game Baru: Mech Protocol: Overdrive)
+- **Mech Protocol: Overdrive (`public/games/mech-protocol-overdrive/`, kategori `action`):** Mengintegrasikan single-file HTML5 Web Edition (`index.html`, 0 CDN) dengan meta `noindex, follow` + canonical `/games/play/mech-protocol-overdrive`, penyimpanan `localStorage` tanpa ketergantungan `/api/save` & `/api/run_log` Python/SQLite, sinkronisasi `postMessage` `GAME_OVER` ke portal, thumbnail `600x400` (`preview.png` & `.webp`), serta metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.21.0] - 2026-12-08
 ### Added (Integrasi Game Baru: CAHIK - Cindaku Arena)
 - **CAHIK (`public/games/cahik/`, kategori `action`):** Mem-build source Python/Pygame `cabhik-main` menjadi WebAssembly menggunakan Pygbag (`templates/cahik.tmpl`), menempatkan hasil build (`index.html`, `cabhik-main.apk`, `cabhik-main.tar.gz`, `css/`, `js/`) di `public/games/cahik/` dengan meta `noindex, follow` + canonical `/games/play/cahik`, membuat thumbnail `600x400` (`preview.png` & `.webp`), serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).

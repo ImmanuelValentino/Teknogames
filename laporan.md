@@ -1,3 +1,9 @@
+### [2026-12-08 13:57] - [Fullstack] - Integrasi Game Mech Protocol: Overdrive
+- **Kondisi Sebelum:** Folder `MECH_PROTOCOL_OVERDRIVE/` berada di root repo bersama server lokal Python/SQLite (`run_web.py`, `main.py`) dan belum terintegrasi ke portal Teknogames.
+- **Perubahan Sesudah:** Menyalin single-file HTML5 Web Edition ke `public/games/mech-protocol-overdrive/index.html`, menambahkan meta `noindex, follow` & canonical `/games/play/mech-protocol-overdrive`, mengganti fetch `/api/save` & `/api/run_log` menjadi `localStorage` lokal + `postMessage` `GAME_OVER`, membuat thumbnail `600x400` dari `docs/screenshots/gameplay_ironclad.png`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Menyesuaikan versi web single-file ke standar static export portal tanpa ketergantungan backend Python.
+- **File Terdampak:** `public/games/mech-protocol-overdrive/*`, `public/images/games/mech-protocol-overdrive.*`, `public/games/images/games/mech-protocol-overdrive.webp`, `src/lib/games-data.ts`, `src/lib/i18n/dictionaries.ts`, `src/lib/games-editorial.ts`, `src/components/game/GameCard.tsx`, `UPDATE.md`, `game/UPDATE.md`, `game-log.md`, `laporan.md`
 ### [2026-12-08 13:46] - [Fullstack] - Build Pygbag & Integrasi Game CAHIK: Cindaku Arena
 - **Kondisi Sebelum:** Folder `cabhik-main/` masih berupa source Python/Pygame + Pygbag (belum ter-build ke web) dan belum terdaftar di portal Teknogames.
 - **Perubahan Sesudah:** Menginstall `pygbag`, mem-build `cabhik-main` dengan `templates/cahik.tmpl`, menyalin output `build/web/*` ke `public/games/cahik/`, menambahkan meta `noindex, follow` & canonical di `index.html`, membuat thumbnail `600x400` (`preview.png` & `.webp`) dari sprite karakter CAHIK, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.

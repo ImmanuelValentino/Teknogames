@@ -368,6 +368,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse; login akun untuk masuk room",
     },
   },
+  // 20. Mech Protocol: Overdrive (Action / Sci-Fi Survival)
+  {
+    id: "mech-protocol-overdrive",
+    slug: "mech-protocol-overdrive",
+    title: "Mech Protocol: Overdrive",
+    description: "Bertahan hidup dari gelombang robot musuh dengan 5 pilihan Mech, 12 senjata dasar, 8 evolusi ultimate, upgrade permanen Hangar Armory, dan 3 sektor pertempuran!",
+    category: "action",
+    thumbnailUrl: "/games/mech-protocol-overdrive/preview.png",
+    gamePath: "/games/mech-protocol-overdrive/index.html",
+    playCount: 1420,
+    likesCount: 230,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "WASD / Panah : Gerakkan Mech (Bidikan & Tembakan Otomatis)",
+        "TAB : Ubah Kecepatan 1x / 2x / 3x | Z : Toggle Auto-Upgrade",
+        "ESC / P : Jeda | Klik Mouse : Pilih Kartu Upgrade, Mech & Armory",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

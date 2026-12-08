@@ -373,6 +373,17 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse; login akun untuk masuk room",
       },
     },
+    "mech-protocol-overdrive": {
+      description: "Bertahan hidup dari gelombang robot musuh dengan 5 pilihan Mech, 12 senjata dasar, 8 evolusi ultimate, upgrade permanen Hangar Armory, dan 3 sektor pertempuran!",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Panah : Gerakkan Mech (Bidikan & Tembakan Otomatis)",
+          "TAB : Ubah Kecepatan 1x / 2x / 3x | Z : Toggle Auto-Upgrade",
+          "ESC / P : Jeda | Klik Mouse : Pilih Kartu Upgrade, Mech & Armory",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -740,6 +751,17 @@ export const enDictionary: Dictionary = {
           "Mouse Click / UI Buttons : Lobby, Night Actions & Voting",
         ],
         touch: "Best played on PC/Laptop with keyboard and mouse; sign in to join a room",
+      },
+    },
+    "mech-protocol-overdrive": {
+      description: "Survive escalating sci-fi horde waves with 5 playable Mechs, 12 base weapons, 8 ultimate evolutions, Hangar Armory meta-upgrades, and 3 battle sectors!",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Arrows : Move Mech (Auto-Aim & Auto-Fire)",
+          "TAB : Cycle 1x / 2x / 3x Speed | Z : Toggle Auto-Upgrade",
+          "ESC / P : Pause | Mouse Click : Pick Upgrades, Mech & Armory",
+        ],
+        touch: "Best played on PC/Laptop with keyboard and mouse",
       },
     },
   },

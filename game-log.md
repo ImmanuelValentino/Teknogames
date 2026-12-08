@@ -1,3 +1,14 @@
+### 2026-12-08 - Mech Protocol: Overdrive (Sci-Fi Horde Survival)
+- **Folder Game:** public/games/mech-protocol-overdrive
+- **Deskripsi:** Game aksi bertahan hidup sci-fi single-file HTML5 (`public/games/mech-protocol-overdrive/index.html`, 0 CDN): 5 karakter Mech, 12 senjata dasar + 8 evolusi ultimate + 10 passive trait, 3 sektor pertempuran, 6 skin Mech, Hangar Armory upgrade permanen, Daily/Weekly Directives, percepatan 1x/2x/3x (`TAB`), dan Auto-Upgrade (`Z`). Disesuaikan ke mode statis (`localStorage` + `postMessage` `GAME_OVER` tanpa endpoint `/api/*`).
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN Eksternal, 0 `alert`/`confirm`)
+  - [x] Auto-Save `localStorage` + Sinkronisasi Skor `GAME_OVER` ke Papan Rekor Portal
+  - [x] Meta `noindex, follow` + Canonical `/games/play/mech-protocol-overdrive`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (diintegrasikan oleh AI Agent)
+
 ### 2026-12-08 - CAHIK: Cindaku Arena (Multiplayer Social Deduction RPG)
 - **Folder Game:** public/games/cahik
 - **Deskripsi:** Game eksplorasi peta Desa Cindaku 2D real-time multiplayer + deduksi sosial (Cindaku, Villager, Seer, Bodyguard, Hunter, Mayor) yang dikompilasi dari Python/Pygame ke WebAssembly (Pygbag `templates/cahik.tmpl`) dengan autentikasi & room realtime Supabase.
