@@ -525,6 +525,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "cahik": {
+    playMode: "MultiPlayer",
+    storyOverview: [
+      "CAHIK (Cindaku: Arena Hantu & Intrik Kampung) memadukan eksplorasi peta desa 2D secara real-time dengan permainan deduksi sosial bernuansa mistis Nusantara.",
+      "Pemain memasuki Desa Cindaku dan menerima peran rahasia seperti Cindaku, Seer, Bodyguard, Hunter, Mayor, atau Villager. Saat siang tiba, warga berdiskusi dan melakukan voting; saat malam tiba, tiap peran menjalankan aksi khususnya.",
+    ],
+    mechanicsGuide:
+      "Masuk atau daftar akun untuk bergabung ke room multiplayer real-time bersama pemain lain. Gerakkan karakter melintasi rumah dan api unggun Desa Cindaku, pantau gerak-gerik pemain lain, lalu gunakan aksi peran malam serta voting siang untuk menyingkirkan ancaman.",
+    strategyTips: [
+      "Amati pola pergerakan pemain lain di sekitar rumah dan api unggun sebelum fase malam dimulai.",
+      "Jika mendapat peran Seer atau Bodyguard, jaga identitas Anda di awal diskusi agar tidak langsung menjadi target Cindaku.",
+      "Gunakan informasi posisi dan alibi saat diskusi siang untuk membantu warga menyusun voting yang tepat.",
+    ],
+    faqs: [
+      {
+        q: "Peran apa saja yang tersedia di CAHIK: Cindaku Arena?",
+        a: "Terdapat peran Cindaku, Villager, Seer, Bodyguard, Hunter, dan Mayor yang masing-masing memiliki fungsi unik dalam permainan.",
+      },
+      {
+        q: "Apakah CAHIK bisa dimainkan multiplayer online?",
+        a: "Ya, CAHIK mendukung room multiplayer real-time langsung di browser setelah masuk menggunakan akun permainan.",
+      },
+      {
+        q: "Kenapa loading awal CAHIK membutuhkan beberapa detik?",
+        a: "CAHIK berjalan menggunakan runtime WebAssembly di browser untuk memuat peta Desa Cindaku dan seluruh sprite karakter secara penuh.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -868,6 +896,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "Does Ashes of Oakhaven save my RPG progress?", a: "Yes, your character stats, inventory, quests, and map progress are automatically stored in browser localStorage." },
       { q: "How do I trigger Perfect Dodge slow-motion?", a: "Press Space right as an enemy attack is about to connect to gain invulnerability frames and brief slow-mo." },
       { q: "What controls are recommended?", a: "Keyboard (WASD, Space, Shift, 1-4, E, B/I) and mouse (Left/Right Click) on desktop or laptop give the best experience." },
+    ],
+  },
+  "cahik": {
+    playMode: "MultiPlayer",
+    storyOverview: [
+      "CAHIK (Cindaku: Arena Hantu & Intrik Kampung) blends real-time 2D village exploration with Indonesian folklore social deduction.",
+      "Players roam Cindaku Village with secret roles—Cindaku, Seer, Bodyguard, Hunter, Mayor, or Villager—balancing night abilities and daytime debates to survive.",
+    ],
+    mechanicsGuide:
+      "Sign in to enter a real-time multiplayer room, move across village houses and bonfires, perform night role actions, and vote out suspects during daytime rounds.",
+    strategyTips: [
+      "Track where other players move around village houses before nightfall to verify alibis.",
+      "As Seer or Bodyguard, avoid revealing your role too early so Cindaku cannot target you immediately.",
+      "Share clear observations during daytime votes to keep villagers coordinated.",
+    ],
+    faqs: [
+      { q: "What roles are featured in CAHIK?", a: "Roles include Cindaku, Villager, Seer, Bodyguard, Hunter, and Mayor." },
+      { q: "Is CAHIK playable online with friends?", a: "Yes, CAHIK runs real-time multiplayer rooms directly in the browser once you sign in." },
+      { q: "Why does initial loading take a few seconds?", a: "CAHIK initializes a WebAssembly runtime to load the village tilemap and character sprites in-browser." },
     ],
   },
 };

@@ -1,3 +1,9 @@
+### [2026-12-08 13:46] - [Fullstack] - Build Pygbag & Integrasi Game CAHIK: Cindaku Arena
+- **Kondisi Sebelum:** Folder `cabhik-main/` masih berupa source Python/Pygame + Pygbag (belum ter-build ke web) dan belum terdaftar di portal Teknogames.
+- **Perubahan Sesudah:** Menginstall `pygbag`, mem-build `cabhik-main` dengan `templates/cahik.tmpl`, menyalin output `build/web/*` ke `public/games/cahik/`, menambahkan meta `noindex, follow` & canonical di `index.html`, membuat thumbnail `600x400` (`preview.png` & `.webp`) dari sprite karakter CAHIK, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada (Pygbag build sukses).
+- **Penyelesaian:** Mengompilasi Python/Pygame ke WASM via Pygbag agar dapat dimuat di iframe portal /games/play/cahik.
+- **File Terdampak:** `public/games/cahik/*`, `public/images/games/cahik.*`, `public/games/images/games/cahik.webp`, `src/lib/games-data.ts`, `src/lib/i18n/dictionaries.ts`, `src/lib/games-editorial.ts`, `src/components/game/GameCard.tsx`, `UPDATE.md`, `game/UPDATE.md`, `game-log.md`, `laporan.md`
 ### [2026-12-08 13:39] - [Fullstack] - Integrasi Game Ashes of Oakhaven: The Hollow Crown
 - **Kondisi Sebelum:** Folder `ashes-of-oakhaven/` berada di root repo dengan struktur project PHP terpisah (`api/*.php`, `GDD/`, `Dockerfile`) dan belum terdaftar di katalog portal Teknogames.
 - **Perubahan Sesudah:** Menyalin file runtime (`index.html`, `css/`, `js/`, `assets/`) ke `public/games/ashes-of-oakhaven/`, menonaktifkan pemanggilan `api/load.php` & `api/save.php` di `js/storage.js` agar memakai `localStorage` tanpa error 404, menambahkan meta `noindex, follow` & canonical di `index.html`, membuat thumbnail `600x400` (`preview.png` & `.webp`) dari `title_bg.png`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.

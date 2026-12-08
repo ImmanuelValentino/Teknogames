@@ -347,6 +347,27 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan dimainkan di PC/Laptop dengan keyboard dan mouse",
     },
   },
+  // 19. CAHIK (Action / Multiplayer Social Deduction)
+  {
+    id: "cahik",
+    slug: "cahik",
+    title: "CAHIK: Cindaku Arena",
+    description: "Jelajahi Desa Cindaku secara real-time multiplayer! Ungkap siapa Cindaku di antara warga, gunakan kemampuan peran malam hari, dan selamatkan kampung.",
+    category: "action",
+    thumbnailUrl: "/games/cahik/preview.png",
+    gamePath: "/games/cahik/index.html",
+    playCount: 950,
+    likesCount: 140,
+    rating: 4.8,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "WASD / Panah : Jelajahi Desa Cindaku",
+        "Klik Mouse / Tombol Layar : Interaksi Lobi, Aksi Malam & Voting",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse; login akun untuk masuk room",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

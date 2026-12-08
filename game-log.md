@@ -1,3 +1,13 @@
+### 2026-12-08 - CAHIK: Cindaku Arena (Multiplayer Social Deduction RPG)
+- **Folder Game:** public/games/cahik
+- **Deskripsi:** Game eksplorasi peta Desa Cindaku 2D real-time multiplayer + deduksi sosial (Cindaku, Villager, Seer, Bodyguard, Hunter, Mayor) yang dikompilasi dari Python/Pygame ke WebAssembly (Pygbag `templates/cahik.tmpl`) dengan autentikasi & room realtime Supabase.
+- **Fitur Utama:**
+  - [x] Build WebAssembly Pygbag (`cabhik-main.apk` + `cabhik-main.tar.gz` + `index.html`)
+  - [x] Meta `noindex, follow` + Canonical `/games/play/cahik`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (di-build & diintegrasikan oleh AI Agent)
+
 ### 2026-12-08 - Ashes of Oakhaven: The Hollow Crown (2D Action RPG)
 - **Folder Game:** public/games/ashes-of-oakhaven
 - **Deskripsi:** Game 2D Action RPG berlatar dunia fantasi gelap Oakhaven (desa aman, 5 stage wilayah, 2 dungeon, pertarungan bos, NPC quest, toko, tas inventaris, tebasan pedang, skill Ash Cleave, dan Perfect Dodge Slow-Mo). Diintegrasikan ke struktur slug portal dengan penyimpanan `localStorage` (`oakhaven_save_v1`) tanpa ketergantungan endpoint PHP.

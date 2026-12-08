@@ -1,4 +1,8 @@
 # Update Game
+## [3.21.0] - 2026-12-08
+### Added (Integrasi Game Baru: CAHIK - Cindaku Arena)
+- **CAHIK (`public/games/cahik/`, kategori `action`):** Mem-build source Python/Pygame `cabhik-main` menjadi WebAssembly menggunakan Pygbag (`templates/cahik.tmpl`), menempatkan hasil build (`index.html`, `cabhik-main.apk`, `cabhik-main.tar.gz`, `css/`, `js/`) di `public/games/cahik/` dengan meta `noindex, follow` + canonical `/games/play/cahik`, membuat thumbnail `600x400` (`preview.png` & `.webp`), serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.20.0] - 2026-12-08
 ### Added (Integrasi Game Baru: Ashes of Oakhaven: The Hollow Crown)
 - **Ashes of Oakhaven (`public/games/ashes-of-oakhaven/`, kategori `adventure`):** Mengintegrasikan game 2D Action RPG ke portal Teknogames dengan penyesuaian `noindex, follow` + canonical `/games/play/ashes-of-oakhaven`, penyimpanan `localStorage` tanpa ketergantungan endpoint PHP `api/*.php`, thumbnail `600x400` (`preview.png` & `.webp`), serta metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).

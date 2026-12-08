@@ -363,6 +363,16 @@ export const idDictionary = {
         touch: "Direkomendasikan dimainkan di PC/Laptop dengan keyboard dan mouse",
       },
     },
+    "cahik": {
+      description: "Jelajahi Desa Cindaku secara real-time multiplayer! Ungkap siapa Cindaku di antara warga, gunakan kemampuan peran malam hari, dan selamatkan kampung.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Panah : Jelajahi Desa Cindaku",
+          "Klik Mouse / Tombol Layar : Interaksi Lobi, Aksi Malam & Voting",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse; login akun untuk masuk room",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -720,6 +730,16 @@ export const enDictionary: Dictionary = {
           "E : Interact NPC/Portal | B/I : Backpack | TAB : Minimap | M : Mute",
         ],
         touch: "Best played on PC/Laptop with keyboard and mouse",
+      },
+    },
+    "cahik": {
+      description: "Explore Cindaku Village in real-time multiplayer! Uncover the Cindaku hiding among villagers, trigger night role abilities, and survive the intrigue.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Arrows : Explore Cindaku Village",
+          "Mouse Click / UI Buttons : Lobby, Night Actions & Voting",
+        ],
+        touch: "Best played on PC/Laptop with keyboard and mouse; sign in to join a room",
       },
     },
   },
