@@ -37,7 +37,6 @@ export const idDictionary = {
     sports: "Olahraga",
   } as Record<GameCategory, string>,
   hero: {
-    badge: "Game Online Gratis Tanpa Download – TeknoGame",
     title1: "Petualangan Baru",
     title2: "Dimulai Di Sini.",
     subtitlePrefix: "Temukan aneka game web HTML5 gratis berkualitas persembahan resmi",
@@ -439,7 +438,6 @@ export const enDictionary: Dictionary = {
     sports: "Sports",
   },
   hero: {
-    badge: "Free Online Games No Download – TeknoGame",
     title1: "A New Adventure",
     title2: "Starts Right Here.",
     subtitlePrefix: "Discover quality free HTML5 web games proudly presented by",

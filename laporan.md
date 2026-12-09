@@ -1,3 +1,10 @@
+### [2026-12-09 11:44] - [Frontend] - Memadatkan Hero Beranda
+- **Kondisi Sebelum:** Hero masih menampilkan badge, ruang dalam dan jarak menuju katalog lebih lebar, serta selector tema terikat pada kelas spacing `mb-12`.
+- **Perubahan Sesudah:** Badge dihapus, padding hero dan jarak katalog dipersempit, headline serta CTA utama diberi aksen `#d9141d`, tanpa mengubah markup kartu game.
+- **Masalah yang Ditemukan:** Perubahan kelas spacing melepaskan styling light/dark; selector CTA sekunder juga menahan warna teks gelap pada dark mode. Dev server mengalami error HMR setelah build produksi.
+- **Penyelesaian:** Memindahkan selector tema ke `.home-hero`, merapikan spesifisitas CTA sekunder, memeriksa computed style dan kontras desktop light/dark serta lebar mobile, lalu menguji kedua CTA pada static export hasil build.
+- **File Terdampak:** `src/components/game/GameHero.tsx`, `src/app/globals.css`, `src/lib/i18n/dictionaries.ts`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 11:21] - [Frontend] - Merah Switch Tema Hanya Saat Hover
 - **Kondisi Sebelum:** Latar switch merah permanen pada light dan dark mode, sehingga warna hover tidak lagi menjadi perubahan khusus.
 - **Perubahan Sesudah:** Warna normal switch kembali mengikuti tema; `#d9141d` hanya aktif saat hover atau fokus keyboard.

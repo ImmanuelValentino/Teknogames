@@ -10,6 +10,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
+## [3.24.5] - 2026-12-09
+### Changed (Pemadatan Hero Beranda)
+- Menghapus badge hero, mengurangi padding dan jarak menuju katalog tanpa mengubah kartu, menonjolkan headline serta CTA utama dengan merah brand, menjaga styling light/dark melalui selector `.home-hero`, dan membangun ulang static export.
+
 ## [3.24.4] - 2026-12-09
 ### Fixed (Warna Hover Switch Tema)
 - Mengembalikan warna normal switch sesuai tema dan menerapkan merah brand `#d9141d` hanya saat hover atau fokus.

@@ -1,5 +1,5 @@
-:HL["/games/_next/static/css/203870ad4a735c96.css","style"]
+:HL["/games/_next/static/css/14e0cd057cf97002.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"candi-stacker","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
-0:{"b":"wz4tEPaI0hvt1XVoShlez","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"rga56fMQR0KIdHgafUfpn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

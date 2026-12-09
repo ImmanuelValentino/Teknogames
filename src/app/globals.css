@@ -111,15 +111,6 @@ footer h4 {
   letter-spacing: 0.025em;
 }
 
-.home-hero-badge {
-  color: #d9141d;
-}
-
-.home-hero-badge svg,
-.home-hero-badge span {
-  color: #d9141d;
-}
-
 button,
 a {
   -webkit-tap-highlight-color: transparent;
@@ -791,122 +782,73 @@ html[data-theme="dark"] .category-icon-neutral {
   background: #d9141d;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl {
-  position: relative;
-  isolation: isolate;
-  border: 1px solid #e5d9d5;
-  border-radius: 1rem;
-  background: #fffafa;
-  box-shadow: 0 8px 24px rgba(17, 22, 24, 0.08);
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl::before {
-  content: none;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl::after {
-  content: none;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl > div[class*="blur-[120px]"] {
-  display: none;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl h1 {
+.home-hero h1 {
   color: #101010;
   font-weight: 800;
   text-transform: uppercase;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl h1 span {
+.home-hero h1 span {
   background: none;
   color: #d9141d;
   -webkit-text-fill-color: #d9141d;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl p {
+.home-hero p {
   color: #62595a;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl strong {
+.home-hero strong {
   color: #101010;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] > div:first-child {
-  background: #fffafa;
-  border: 1px solid #e5d9d5;
-  border-radius: 9999px;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] > div:first-child span {
-  color: #800b12;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] > div:first-child svg {
-  color: #d9141d;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] a[class*="from-rose-600"] {
-  background: #101010;
-  border: 1px solid #101010;
-  color: #fffafa;
-  box-shadow: none;
-  border-radius: 9999px;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] a[class*="from-rose-600"]:hover {
-  background: #d9141d;
-  border-color: #d9141d;
-  color: #fffafa;
-}
-
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] a[href="#katalog"] {
+.home-hero a[href="#katalog"] {
   background: transparent;
   border-color: #766669;
   color: #101010;
   border-radius: 9999px;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="lg:col-span-7"] a[href="#katalog"]:hover {
+.home-hero a[href="#katalog"]:hover {
   background: #fffafa;
   border-color: #d9141d;
   color: #101010;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl div[class*="aspect-[4/5]"] {
+.home-hero div[class*="aspect-[4/5]"] {
   background: #101010;
   border: 1px solid #62595a;
   border-radius: 1rem;
   box-shadow: 0 8px 18px rgba(17, 22, 24, 0.12);
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl div[class*="aspect-[4/5]"]:not(a) {
+.home-hero div[class*="aspect-[4/5]"]:not(a) {
   background: #d3c9cb;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] {
+.home-hero a[class*="aspect-[4/5]"] {
   background: #d9141d;
   color: #fffafa;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] .text-white,
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] .text-white\/80,
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] .text-white\/60 {
+.home-hero a[class*="aspect-[4/5]"] .text-white,
+.home-hero a[class*="aspect-[4/5]"] .text-white\/80,
+.home-hero a[class*="aspect-[4/5]"] .text-white\/60 {
   color: #fffafa;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] [class~="bg-black/40"] {
+.home-hero a[class*="aspect-[4/5]"] [class~="bg-black/40"] {
   background: #101010;
   border: 1px solid rgba(255, 250, 250, 0.28);
   color: #fffafa;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl a[class*="aspect-[4/5]"] [class~="bg-white"] {
+.home-hero a[class*="aspect-[4/5]"] [class~="bg-white"] {
   background: #fffafa;
   color: #101010;
 }
 
-.mb-12 > div.relative.overflow-hidden.rounded-3xl [class*="text-rose-200"] {
+.home-hero [class*="text-rose-200"] {
   color: #d9141d;
 }
 
@@ -1383,8 +1325,7 @@ html[data-theme="dark"] .card-natural .text-\[\#d9141d\] {
   color: #ff6b70;
 }
 
-html[data-theme="dark"] .home-hero,
-html[data-theme="dark"] .mb-12 > div.relative.overflow-hidden.rounded-3xl {
+html[data-theme="dark"] .home-hero {
   background: #17181c;
   border-color: var(--line);
 }
@@ -1403,13 +1344,13 @@ html[data-theme="dark"] .not-found-icon {
   color: #ff6b70;
 }
 
-html[data-theme="dark"] .mb-12 > div.relative.overflow-hidden.rounded-3xl h1,
-html[data-theme="dark"] .mb-12 > div.relative.overflow-hidden.rounded-3xl strong,
-html[data-theme="dark"] .mb-12 > div.relative.overflow-hidden.rounded-3xl p {
+html[data-theme="dark"] .home-hero h1,
+html[data-theme="dark"] .home-hero strong,
+html[data-theme="dark"] .home-hero p {
   color: var(--ink);
 }
 
-html[data-theme="dark"] .mb-12 > div.relative.overflow-hidden.rounded-3xl a[href="#katalog"] {
+html[data-theme="dark"] .home-hero a[href="#katalog"] {
   color: var(--ink);
 }
 

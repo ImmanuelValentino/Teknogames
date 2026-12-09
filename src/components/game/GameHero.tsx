@@ -6,7 +6,6 @@ import { Game, GameCategory } from "@/types/game";
 import {
   ArrowDown,
   Play,
-  Sparkles,
 } from "lucide-react";
 import { getCategoryLabel } from "@/lib/games-data";
 import CategoryIcon from "./CategoryIcon";
@@ -26,8 +25,8 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
   const secondaryHero = featuredGames[1] || featuredGames[0];
 
   return (
-    <section className="mb-12">
-      <div className="relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#1d0c0f] via-[#261014] to-[#2e1116] p-6 sm:p-10 lg:p-12 shadow-2xl">
+    <section className="mb-8">
+      <div className="home-hero relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#1d0c0f] via-[#261014] to-[#2e1116] px-6 pt-6 pb-4 sm:px-10 sm:pt-8 sm:pb-5 lg:px-12 lg:pt-8 lg:pb-5 shadow-2xl">
         {/* Glow Ambient di Background (radial-gradient ringan tanpa filter blur GPU) */}
         <div
           aria-hidden="true"
@@ -42,19 +41,12 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
 
         <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8">
           {/* Kolom Kiri: Headline & CTA PlayForge Style */}
-          <div className="lg:col-span-7 space-y-6">
-            <div className="home-hero-badge inline-flex items-center gap-2 rounded-full border border-rose-500/30 bg-rose-950/60 px-3.5 py-1.5">
-              <Sparkles className="h-3.5 w-3.5" />
-              <span className="text-xs font-semibold tracking-wide">
-                {t.hero.badge}
-              </span>
-            </div>
-
+          <div className="lg:col-span-7 space-y-4">
             <div className="space-y-2">
               <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-white leading-[1.05]">
                 {t.hero.title1}
                 <br />
-                <span className="bg-gradient-to-r from-rose-400 via-purple-300 to-pink-400 bg-clip-text text-transparent">
+                <span className="text-[#d9141d]">
                   {t.hero.title2}
                 </span>
               </h1>
@@ -66,7 +58,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
               <Link
                 href={`/play/${mainHero.slug}`}
-                className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-gradient-to-r from-rose-600 via-purple-600 to-pink-600 px-7 py-3 text-sm font-bold text-white shadow-[0_8px_25px_rgba(241, 99, 123,0.4)] transition-all hover:scale-105 hover:shadow-[0_12px_30px_rgba(241, 99, 123,0.6)]"
+                className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#d9141d] px-7 py-3 text-sm font-bold text-white shadow-[0_8px_25px_rgba(217,20,29,0.4)] transition-all hover:scale-105 hover:bg-[#b10f17] hover:shadow-[0_12px_30px_rgba(217,20,29,0.6)]"
               >
                 <Play className="h-4 w-4 fill-current" />
                 <span>{t.hero.ctaPrimary}</span>
