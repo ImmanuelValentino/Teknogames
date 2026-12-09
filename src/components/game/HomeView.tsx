@@ -396,7 +396,7 @@ export default function HomePage() {
 
       {/* 6. Section Tentang Portal & Layanan Mitra */}
       {/* Kartu Atas: Tentang Portal */}
-      <section className="card-natural mb-6 grid gap-6 p-6 sm:p-8 md:grid-cols-[1.1fr_1.9fr] md:items-center">
+      <section className="card-natural mb-4 grid gap-6 p-6 sm:p-8 md:grid-cols-[1.1fr_1.9fr] md:items-center">
         <div>
           <p className="section-kicker mb-2">{t.about.kicker}</p>
           <h2 className="section-heading">
@@ -409,7 +409,7 @@ export default function HomePage() {
       </section>
 
       {/* Kartu Tengah: Layanan Mitra (4 Kartu) */}
-      <section className="mb-6" aria-labelledby="partner-services-title">
+      <section className="mb-4" aria-labelledby="partner-services-title">
         <div className="mb-2 sm:mb-4 flex flex-wrap items-end justify-between gap-2 sm:gap-3">
           <div>
             <p className="section-kicker mb-2">{t.about.partnerKicker}</p>

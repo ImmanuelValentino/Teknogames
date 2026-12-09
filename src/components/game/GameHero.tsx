@@ -25,7 +25,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
   const secondaryHero = featuredGames[1] || featuredGames[0];
 
   return (
-    <section className="mb-8">
+    <section className="mb-4">
       <div className="home-hero relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-[#1d0c0f] via-[#261014] to-[#2e1116] px-6 pt-6 pb-4 sm:px-10 sm:pt-8 sm:pb-5 lg:px-12 lg:pt-8 lg:pb-5 shadow-2xl">
         {/* Glow Ambient di Background (radial-gradient ringan tanpa filter blur GPU) */}
         <div

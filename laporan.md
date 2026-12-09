@@ -1,3 +1,10 @@
+### [2026-12-09 12:11] - [Frontend] - Menyamakan Jarak Section Beranda
+- **Kondisi Sebelum:** Jarak luar hero 32px, tentang portal dan layanan mitra 24px, sedangkan katalog, papan skor, dan favorit 16px.
+- **Perubahan Sesudah:** Jarak antar-section konten diseragamkan menjadi 16px. Slot iklan dan margin bawah panel mitra terakhir tidak diubah.
+- **Masalah yang Ditemukan:** Preview perlu menerjemahkan base path `/games`; build pertama gagal `EBUSY` saat server preview memakai `out/` sebagai working directory. Assertion awal juga salah menganggap node iklan yang diinjeksi Google sebagai slot lokal.
+- **Penyelesaian:** Memakai rewrite lokal untuk `/games/`, menghentikan server preview sebelum build ulang, lalu build berhasil. Assertion browser diperbaiki untuk memeriksa margin section yang relevan; komponen slot iklan tidak diubah.
+- **File Terdampak:** `src/components/game/GameHero.tsx`, `src/components/game/HomeView.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `docs/superpowers/specs/2026-12-09-home-section-spacing-design.md`, `docs/superpowers/plans/2026-12-09-home-section-spacing.md`, `out/*`
+
 ### [2026-12-09 11:58] - [Frontend] - Ikon Papan Skor dan Favorit
 - **Kondisi Sebelum:** Ikon di halaman memakai warna merah, kotak latar/border, dan ukuran 16px; ikon Favorit terisi, berbeda dari navbar.
 - **Perubahan Sesudah:** Ikon outline tanpa kotak, berukuran 24px, mengikuti warna tema yang sama dengan navbar.
