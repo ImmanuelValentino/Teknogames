@@ -1,3 +1,10 @@
+### [2026-12-09 11:53] - [Frontend] - Warna Ikon Semua Permainan
+- **Kondisi Sebelum:** Ikon gamepad kategori “Semua Permainan” di tombol dropdown berwarna pink, berbeda dari warna teks hitam pada light mode.
+- **Perubahan Sesudah:** Ikon pada tombol dan opsi dropdown mengikuti warna netral tema, hitam pada light mode dan putih pada dark mode; warna kategori lain tidak berubah.
+- **Masalah yang Ditemukan:** Komponen menggunakan warna khusus kategori “all” untuk ikon netral yang diminta.
+- **Penyelesaian:** Menggunakan variant `neutral` untuk kategori `all` di tombol serta opsi dropdown, lalu memverifikasi kedua tema.
+- **File Terdampak:** `src/components/game/GameGrid.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 11:44] - [Frontend] - Memadatkan Hero Beranda
 - **Kondisi Sebelum:** Hero masih menampilkan badge, ruang dalam dan jarak menuju katalog lebih lebar, serta selector tema terikat pada kelas spacing `mb-12`.
 - **Perubahan Sesudah:** Badge dihapus, padding hero dan jarak katalog dipersempit, headline serta CTA utama diberi aksen `#d9141d`, tanpa mengubah markup kartu game.

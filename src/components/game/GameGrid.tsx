@@ -132,7 +132,10 @@ export default function GameGrid({
                 aria-controls={categoryMenuId}
               >
                 <span className="flex items-center gap-2 whitespace-nowrap">
-                  <CategoryIcon category={selectedCategory} />
+                  <CategoryIcon
+                    category={selectedCategory}
+                    variant={selectedCategory === "all" ? "neutral" : "default"}
+                  />
                   {selectedCategoryLabel}
                 </span>
                 <ChevronDown
@@ -189,7 +192,10 @@ export default function GameGrid({
                             : "font-medium"
                         }`}
                       >
-                        <CategoryIcon category={category.id} />
+                        <CategoryIcon
+                          category={category.id}
+                          variant={category.id === "all" ? "neutral" : "default"}
+                        />
                         <span>{getLocalizedCategoryLabel(category.id, lang)}</span>
                       </button>
                     </React.Fragment>

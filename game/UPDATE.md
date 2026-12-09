@@ -1,4 +1,8 @@
 # Update Game
+## [3.24.6] - 2026-12-09
+### Fixed (Warna Ikon Semua Permainan)
+- Menyamakan ikon “Semua Permainan” pada tombol dan opsi dropdown dengan warna netral tema: hitam pada light mode dan putih pada dark mode; warna ikon kategori lain tetap, lalu membangun ulang static export.
+
 ## [3.24.5] - 2026-12-09
 ### Changed (Pemadatan Hero Beranda)
 - Menghapus badge hero, mengurangi padding dan jarak menuju katalog tanpa mengubah kartu, menonjolkan headline serta CTA utama dengan merah brand, menjaga styling light/dark melalui selector `.home-hero`, dan membangun ulang static export.
