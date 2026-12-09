@@ -1300,11 +1300,6 @@ html[data-theme="dark"] header.glass-nav a.navbar-brand:hover span.navbar-brand-
   color: #ff6b70;
 }
 
-html[data-theme="dark"] header.glass-nav .navbar-favorites-link:hover svg,
-html[data-theme="dark"] header.glass-nav .navbar-favorites-link:focus-visible svg {
-  color: #d9141d;
-}
-
 html .glass-nav .navbar-theme-toggle:hover,
 html .glass-nav .navbar-theme-toggle:focus-visible {
   background: #ff6b70;
@@ -1322,15 +1317,6 @@ html .glass-nav .navbar-theme-toggle:focus-visible svg {
   background: #ff6b70;
   color: #101010;
   box-shadow: 0 0 0 2px rgba(217, 20, 29, 0.18);
-}
-
-html[data-theme="dark"] .score-icon {
-  border-color: #d7bd7d;
-  background: #f0e5c7;
-}
-
-html[data-theme="dark"] .score-icon svg {
-  color: #765b2c;
 }
 
 html[data-theme="dark"] header > div[class*="lg:hidden"][class*="border-t"] {

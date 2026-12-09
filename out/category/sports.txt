@@ -1,4 +1,5 @@
 1:"$Sreact.fragment"
+<<<<<<< HEAD
 2:"static/chunks/246-765138ac6b8e4102.js"
 3:"static/chunks/166-ffd81ba8b38adf3d.js"
 4:"static/chunks/772-7b3b04b120cfcdc3.js"
@@ -6,6 +7,14 @@
 6:"static/chunks/630-3893e088378b4ca5.js"
 7:"static/chunks/app/layout-9a560519757f159a.js"
 8:I[5237,["246","$2","166","$3","772","$4","804","$5","630","$6","177","$7"],"default"]
+=======
+3:"static/chunks/246-765138ac6b8e4102.js"
+4:"static/chunks/166-ffd81ba8b38adf3d.js"
+5:"static/chunks/772-7b3b04b120cfcdc3.js"
+6:"static/chunks/804-9e90bc4973517222.js"
+7:"static/chunks/app/layout-4ff735bf4ca871b5.js"
+8:I[5237,["246","$3","166","$4","772","$5","804","$6","177","$7"],"default"]
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 9:I[7121,[],""]
 a:I[4581,[],""]
 b:"static/chunks/app/not-found-7c73d45f5b5320a0.js"
@@ -17,12 +26,43 @@ c:I[4572,["246","$2","804","$5","345","$b"],"default"]
 18:"MetadataBoundary"
 19:I[484,[],"$18"]
 1b:I[7123,[],"default",1]
+<<<<<<< HEAD
 :HL["/games/_next/static/css/75abeccc8fd5f8c3.css","style"]
 e:X
 10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
 f:[["children",{"s":{"n":"category","t":"d","k":"sports","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
 d:[["children",{"s":"category","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
 0:{"P":null,"c":["","category","sports"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/games/_next/static/css/75abeccc8fd5f8c3.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"id","suppressHydrationWarning":true,"className":"antialiased dark","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try {\n              document.documentElement.dataset.theme =\n                localStorage.getItem(\"teknogame-theme\") === \"dark\" ? \"dark\" : \"light\";\n              var savedLang = localStorage.getItem(\"teknogame-lang\");\n              if (savedLang === \"en\" || savedLang === \"id\") {\n                document.documentElement.dataset.lang = savedLang;\n                document.documentElement.lang = savedLang;\n              } else {\n                document.documentElement.dataset.lang = \"id\";\n                document.documentElement.lang = \"id\";\n              }\n            } catch {\n              document.documentElement.dataset.theme = \"light\";\n              document.documentElement.dataset.lang = \"id\";\n              document.documentElement.lang = \"id\";\n            }"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Teknogames\",\"alternateName\":\"Teknotama Games\",\"url\":\"https://teknotama.com/games/\",\"description\":\"Portal game web HTML5 gratis tanpa download resmi PT Teknotama Prakarsa Mulia. Pilihan game arcade, olahraga, puzzle, petualangan, dan sosial ringan di browser.\",\"inLanguage\":\"id-ID\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","link",null,{"rel":"preconnect","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"preconnect","href":"https://teknotama.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://teknotama.com"}],["$","meta",null,{"name":"google-adsense-account","content":"ca-pub-2185327779136938"}],["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2185327779136938","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"min-h-full","suppressHydrationWarning":true,"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"ticWIKIVF1Pvx0wnzEM9o"}
+=======
+:HL["/games/_next/static/css/ed1942d175b3f5c0.css","style"]
+2:T409,try {
+              document.documentElement.dataset.theme =
+                localStorage.getItem("teknogame-theme") === "dark" ? "dark" : "light";
+              var savedLang = localStorage.getItem("teknogame-lang");
+              if (savedLang === "en" || savedLang === "id") {
+                document.documentElement.dataset.lang = savedLang;
+                document.documentElement.lang = savedLang;
+              } else {
+                document.documentElement.dataset.lang = "id";
+                document.documentElement.lang = "id";
+              }
+              if (window.location.pathname === "/games/") {
+                window.history.replaceState(
+                  null,
+                  "",
+                  "/games" + window.location.search + window.location.hash
+                );
+              }
+            } catch {
+              document.documentElement.dataset.theme = "light";
+              document.documentElement.dataset.lang = "id";
+              document.documentElement.lang = "id";
+            }e:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"category","t":"d","k":"sports","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
+d:[["children",{"s":"category","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","category","sports"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/games/_next/static/css/ed1942d175b3f5c0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"id","suppressHydrationWarning":true,"className":"antialiased dark","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Teknogames\",\"alternateName\":\"Teknotama Games\",\"url\":\"https://teknotama.com/games\",\"description\":\"Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.\",\"inLanguage\":\"id-ID\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","link",null,{"rel":"preconnect","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"preconnect","href":"https://teknotama.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://teknotama.com"}],["$","meta",null,{"name":"google-adsense-account","content":"ca-pub-2185327779136938"}],["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2185327779136938","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"min-h-full","suppressHydrationWarning":true,"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"E8W1953I-_7y0ogEXqpZF"}
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 1c:"static/chunks/11-bb5e2060912a0682.js"
 1d:"static/chunks/932-df30dee310edf567.js"
 1e:"static/chunks/app/category/%5Bcategory%5D/page-035400229f65c40c.js"

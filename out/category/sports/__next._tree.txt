@@ -1,5 +1,13 @@
+<<<<<<< HEAD
 :HL["/games/_next/static/css/75abeccc8fd5f8c3.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"category","t":"d","k":"sports","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"category","h":96,"c":"$Q2"}]]
 0:{"b":"ticWIKIVF1Pvx0wnzEM9o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+=======
+:HL["/games/_next/static/css/ed1942d175b3f5c0.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"category","t":"d","k":"sports","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"category","h":96,"c":"$Q2"}]]
+0:{"b":"E8W1953I-_7y0ogEXqpZF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)

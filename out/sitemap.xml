@@ -1,128 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
+<<<<<<< HEAD
 <loc>https://teknotama.com/games/</loc>
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<loc>https://teknotama.com/games</loc>
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>daily</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/arcade</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/adventure</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/puzzle</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/action</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/casual</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/category/sports</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/nusantara-runner</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/kapal-feri</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/packing-master</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/becak-drift</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/candi-stacker</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/layangan-sanur</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/kopi-klotok</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/pasar-terapung</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/werewolf</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/cyber-bird</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/tekno-memory</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/circuit-flow</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/undercover</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>
 <url>
 <loc>https://teknotama.com/games/play/tetris</loc>
+<<<<<<< HEAD
 <lastmod>2026-12-09T03:31:58.499Z</lastmod>
+=======
+<lastmod>2026-12-09T03:08:37.229Z</lastmod>
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 <changefreq>weekly</changefreq>
 <priority>0.9</priority>
 </url>

@@ -214,8 +214,8 @@ export default function HomePage() {
       <section id="papan-skor" className="mb-4 scroll-mt-24 rounded-2xl card-natural p-4 sm:p-5">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
           <div className="flex items-center gap-3">
-            <div className="score-icon flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-amber-500/30 bg-amber-400/20">
-              <Trophy className="h-4 w-4 text-amber-700" strokeWidth={2.5} />
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+              <Trophy className="h-4 w-4 text-[#d9141d]" />
             </div>
             <div>
               <h2 className="font-heading text-lg sm:text-xl font-bold text-white">
@@ -361,8 +361,8 @@ export default function HomePage() {
       <section id="favorit" className="mb-4 scroll-mt-24 rounded-2xl card-natural p-4 sm:p-5">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-rose-500/25 bg-rose-400/15">
-              <Heart className="h-4 w-4 fill-current text-rose-600" strokeWidth={2.5} />
+            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+              <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
             </div>
             <div>
               <h2 className="font-heading text-lg sm:text-xl font-bold text-white">

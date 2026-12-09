@@ -1,4 +1,5 @@
 1:"$Sreact.fragment"
+<<<<<<< HEAD
 2:"static/chunks/246-765138ac6b8e4102.js"
 3:"static/chunks/166-ffd81ba8b38adf3d.js"
 4:"static/chunks/772-7b3b04b120cfcdc3.js"
@@ -6,6 +7,14 @@
 6:"static/chunks/630-3893e088378b4ca5.js"
 7:"static/chunks/app/layout-9a560519757f159a.js"
 8:I[5237,["246","$2","166","$3","772","$4","804","$5","630","$6","177","$7"],"default"]
+=======
+3:"static/chunks/246-765138ac6b8e4102.js"
+4:"static/chunks/166-ffd81ba8b38adf3d.js"
+5:"static/chunks/772-7b3b04b120cfcdc3.js"
+6:"static/chunks/804-9e90bc4973517222.js"
+7:"static/chunks/app/layout-4ff735bf4ca871b5.js"
+8:I[5237,["246","$3","166","$4","772","$5","804","$6","177","$7"],"default"]
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 9:I[7121,[],""]
 a:I[4581,[],""]
 b:"static/chunks/app/not-found-7c73d45f5b5320a0.js"
@@ -17,6 +26,7 @@ c:I[4572,["246","$2","804","$5","345","$b"],"default"]
 18:"MetadataBoundary"
 19:I[484,[],"$18"]
 1b:I[7123,[],"default",1]
+<<<<<<< HEAD
 :HL["/games/_next/static/css/75abeccc8fd5f8c3.css","style"]
 e:X
 10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
@@ -26,6 +36,38 @@ d:[["children",{"s":"play","h":512,"d":{"r":["$","$1","c",{"children":[null,["$"
 1c:"static/chunks/932-df30dee310edf567.js"
 1d:"static/chunks/app/play/%5Bslug%5D/page-06f620b41d4dc3ac.js"
 1e:I[3081,["246","$2","166","$3","804","$5","932","$1c","911","$1d"],"default"]
+=======
+:HL["/games/_next/static/css/ed1942d175b3f5c0.css","style"]
+2:T409,try {
+              document.documentElement.dataset.theme =
+                localStorage.getItem("teknogame-theme") === "dark" ? "dark" : "light";
+              var savedLang = localStorage.getItem("teknogame-lang");
+              if (savedLang === "en" || savedLang === "id") {
+                document.documentElement.dataset.lang = savedLang;
+                document.documentElement.lang = savedLang;
+              } else {
+                document.documentElement.dataset.lang = "id";
+                document.documentElement.lang = "id";
+              }
+              if (window.location.pathname === "/games/") {
+                window.history.replaceState(
+                  null,
+                  "",
+                  "/games" + window.location.search + window.location.hash
+                );
+              }
+            } catch {
+              document.documentElement.dataset.theme = "light";
+              document.documentElement.dataset.lang = "id";
+              document.documentElement.lang = "id";
+            }e:X
+10:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$L11",null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":false,"v":null}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"nusantara-runner","s":[]},"h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Q10"}]]
+d:[["children",{"s":"play","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$e"},"c":"$Qf"}]]
+0:{"P":null,"c":["","play","nusantara-runner"],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/games/_next/static/css/ed1942d175b3f5c0.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"id","suppressHydrationWarning":true,"className":"antialiased dark","children":[["$","head",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"name\":\"Teknogames\",\"alternateName\":\"Teknotama Games\",\"url\":\"https://teknotama.com/games\",\"description\":\"Mainkan game web HTML5 gratis tanpa download di Teknogames! Nikmati game arcade, petualangan, puzzle, balap, aksi, dan sosial langsung di browser.\",\"inLanguage\":\"id-ID\",\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","link",null,{"rel":"preconnect","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"preconnect","href":"https://teknotama.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://pagead2.googlesyndication.com"}],["$","link",null,{"rel":"dns-prefetch","href":"https://teknotama.com"}],["$","meta",null,{"name":"google-adsense-account","content":"ca-pub-2185327779136938"}],["$","script",null,{"async":true,"src":"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2185327779136938","crossOrigin":"anonymous"}]]}],["$","body",null,{"className":"min-h-full","suppressHydrationWarning":true,"children":["$","$L8",null,{"children":["$","$L9",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$La",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$Lc",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}]]}],"p":false,"v":null},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L16",null,{"children":"$L17"}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":"$L1a"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$1b",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"E8W1953I-_7y0ogEXqpZF"}
+1c:"static/chunks/app/play/%5Bslug%5D/page-2d9743254d785ab5.js"
+1d:I[793,["246","$3","166","$4","804","$6","911","$1c"],"default"]
+>>>>>>> f59b079 (fix: align leaderboard and favorites icons)
 e:C
 11:[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"VideoGame\",\"name\":\"Nusantara Runner: Escape to Bali\",\"description\":\"Lari santai melintasi Malioboro, Bromo, hingga Pantai Kuta. Hindari rintangan dan kumpulkan tiket kapal!\",\"image\":\"https://teknotama.com/games/images/games/nusantara-runner.webp\",\"genre\":\"Arkade\",\"applicationCategory\":\"Game\",\"playMode\":\"SinglePlayer\",\"isAccessibleForFree\":true,\"gamePlatform\":[\"Web Browser\",\"Mobile\",\"Desktop\"],\"operatingSystem\":\"Peramban web modern yang mendukung HTML5\",\"url\":\"https://teknotama.com/games/play/nusantara-runner\",\"inLanguage\":\"id\",\"offers\":{\"@type\":\"Offer\",\"price\":\"0\",\"priceCurrency\":\"IDR\",\"availability\":\"https://schema.org/InStock\"},\"author\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"},\"publisher\":{\"@type\":\"Organization\",\"name\":\"PT Teknotama Prakarsa Mulia\",\"url\":\"https://teknotama.com\"}}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Teknotama\",\"item\":\"https://teknotama.com/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Tekno Game\",\"item\":\"https://teknotama.com/games/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Arkade\",\"item\":\"https://teknotama.com/games/category/arcade\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Nusantara Runner: Escape to Bali\",\"item\":\"https://teknotama.com/games/play/nusantara-runner\"}]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Apakah rintangan di Nusantara Runner terus bertambah cepat?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ya, kecepatan lari meningkat progresif seiring jarak yang berhasil ditempuh sehingga menguji refleks lompatan Anda.\"}},{\"@type\":\"Question\",\"name\":\"Bagaimana cara kontrol Nusantara Runner di HP?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ketuk bagian atas layar untuk melompat dan usap jari ke bawah untuk melakukan gerakan meluncur.\"}},{\"@type\":\"Question\",\"name\":\"Apakah skor lari tersimpan otomatis?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Seluruh skor tertinggi langsung disimpan ke localStorage browser dan masuk ke Papan Rekor di halaman utama.\"}}]}"}}],["$","$L1e",null,{"game":{"id":"nusantara-runner","slug":"nusantara-runner","title":"Nusantara Runner: Escape to Bali","description":"Lari santai melintasi Malioboro, Bromo, hingga Pantai Kuta. Hindari rintangan dan kumpulkan tiket kapal!","category":"arcade","thumbnailUrl":"/games/nusantara-runner/preview.png","gamePath":"/games/nusantara-runner/index.html","playCount":14250,"likesCount":1240,"rating":4.9,"badge":"HOT","featured":true,"controlsGuide":{"keyboard":["Spasi / Panah Atas : Lompat","Panah Bawah : Meluncur"],"touch":"Tap atas untuk lompat, swipe bawah untuk meluncur"}},"relatedGames":[{"id":"kapal-feri","slug":"kapal-feri","title":"Kapal Feri: Island Hopper","description":"Kemudikan kapal penyeberangan antar pulau Merak - Bakauheni. Arungi ombak dan sandar di dermaga!","category":"adventure","thumbnailUrl":"/games/kapal-feri/preview.png","gamePath":"/games/kapal-feri/index.html","playCount":9820,"likesCount":890,"rating":4.8,"badge":"BARU","featured":true,"controlsGuide":{"keyboard":["W / Panah Atas : Maju","A/D : Belok Kemudi","S : Rem / Mundur"],"touch":"Gunakan setir di layar dan tombol gas"}},{"id":"packing-master","slug":"packing-master","title":"Packing Master: Koper Rapi","description":"Tata perlengkapan traveling ke dalam koper bagasi dengan ruang terbatas sebelum jadwal terbang tiba!","category":"puzzle","thumbnailUrl":"/games/packing-master/preview.png","gamePath":"/games/packing-master/index.html","playCount":12100,"likesCount":1120,"rating":4.9,"badge":"POPULAR","featured":true,"controlsGuide":{"keyboard":["Klik & Drag : Pindahkan Barang","R / Dobel Klik : Putar Barang"],"touch":"Tahan dan geser barang ke dalam koper"}},{"id":"becak-drift","slug":"becak-drift","title":"Becak Drift: Malioboro Rush","description":"Ngebut meliuk di lorong Malioboro & Keraton Jogja! Lakukan drifting tajam, hindari andong, dan jemput turis!","category":"arcade","thumbnailUrl":"/games/becak-drift/preview.png","gamePath":"/games/becak-drift/index.html","playCount":8750,"likesCount":780,"rating":4.8,"badge":"BARU","controlsGuide":{"keyboard":["A / D atau Panah Kiri / Kanan : Kemudi Belok & Drift"],"touch":"Tap sisi kiri atau kanan layar untuk belok"}},{"id":"pasar-terapung","slug":"pasar-terapung","title":"Pasar Terapung: Fruit Catch","description":"Geser perahu jukung di Sungai Martapura Banjarmasin! Tangkap buah-buahan segar nusantara & hindari batu sungai!","category":"arcade","thumbnailUrl":"/games/pasar-terapung/preview.png","gamePath":"/games/pasar-terapung/index.html","playCount":10560,"likesCount":930,"rating":4.9,"badge":"HOT","controlsGuide":{"keyboard":["A / D atau Panah Kiri / Kanan : Kayuh Perahu"],"touch":"Geser jari di layar untuk memandu perahu jukung"}}],"adSlot":""}]]
 17:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#170b0d"}]]

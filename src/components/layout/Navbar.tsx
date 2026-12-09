@@ -183,8 +183,8 @@ export default function Navbar() {
               href="/#papan-skor"
               className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
-              <span className="score-icon flex h-7 w-7 items-center justify-center rounded-lg border border-amber-500/30 bg-amber-400/20">
-                <Trophy className="h-4 w-4 text-amber-700" strokeWidth={2.5} />
+              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+                <Trophy className="h-4 w-4 text-[#d9141d]" />
               </span>
               <span>{t.nav.leaderboard}</span>
             </Link>
@@ -194,8 +194,8 @@ export default function Navbar() {
               href="/#favorit"
               className="navbar-favorites-link flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-rose-500/25 bg-rose-400/15">
-                <Heart className="h-4 w-4 fill-current text-rose-600" strokeWidth={2.5} />
+              <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+                <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
               </span>
               <span>{t.nav.favorites}</span>
             </Link>
@@ -326,8 +326,8 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
-            <span className="score-icon flex h-7 w-7 items-center justify-center rounded-lg border border-amber-500/30 bg-amber-400/20">
-              <Trophy className="h-4 w-4 text-amber-700" strokeWidth={2.5} />
+            <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+              <Trophy className="h-4 w-4 text-[#d9141d]" />
             </span>
             <span>{t.nav.leaderboard}</span>
           </Link>
@@ -337,8 +337,8 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="navbar-favorites-link flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
-            <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-rose-500/25 bg-rose-400/15">
-              <Heart className="h-4 w-4 fill-current text-rose-600" strokeWidth={2.5} />
+            <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
+              <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
             </span>
             <span>{t.nav.favorites}</span>
           </Link>
