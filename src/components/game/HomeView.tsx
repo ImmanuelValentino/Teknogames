@@ -214,9 +214,7 @@ export default function HomePage() {
       <section id="papan-skor" className="mb-4 scroll-mt-24 rounded-2xl card-natural p-4 sm:p-5">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-              <Trophy className="h-4 w-4 text-[#d9141d]" />
-            </div>
+            <Trophy className="h-6 w-6 shrink-0 text-[var(--ink)]" />
             <div>
               <h2 className="font-heading text-lg sm:text-xl font-bold text-white">
                 {t.leaderboard.title}
@@ -361,9 +359,7 @@ export default function HomePage() {
       <section id="favorit" className="mb-4 scroll-mt-24 rounded-2xl card-natural p-4 sm:p-5">
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 mb-4">
           <div className="flex items-center gap-3">
-            <div className="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-              <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
-            </div>
+            <Heart className="h-6 w-6 shrink-0 text-[var(--ink)]" />
             <div>
               <h2 className="font-heading text-lg sm:text-xl font-bold text-white">
                 {t.favorites.title}

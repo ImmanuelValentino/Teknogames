@@ -10,6 +10,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
+## [3.24.7] - 2026-12-09
+### Fixed (Konsistensi Ikon Papan Skor dan Favorit)
+- Menyamakan ikon Papan Skor dan Favorit di halaman dengan ikon outline navbar, menghapus kotak merah, memperbesar ikon menjadi 24px, mengikuti warna tema, dan membangun ulang static export.
+
 ## [3.24.6] - 2026-12-09
 ### Fixed (Warna Ikon Semua Permainan)
 - Menyamakan ikon “Semua Permainan” pada tombol dan opsi dropdown dengan warna netral tema: hitam pada light mode dan putih pada dark mode; warna ikon kategori lain tetap, lalu membangun ulang static export.

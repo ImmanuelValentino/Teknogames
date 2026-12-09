@@ -1,3 +1,10 @@
+### [2026-12-09 11:58] - [Frontend] - Ikon Papan Skor dan Favorit
+- **Kondisi Sebelum:** Ikon di halaman memakai warna merah, kotak latar/border, dan ukuran 16px; ikon Favorit terisi, berbeda dari navbar.
+- **Perubahan Sesudah:** Ikon outline tanpa kotak, berukuran 24px, mengikuti warna tema yang sama dengan navbar.
+- **Masalah yang Ditemukan:** Markup halaman memberi treatment berbeda pada ikon Papan Skor dan Favorit.
+- **Penyelesaian:** Menghapus wrapper kotak dan memakai `--ink` pada ikon Trophy serta Heart tanpa fill; ukuran 24px, kesamaan warna light/dark, dan tampilan mobile 390px diverifikasi di browser.
+- **File Terdampak:** `src/components/game/HomeView.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 11:53] - [Frontend] - Warna Ikon Semua Permainan
 - **Kondisi Sebelum:** Ikon gamepad kategori “Semua Permainan” di tombol dropdown berwarna pink, berbeda dari warna teks hitam pada light mode.
 - **Perubahan Sesudah:** Ikon pada tombol dan opsi dropdown mengikuti warna netral tema, hitam pada light mode dan putih pada dark mode; warna kategori lain tidak berubah.

@@ -1,5 +1,5 @@
-:HL["/games/_next/static/css/dbb52f7961dabbaf.css","style"]
+:HL["/games/_next/static/css/c956acb614998a58.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"becak-drift","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"play","h":96,"c":"$Q2"}]]
-0:{"b":"eCqEHCSAwlZ76JLze1d1b","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"sqT9yHTK6-1uRBv3vBhpx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
