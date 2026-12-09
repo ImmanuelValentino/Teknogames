@@ -1,4 +1,8 @@
 # Update Game
+## [3.24.4] - 2026-12-09
+### Fixed (Warna Hover Switch Tema)
+- Mengembalikan warna normal switch sesuai tema dan menerapkan merah brand `#d9141d` hanya saat hover atau fokus.
+
 ## [3.24.3] - 2026-12-09
 ### Fixed (Warna Switch Tema dan Token CSS)
 - Menyamakan latar switch tema dengan warna brand `#d9141d` pada light/dark mode, menghapus token warna global yang tidak digunakan, dan membangun ulang static export.

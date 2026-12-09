@@ -1297,12 +1297,6 @@ html[data-theme="dark"] header.glass-nav a.navbar-brand:hover span.navbar-brand-
   color: #ff6b70;
 }
 
-html .glass-nav .navbar-theme-toggle {
-  background: #d9141d;
-  border-color: #d9141d;
-  color: #fffafa;
-}
-
 html .glass-nav .navbar-theme-toggle:hover,
 html .glass-nav .navbar-theme-toggle:focus-visible {
   background: #d9141d;

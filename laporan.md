@@ -1,3 +1,10 @@
+### [2026-12-09 11:21] - [Frontend] - Merah Switch Tema Hanya Saat Hover
+- **Kondisi Sebelum:** Latar switch merah permanen pada light dan dark mode, sehingga warna hover tidak lagi menjadi perubahan khusus.
+- **Perubahan Sesudah:** Warna normal switch kembali mengikuti tema; `#d9141d` hanya aktif saat hover atau fokus keyboard.
+- **Masalah yang Ditemukan:** Aturan CSS global dasar menimpa warna normal kondisional dari komponen.
+- **Penyelesaian:** Menghapus aturan merah dasar dan memulihkan kelas warna normal light/dark; merah brand tetap pada selector hover/focus-visible.
+- **File Terdampak:** `src/app/globals.css`, `src/components/layout/Navbar.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 11:16] - [Frontend] - Warna Switch Tema dan Pembersihan Token CSS
 - **Kondisi Sebelum:** Switch tema berwarna putih/abu-abu pada kondisi normal dan memakai coral `#ff6b70` saat hover/focus. Empat token warna lama di `globals.css` tidak digunakan portal dan sebagian nilainya tidak cocok dengan nama token.
 - **Perubahan Sesudah:** Latar, border, dan ikon switch memakai `#d9141d` dengan ikon putih pada kedua tema; token `--lavender`, `--amber`, `--emerald`, dan `--orange` dihapus dari definisi tema; static export dibangun ulang.
