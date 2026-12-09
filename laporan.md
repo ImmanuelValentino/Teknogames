@@ -1,3 +1,10 @@
+### [2026-12-09 10:37] - [Frontend] - Konsistensi Warna Ikon Navigasi
+- **Kondisi Sebelum:** Ikon Beranda berwarna abu-abu dan ikon Papan Skor/Favorit tidak secara konsisten mengikuti warna teks berdasarkan tema.
+- **Perubahan Sesudah:** Ikon Beranda, Semua Permainan, Papan Skor, dan Favorit menggunakan token `--ink`, yaitu hitam pada light mode dan putih pada dark mode. Ikon Papan Skor/Favorit tetap tanpa kotak.
+- **Masalah yang Ditemukan:** Beberapa ikon masih memakai kelas warna tetap atau mewarisi warna yang tidak mengikuti token tema.
+- **Penyelesaian:** Menggunakan token warna tema yang sudah tersedia di seluruh ikon navigasi terkait.
+- **File Terdampak:** `src/components/layout/Navbar.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`
+
 ### [2026-12-08 15:32] - [Fullstack] - Integrasi Game Dervish
 - **Kondisi Sebelum:** Folder `dervish/` berada di root repo dengan entry `game.html` dan belum terdaftar di portal Teknogames.
 - **Perubahan Sesudah:** Menyalin `styles.css` dan `game-1.js`..`game-4.js` serta menyalin `game.html` menjadi `public/games/dervish/index.html` dengan meta `noindex, follow` & canonical `/games/play/dervish`, membuat thumbnail `600x400` (`preview.png` & `.webp`), serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.

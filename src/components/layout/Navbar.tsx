@@ -186,7 +186,7 @@ export default function Navbar() {
               href="/#papan-skor"
               className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
-              <Trophy className="w-4 h-4 text-slate-400" />
+              <Trophy className="w-4 h-4 text-[var(--ink)]" />
               <span>{t.nav.leaderboard}</span>
             </Link>
 
@@ -195,7 +195,7 @@ export default function Navbar() {
               href="/#favorit"
               className="navbar-favorites-link flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
-              <Heart className="w-4 h-4 text-slate-400" />
+              <Heart className="w-4 h-4 text-[var(--ink)]" />
               <span>{t.nav.favorites}</span>
             </Link>
           </nav>
@@ -288,7 +288,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm font-semibold text-white hover:bg-white/8 transition-colors"
           >
-            <Gamepad2 className="w-4 h-4 text-slate-400" />
+            <Gamepad2 className="w-4 h-4 text-[var(--ink)]" />
             <span>{t.nav.home}</span>
           </Link>
 
@@ -325,7 +325,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
-            <Trophy className="w-4 h-4" />
+            <Trophy className="w-4 h-4 text-[var(--ink)]" />
             <span>{t.nav.leaderboard}</span>
           </Link>
 
@@ -334,7 +334,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="navbar-favorites-link flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
-            <Heart className="w-4 h-4" />
+            <Heart className="w-4 h-4 text-[var(--ink)]" />
             <span>{t.nav.favorites}</span>
           </Link>
 

@@ -1,4 +1,8 @@
 # Update Game
+## [3.24.1] - 2026-12-09
+### Fixed (Konsistensi Warna Ikon Navigasi)
+- Ikon Beranda, Semua Permainan, Papan Skor, dan Favorit mengikuti token `--ink` agar tampil hitam pada light mode dan putih pada dark mode; ikon Papan Skor/Favorit tetap tanpa kotak.
+
 ## [3.24.0] - 2026-12-08
 ### Added (Integrasi Game Baru: Dervish)
 - **Dervish (`public/games/dervish/`, kategori `action`):** Mengintegrasikan game arena geometris & roguelite HTML5 (`game.html` -> `index.html`, `styles.css`, `game-1.js`..`game-4.js`, 0 CDN) dengan meta `noindex, follow` + canonical `/games/play/dervish`, thumbnail `600x400` (`preview.png` & `.webp`), serta metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
