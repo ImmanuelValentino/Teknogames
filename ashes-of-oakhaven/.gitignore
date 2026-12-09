@@ -1,0 +1,14 @@
+# Runtime save data (keep saves/.htaccess tracked)
+saves/*.json
+!saves/.htaccess
+savegame.json
+
+# Python / OS / IDE leftovers
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.DS_Store
+Thumbs.db

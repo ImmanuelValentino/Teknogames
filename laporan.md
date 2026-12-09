@@ -1,3 +1,9 @@
+### [2026-12-08 15:32] - [Fullstack] - Integrasi Game Dervish
+- **Kondisi Sebelum:** Folder `dervish/` berada di root repo dengan entry `game.html` dan belum terdaftar di portal Teknogames.
+- **Perubahan Sesudah:** Menyalin `styles.css` dan `game-1.js`..`game-4.js` serta menyalin `game.html` menjadi `public/games/dervish/index.html` dengan meta `noindex, follow` & canonical `/games/play/dervish`, membuat thumbnail `600x400` (`preview.png` & `.webp`), serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+- **Masalah yang Ditemukan:** Tidak ada.
+- **Penyelesaian:** Menyesuaikan entry file ke `index.html` sesuai konvensi slug portal dan membangun static export.
+- **File Terdampak:** `public/games/dervish/*`, `public/images/games/dervish.*`, `public/games/images/games/dervish.webp`, `src/lib/games-data.ts`, `src/lib/i18n/dictionaries.ts`, `src/lib/games-editorial.ts`, `src/components/game/GameCard.tsx`, `UPDATE.md`, `game/UPDATE.md`, `game-log.md`, `laporan.md`
 ### [2026-12-08 15:00] - [Fullstack] - Build Pygbag & Integrasi Game Night Market Defender
 - **Kondisi Sebelum:** Folder `nightmarket-defender/` berada di root repo dalam bentuk source Python/Pygame dan belum di-build ke web maupun terdaftar di portal Teknogames.
 - **Perubahan Sesudah:** Menjalankan `tools/build_web.py --output ../public/games/nightmarket-defender` (Pygbag, mode offline `localStorage` tanpa backend), menambahkan meta `noindex, follow` & canonical `/games/play/nightmarket-defender`, membuat thumbnail `600x400` dari `assets/artwork/market_scene.jpg`, serta mendaftarkan game di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.

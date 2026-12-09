@@ -1,3 +1,14 @@
+### 2026-12-08 - Dervish (Geometric Arena & Roguelite)
+- **Folder Game:** public/games/dervish
+- **Deskripsi:** Game pertarungan arena geometris HTML5 (`index.html`, `styles.css`, `game-1.js`..`game-4.js`, 0 CDN) dengan mode Roguelite (pilihan kelas, skill `Q`, Essence) dan mode Singleplayer Arena (Deathmatch, Battle Royale, loadout primer/sekunder, momentum slide `Shift` + `Spasi`).
+- **Fitur Utama:**
+  - [x] Pure HTML5 Canvas + CSS + JS Lokal (0 CDN Eksternal, 0 `alert`/`confirm`)
+  - [x] Auto-Save Skor, Audio & Kamera di `localStorage`
+  - [x] Meta `noindex, follow` + Canonical `/games/play/dervish`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (diintegrasikan oleh AI Agent)
+
 ### 2026-12-08 - Night Market Defender (Nusantara Action Defense)
 - **Folder Game:** public/games/nightmarket-defender
 - **Deskripsi:** Game aksi pertahanan 2D pixel-art Nusantara melawan gelombang Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo. Dibangun dari source Python/Pygame ke WebAssembly via `tools/build_web.py` (Pygbag, mode offline `localStorage` tanpa backend server) dengan 4 karakter penjaga dan upgrade kuliner lokal.

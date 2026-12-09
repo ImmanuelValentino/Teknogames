@@ -609,6 +609,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "dervish": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Dervish menghadirkan pertempuran arena geometris bertempo cepat yang menggabungkan presisi gerakan dengan pilihan kelas dan loadout senjata. Tersedia mode Roguelite (memilih kelas, skill Q, dan mengumpulkan Essence) serta mode Arena kustom seperti Deathmatch dan Battle Royale melawan bot.",
+      "Dengan visual neon minimalis yang responsif di kanvas HTML5, setiap duel menuntut manuver agresif, penguasaan sudut serang, dan pengaturan jarak terhadap lawan di arena terbuka.",
+    ],
+    mechanicsGuide:
+      "Bergerak dengan WASD atau Panah, tahan Shift untuk sprint, lalu tekan Spasi saat memiliki momentum lari untuk melakukan Slide cepat. Gunakan Mouse untuk membidik dan menyerang, aktifkan Skill dengan tombol Q, serta atur zoom kamera sesuai kenyamanan bertarung.",
+    strategyTips: [
+      "Lakukan Slide (Shift + arah gerak + Spasi) untuk memotong jarak atau menghindari proyektil lawan secara tiba-tiba.",
+      "Coba berbagai kombinasi senjata primer, sekunder, dan kelas di mode Roguelite untuk menemukan gaya main paling efektif.",
+      "Manfaatkan pengaturan zoom kamera agar visibilitas musuh dan pickup di sekitar arena lebih luas.",
+    ],
+    faqs: [
+      {
+        q: "Kenapa tombol Spasi tidak melakukan Slide saat diam?",
+        a: "Slide di Dervish membutuhkan momentum gerak: berlari terlebih dahulu dengan WASD/Panah (tahan Shift untuk slide lebih jauh), baru tekan Spasi.",
+      },
+      {
+        q: "Mode apa saja yang bisa dimainkan di Dervish?",
+        a: "Anda dapat memainkan mode Roguelite (dengan progres Essence dan pilihan kelas) serta mode Singleplayer Arena seperti Deathmatch dan Battle Royale.",
+      },
+      {
+        q: "Apakah skor dan pengaturan tersimpan otomatis?",
+        a: "Ya, skor tertinggi, preferensi audio, kamera, dan progres tutorial otomatis tersimpan di localStorage browser Anda.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -1009,6 +1037,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "Which playable characters are available?", a: "You can play as Audrey, Hyorie, April, or Richardo, each with unique attacks and skills." },
       { q: "Does Night Market Defender save progress offline?", a: "Yes, the browser build stores your progress locally in browser localStorage with no external server required." },
       { q: "How do I pick upgrades between waves?", a: "Press 1, 2, or 3—or click an upgrade card—to boost your defender and cart." },
+    ],
+  },
+  "dervish": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Dervish delivers crisp, high-speed geometric arena combat combining momentum-based movement with customizable loadouts. Jump into Roguelite runs with selectable classes and Essence progression or test your skills in single-player Arena modes.",
+      "Clean neon visuals and snappy HTML5 canvas physics keep every skirmish readable and responsive.",
+    ],
+    mechanicsGuide:
+      "Move with WASD or Arrows, hold Shift to sprint, and press Space while moving to trigger a momentum Slide. Aim and attack with the mouse, activate your Q skill, and tune camera zoom to track surrounding threats.",
+    strategyTips: [
+      "Build sprint momentum before pressing Space to execute longer slides out of tight angles.",
+      "Experiment with different Roguelite classes and primary/secondary loadouts to match your pace.",
+      "Adjust camera zoom early so you can spot pickups and flanking enemies across the arena.",
+    ],
+    faqs: [
+      { q: "Why does Space not slide when standing still?", a: "Sliding requires movement momentum—run in a direction first (hold Shift for extra distance), then press Space." },
+      { q: "What modes are playable in Dervish?", a: "Dervish includes a Roguelite mode with classes and Essence, plus single-player Arena modes like Deathmatch and Battle Royale." },
+      { q: "Are high scores and settings saved?", a: "Yes, high scores, audio preferences, and camera settings are saved automatically in browser localStorage." },
     ],
   },
 };

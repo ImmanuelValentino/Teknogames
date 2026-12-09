@@ -414,6 +414,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard",
     },
   },
+  // 22. Dervish (Action / Geometric Arena & Roguelite)
+  {
+    id: "dervish",
+    slug: "dervish",
+    title: "Dervish",
+    description: "Pertarungan arena geometris berkecepatan tinggi dengan mode Roguelite dan Arena! Kuasai sprint, slide momentum, skill Q, serta kombinasi senjata primer dan sekunder.",
+    category: "action",
+    thumbnailUrl: "/games/dervish/preview.png",
+    gamePath: "/games/dervish/index.html",
+    playCount: 1090,
+    likesCount: 165,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "WASD / Panah : Bergerak | Tahan Shift : Sprint",
+        "Spasi (Saat Berlari) : Slide Momentum | Q : Aktifkan Skill",
+        "Mouse : Bidik & Serang | Scroll : Zoom Kamera",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

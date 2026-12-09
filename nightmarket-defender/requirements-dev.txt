@@ -1,0 +1,7 @@
+# Hanya untuk mengubah aset / membuat build web (folder tools/). Tidak perlu untuk bermain.
+-r requirements.txt
+pygbag
+soundfile
+numpy
+pillow
+opencv-python

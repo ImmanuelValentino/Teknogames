@@ -395,6 +395,17 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard",
       },
     },
+    "dervish": {
+      description: "Pertarungan arena geometris berkecepatan tinggi dengan mode Roguelite dan Arena! Kuasai sprint, slide momentum, skill Q, serta kombinasi senjata primer dan sekunder.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Panah : Bergerak | Tahan Shift : Sprint",
+          "Spasi (Saat Berlari) : Slide Momentum | Q : Aktifkan Skill",
+          "Mouse : Bidik & Serang | Scroll : Zoom Kamera",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -784,6 +795,17 @@ export const enDictionary: Dictionary = {
           "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
         ],
         touch: "Best played on PC/Laptop with keyboard",
+      },
+    },
+    "dervish": {
+      description: "High-speed geometric arena combat featuring Roguelite and Arena modes! Master sprint momentum slides, Q skills, and primary/secondary weapon loadouts.",
+      controlsGuide: {
+        keyboard: [
+          "WASD / Arrows : Move | Hold Shift : Sprint",
+          "Space (While Moving) : Momentum Slide | Q : Trigger Skill",
+          "Mouse : Aim & Attack | Scroll : Camera Zoom",
+        ],
+        touch: "Best played on PC/Laptop with keyboard and mouse",
       },
     },
   },

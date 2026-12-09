@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Data save lokal (dibuat otomatis saat game dijalankan)
+save_data.json
+game_database.db
+crash_log.txt
+
+# Dokumen tugas pribadi
+*.docx

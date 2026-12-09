@@ -55,6 +55,8 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-cyan-600 via-slate-900 to-indigo-900";
     case "nightmarket-defender":
       return "from-amber-700 via-purple-900 to-slate-950";
+    case "dervish":
+      return "from-sky-500 via-indigo-700 to-slate-950";
     default:
       switch (category) {
         case "arcade":
