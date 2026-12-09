@@ -1144,6 +1144,10 @@ html[data-theme="dark"] body {
   color: var(--ink);
 }
 
+html[data-theme="dark"] .card-natural .section-heading {
+  color: var(--ink);
+}
+
 html[data-theme="dark"] main nav[aria-label="Jejak navigasi"],
 html[data-theme="dark"] main nav[aria-label="Breadcrumb"],
 html[data-theme="dark"] main nav[aria-label*="navigasi"] {

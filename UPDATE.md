@@ -10,6 +10,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
+## [3.24.10] - 2026-12-09
+### Fixed (Kontras Judul Tentang Portal Dark Mode)
+- Mengubah warna teks utama heading pada panel Tentang Portal menjadi warna teks tema saat dark mode; aksen merah muda pada span tetap dipertahankan.
+
 ## [3.24.9] - 2026-12-09
 ### Changed (Memperbesar Isi Hero Beranda)
 - Memperbesar headline, deskripsi, tombol CTA, dan kartu game hero untuk mengisi ruang kosong lebih baik; ukuran dasar kartu di ponsel tetap dijaga.

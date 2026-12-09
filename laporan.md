@@ -1,3 +1,10 @@
+### [2026-12-09 12:50] - [Frontend] - Kontras Judul Tentang Portal
+- **Kondisi Sebelum:** Teks utama heading berwarna gelap di panel gelap, dengan rasio kontras terukur 1,19:1.
+- **Perubahan Sesudah:** Heading memakai warna teks terang dari token tema saat dark mode; aksen merah muda tetap terlihat.
+- **Masalah yang Ditemukan:** Aturan `.card-natural .section-heading` mempertahankan warna hitam, sementara aturan dark mode hanya mewarnai teks aksen.
+- **Penyelesaian:** Menambahkan override dark mode untuk heading panel menggunakan `var(--ink)` dan mempertahankan selector warna aksen yang lebih spesifik.
+- **File Terdampak:** `src/app/globals.css`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 12:41] - [Frontend] - Memperbesar Isi Hero Beranda
 - **Kondisi Sebelum:** Headline, deskripsi, CTA, dan kartu game hero relatif kecil sehingga ruang kosong pada hero tampak terlalu luas.
 - **Perubahan Sesudah:** Headline menjadi 64px pada layar lebar, deskripsi dan CTA diperbesar, serta kartu unggulan diperbesar mulai breakpoint sm; lebar dasar kartu mobile tetap.
