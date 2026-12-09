@@ -83,9 +83,7 @@ export default function PlayPageView({
             <div className="space-y-3">
               <h3 className="font-heading text-base font-bold text-white flex items-center gap-2">
                 <Info className="w-4 h-4 text-[#d9141d]" />
-                <span>
-                  {t.play.aboutTitle} {game.title}
-                </span>
+                <span>{t.play.aboutTitle}</span>
               </h3>
               {editorial ? (
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -139,7 +137,7 @@ export default function PlayPageView({
             {/* Bagian 3: Fitur Utama Permainan */}
             <div className="pt-4 border-t border-white/10 space-y-3">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-emerald-400" />
+                <CheckCircle2 className="w-4 h-4 text-[#d9141d]" />
                 <span>{t.play.keyFeatures}</span>
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
@@ -181,7 +179,7 @@ export default function PlayPageView({
             {/* Bagian 4: Tips Strategi Spesifik Permainan */}
             <div className="pt-4 border-t border-white/10 space-y-2">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
-                <Lightbulb className="w-4 h-4 text-amber-300" />
+                <Lightbulb className="w-4 h-4 text-[#d9141d]" />
                 <span>{t.play.tipsTitle}</span>
               </h4>
               <ul className="list-disc list-inside space-y-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed bg-black/20 p-3.5 rounded-xl border border-white/10">
@@ -194,24 +192,17 @@ export default function PlayPageView({
             {/* Bagian 5: Spesifikasi Teknis Permainan */}
             <div className="pt-4 border-t border-white/10 space-y-3">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
-                <Cpu className="w-4 h-4 text-sky-400" />
+                <Cpu className="w-4 h-4 text-[#d9141d]" />
                 <span>{t.play.techSpecsTitle}</span>
               </h4>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 text-xs">
-                <div className="bg-black/20 p-2.5 rounded-xl border border-white/10">
-                  <span className="text-[11px] text-slate-400 block">{t.play.specs.category}</span>
-                  <span className="inline-flex items-center gap-1.5 font-semibold text-white capitalize">
-                    <CategoryIcon category={game.category} />
-                    {catLabel}
-                  </span>
-                </div>
                 <div className="bg-black/20 p-2.5 rounded-xl border border-white/10">
                   <span className="text-[11px] text-slate-400 block">{t.play.specs.developer}</span>
                   <span className="font-semibold text-white">{t.play.specs.developerValue}</span>
                 </div>
                 <div className="bg-black/20 p-2.5 rounded-xl border border-white/10">
                   <span className="text-[11px] text-slate-400 block">{t.play.specs.license}</span>
-                  <span className="font-semibold text-emerald-400">{t.play.specs.licenseValue}</span>
+                  <span className="font-semibold text-white">{t.play.specs.licenseValue}</span>
                 </div>
                 <div className="bg-black/20 p-2.5 rounded-xl border border-white/10">
                   <span className="text-[11px] text-slate-400 block">{t.play.specs.platform}</span>
@@ -231,7 +222,7 @@ export default function PlayPageView({
             {/* Bagian 6: Pertanyaan Umum (FAQ Spesifik Game) */}
             <div className="pt-4 border-t border-white/10 space-y-3">
               <h4 className="text-xs font-semibold text-white uppercase tracking-wider flex items-center gap-2">
-                <HelpCircle className="w-4 h-4 text-violet-400" />
+                <HelpCircle className="w-4 h-4 text-[#d9141d]" />
                 <span>{t.play.faqTitle}</span>
               </h4>
               <div className="space-y-2 text-xs sm:text-sm">

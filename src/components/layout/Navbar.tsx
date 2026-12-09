@@ -304,7 +304,7 @@ export default function Navbar() {
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium text-slate-300 hover:bg-white/8 transition-colors"
               >
-                <CategoryIcon category={cat.id} />
+                <CategoryIcon category={cat.id} variant="dark" />
                 <span>{getLocalizedCategoryLabel(cat.id, lang)}</span>
               </Link>
             ))}

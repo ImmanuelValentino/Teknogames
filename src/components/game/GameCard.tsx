@@ -148,7 +148,7 @@ export default function GameCard({ game, showInitials = true }: GameCardProps) {
         {/* Baris Atas: Kategori Badge */}
         <div className="relative z-10 flex items-center justify-between p-3.5 pointer-events-none">
           <span className="flex items-center gap-1.5 rounded-full bg-black/60 backdrop-blur-md px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white border border-white/10 shadow-sm">
-            <CategoryIcon category={game.category} />
+            <CategoryIcon category={game.category} variant="dark" />
             {getLocalizedCategoryLabel(game.category, lang)}
           </span>
         </div>

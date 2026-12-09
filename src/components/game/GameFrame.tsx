@@ -140,7 +140,7 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
       {/* Toast Notifikasi */}
       {showToast && (
         <div className="fixed top-20 left-1/2 -translate-x-1/2 z-50 glass-modal-clean px-4 py-2 rounded-xl text-white text-xs font-medium shadow-xl flex items-center gap-2">
-          <Check className="w-4 h-4 text-emerald-400" />
+          <Check className="w-4 h-4 text-[#d9141d]" />
           <span>{toastMessage}</span>
         </div>
       )}
@@ -169,17 +169,17 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
         {/* Overlay Skor Selesai */}
         {lastScore !== null && (
           <div
-            className="absolute top-4 left-1/2 z-30 flex w-[calc(100%-1.5rem)] max-w-md -translate-x-1/2 flex-wrap items-center gap-3 rounded-2xl border border-[#686a74] p-3 shadow-xl sm:flex-nowrap sm:gap-4 sm:p-4"
-            style={{ background: "#292a31", color: "#fffafa" }}
+            className="absolute top-4 left-1/2 z-30 flex w-[calc(100%-1.5rem)] max-w-md -translate-x-1/2 flex-wrap items-center gap-3 rounded-2xl border border-[#d9141d]/50 p-3 shadow-xl sm:flex-nowrap sm:gap-4 sm:p-4"
+            style={{ background: "#101010", color: "#fffafa" }}
           >
             <div className="flex min-w-0 flex-1 items-center gap-3">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#f0e5c7] text-[#765b2c]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#d9141d] text-[#fffafa]">
                 <Trophy className="w-5 h-5" />
               </div>
               <div className="min-w-0">
                 <span className="block text-xs" style={{ color: "#fffafa" }}>{lang === "en" ? "Game Over! Score:" : "Permainan selesai! Skor:"}</span>
                 <span className="whitespace-nowrap text-lg font-bold">
-                  <span style={{ color: "#ffd166" }}>{lastScore.toLocaleString(lang === "en" ? "en-US" : "id-ID")}</span>
+                  <span style={{ color: "#ff6b70" }}>{lastScore.toLocaleString(lang === "en" ? "en-US" : "id-ID")}</span>
                   <span className="ml-1" style={{ color: "#fffafa" }}>{t.leaderboard.points}</span>
                 </span>
               </div>
@@ -234,7 +234,7 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
             aria-pressed={isFavorite}
             className={`favorite-toggle min-h-11 min-w-11 p-2.5 rounded-xl border transition-colors cursor-pointer flex items-center justify-center ${
               isFavorite
-                ? "bg-[#8a1347] border-rose-300 text-white"
+                ? "bg-[#d9141d] border-[#d9141d] text-white"
                 : "bg-white/10 border-white/10 text-slate-300 hover:text-white hover:bg-white/15"
             }`}
           >

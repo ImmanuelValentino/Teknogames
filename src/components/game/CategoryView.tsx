@@ -3,11 +3,12 @@
 import React from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
-import { ArrowLeft, Gamepad2, Compass, Puzzle, Zap, Coffee, Dumbbell } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { Game, GameCategory } from "@/types/game";
 import { getCategoryEditorial } from "@/lib/games-editorial";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 import GameGrid from "@/components/game/GameGrid";
+import CategoryIcon from "@/components/game/CategoryIcon";
 
 const GoogleAdSlot = dynamic(() => import("@/components/ads/GoogleAdSlot"), {
   ssr: false,
@@ -29,25 +30,6 @@ export default function CategoryView({
   const { lang, t } = useTranslation();
   const catLabel = getLocalizedCategoryLabel(categoryId, lang);
   const editorial = getCategoryEditorial(categoryId, lang);
-
-  const getCategoryHeroIcon = (id: GameCategory) => {
-    switch (id) {
-      case "arcade":
-        return <Gamepad2 className="w-6 h-6 text-red-700" strokeWidth={2.5} />;
-      case "adventure":
-        return <Compass className="w-6 h-6 text-emerald-700" strokeWidth={2.5} />;
-      case "puzzle":
-        return <Puzzle className="w-6 h-6 text-rose-700" strokeWidth={2.5} />;
-      case "action":
-        return <Zap className="w-6 h-6 text-rose-700" strokeWidth={2.5} />;
-      case "casual":
-        return <Coffee className="w-6 h-6 text-amber-700" strokeWidth={2.5} />;
-      case "sports":
-        return <Dumbbell className="w-6 h-6 text-yellow-700" strokeWidth={2.5} />;
-      default:
-        return <Gamepad2 className="w-6 h-6 text-red-700" strokeWidth={2.5} />;
-    }
-  };
 
   return (
     <div className="pt-6 space-y-6">
@@ -74,7 +56,7 @@ export default function CategoryView({
         <div className="space-y-1.5">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl border border-[#d9141d] bg-[#fffafa] text-[#d9141d] flex items-center justify-center shrink-0 shadow-sm">
-              {getCategoryHeroIcon(categoryId)}
+              <CategoryIcon category={categoryId} className="h-6 w-6" />
             </div>
             <h1 className="font-heading text-xl sm:text-2xl font-bold tracking-tight text-white">
               {t.categoryPage.categoryPrefix} {catLabel}
