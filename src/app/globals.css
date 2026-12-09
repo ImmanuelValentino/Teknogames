@@ -767,6 +767,11 @@ html[data-theme="dark"] .category-icon-on-dark {
   color: var(--category-icon-on-dark);
 }
 
+.category-icon-neutral,
+html[data-theme="dark"] .category-icon-neutral {
+  color: var(--ink);
+}
+
 .scrollbar-none > button {
   background: var(--ivory);
   border: 1px solid #e5d9d5;

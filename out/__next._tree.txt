@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 :HL["/games/_next/static/css/75abeccc8fd5f8c3.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
 0:{"b":"ticWIKIVF1Pvx0wnzEM9o","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
@@ -7,3 +8,8 @@
 1:[["children",{"s":"__PAGE__","h":160}]]
 0:{"b":"E8W1953I-_7y0ogEXqpZF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
 >>>>>>> f59b079 (fix: align leaderboard and favorites icons)
+=======
+:HL["/games/_next/static/css/7a903dfbaa658fb6.css","style"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"vLMnihn1aL_EksYH13Cy4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+>>>>>>> 24bb31c (fix: use neutral theme color for home icons)

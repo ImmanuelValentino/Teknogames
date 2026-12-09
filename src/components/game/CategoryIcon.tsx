@@ -21,7 +21,7 @@ const icons: Record<GameCategory, LucideIcon> = {
 
 interface CategoryIconProps {
   category: GameCategory;
-  variant?: "default" | "dark";
+  variant?: "default" | "dark" | "neutral";
   className?: string;
 }
 
@@ -36,7 +36,11 @@ export default function CategoryIcon({
     <Icon
       aria-hidden="true"
       className={`category-icon category-icon-${category} ${className} shrink-0 ${
-        variant === "dark" ? "category-icon-on-dark" : ""
+        variant === "dark"
+          ? "category-icon-on-dark"
+          : variant === "neutral"
+            ? "category-icon-neutral"
+            : ""
       }`}
       strokeWidth={2.5}
     />

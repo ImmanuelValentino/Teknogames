@@ -149,7 +149,7 @@ export default function Navbar() {
                     onClick={() => setDropdownOpen(false)}
                     className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-semibold text-slate-200 hover:text-white hover:bg-white/8 transition-colors"
                   >
-                    <CategoryIcon category="all" />
+                    <CategoryIcon category="all" variant="neutral" />
                     <span>{t.nav.allGames}</span>
                   </Link>
                   <div className="h-px bg-white/8 my-1" />
@@ -160,7 +160,10 @@ export default function Navbar() {
                       onClick={() => setDropdownOpen(false)}
                       className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-xs font-medium text-slate-300 hover:text-white hover:bg-white/8 transition-colors"
                     >
-                      <CategoryIcon category={cat.id} />
+                      <CategoryIcon
+                        category={cat.id}
+                        variant={cat.id === "all" ? "neutral" : "default"}
+                      />
                       <span>{getLocalizedCategoryLabel(cat.id, lang)}</span>
                     </Link>
                   ))}
@@ -285,7 +288,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(false)}
             className="flex items-center gap-2.5 px-3 py-2 rounded-xl text-sm font-semibold text-white hover:bg-white/8 transition-colors"
           >
-            <Gamepad2 className="w-4 h-4 text-[#ff6b70]" />
+            <Gamepad2 className="w-4 h-4 text-slate-400" />
             <span>{t.nav.home}</span>
           </Link>
 
