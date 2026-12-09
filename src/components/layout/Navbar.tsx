@@ -184,7 +184,7 @@ export default function Navbar() {
               className="flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
               <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-                <Trophy className="h-4 w-4 text-[#d9141d]" />
+                <Trophy className="h-4 w-4 text-[#ff6b70]" />
               </span>
               <span>{t.nav.leaderboard}</span>
             </Link>
@@ -195,7 +195,7 @@ export default function Navbar() {
               className="navbar-favorites-link flex items-center gap-1.5 px-3.5 py-2 rounded-xl hover:text-white hover:bg-white/8 transition-colors cursor-pointer"
             >
               <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-                <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
+                <Heart className="h-4 w-4 fill-current text-[#ff6b70]" />
               </span>
               <span>{t.nav.favorites}</span>
             </Link>
@@ -327,7 +327,7 @@ export default function Navbar() {
             className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
             <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-              <Trophy className="h-4 w-4 text-[#d9141d]" />
+              <Trophy className="h-4 w-4 text-[#ff6b70]" />
             </span>
             <span>{t.nav.leaderboard}</span>
           </Link>
@@ -338,7 +338,7 @@ export default function Navbar() {
             className="navbar-favorites-link flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
           >
             <span className="flex h-7 w-7 items-center justify-center rounded-lg border border-[#d9141d]/25 bg-[#d9141d]/10">
-              <Heart className="h-4 w-4 fill-current text-[#d9141d]" />
+              <Heart className="h-4 w-4 fill-current text-[#ff6b70]" />
             </span>
             <span>{t.nav.favorites}</span>
           </Link>
