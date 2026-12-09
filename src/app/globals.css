@@ -1358,6 +1358,10 @@ html[data-theme="dark"] .home-hero a[href="#katalog"] {
   color: var(--ink);
 }
 
+html[data-theme="dark"] .home-hero a[href="#katalog"]:hover {
+  color: #101010;
+}
+
 html[data-theme="dark"] .partner-service-card:hover,
 html[data-theme="dark"] .scrollbar-none > button,
 html[data-theme="dark"] #catalog label,
