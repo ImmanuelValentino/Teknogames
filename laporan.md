@@ -1,3 +1,10 @@
+### [2026-12-09 11:06] - [Frontend] - Upgrade Keamanan Next.js 16.5.1
+- **Kondisi Sebelum:** Aplikasi memakai Next.js dan `eslint-config-next` versi `16.4.3`, yang dihentikan oleh build dengan rekomendasi upgrade keamanan.
+- **Perubahan Sesudah:** Memutakhirkan kedua paket ke `16.5.1`, mengaktifkan `experimental.agentUpgrade: "security"`, dan menghasilkan ulang static export.
+- **Masalah yang Ditemukan:** `npm install` memberi peringatan EPERM saat pembersihan file SWC lama tetapi selesai. Audit penuh masih mencatat 8 advisory dev-dependency (7 moderate, 1 critical); `npm audit --omit=dev` menemukan 0. ESLint menemukan 17 error dan 232 warning pada project yang sudah ada.
+- **Penyelesaian:** Konfirmasi versi `16.5.1`, production audit bersih, dan `npm run build` lulus dengan TypeScript serta 37 rute. Advisory dev dan error lint tidak diperluas karena bukan bagian upgrade runtime ini.
+- **File Terdampak:** `package.json`, `package-lock.json`, `next.config.ts`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 10:37] - [Frontend] - Konsistensi Warna Ikon Navigasi
 - **Kondisi Sebelum:** Ikon Beranda berwarna abu-abu dan ikon Papan Skor/Favorit tidak secara konsisten mengikuti warna teks berdasarkan tema.
 - **Perubahan Sesudah:** Ikon Beranda, Semua Permainan, Papan Skor, dan Favorit menggunakan token `--ink`, yaitu hitam pada light mode dan putih pada dark mode. Ikon Papan Skor/Favorit tetap tanpa kotak.

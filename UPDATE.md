@@ -10,7 +10,9 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
-
+## [3.24.2] - 2026-12-09
+### Fixed (Upgrade Keamanan Next.js)
+- Memutakhirkan `next` dan `eslint-config-next` dari `16.4.3` ke `16.5.1`, serta mengaktifkan `experimental.agentUpgrade: "security"` untuk pengingat upgrade keamanan berikutnya.
 
 ## [3.24.1] - 2026-12-09
 ### Fixed (Konsistensi Warna Ikon Navigasi)
