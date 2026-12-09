@@ -1,3 +1,10 @@
+### [2026-12-09 12:41] - [Frontend] - Memperbesar Isi Hero Beranda
+- **Kondisi Sebelum:** Headline, deskripsi, CTA, dan kartu game hero relatif kecil sehingga ruang kosong pada hero tampak terlalu luas.
+- **Perubahan Sesudah:** Headline menjadi 64px pada layar lebar, deskripsi dan CTA diperbesar, serta kartu unggulan diperbesar mulai breakpoint sm; lebar dasar kartu mobile tetap.
+- **Masalah yang Ditemukan:** Skala awal membuat headline desktop membungkus menjadi tiga baris.
+- **Penyelesaian:** Memperlebar kolom teks menjadi 8/12 pada breakpoint xl dan menetapkan headline 64px; verifikasi menunjukkan dua baris pada 1368px dan tidak ada overflow horizontal pada 390px.
+- **File Terdampak:** `src/components/game/GameHero.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 12:11] - [Frontend] - Menyamakan Jarak Section Beranda
 - **Kondisi Sebelum:** Jarak luar hero 32px, tentang portal dan layanan mitra 24px, sedangkan katalog, papan skor, dan favorit 16px.
 - **Perubahan Sesudah:** Jarak antar-section konten diseragamkan menjadi 16px. Slot iklan dan margin bawah panel mitra terakhir tidak diubah.

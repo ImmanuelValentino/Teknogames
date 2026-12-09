@@ -10,6 +10,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
+## [3.24.9] - 2026-12-09
+### Changed (Memperbesar Isi Hero Beranda)
+- Memperbesar headline, deskripsi, tombol CTA, dan kartu game hero untuk mengisi ruang kosong lebih baik; ukuran dasar kartu di ponsel tetap dijaga.
+
 ## [3.24.8] - 2026-12-09
 ### Changed (Jarak Antar-Section Beranda)
 - Menyamakan jarak luar hero, tentang, dan layanan mitra menjadi 16px agar konsisten dengan katalog, papan skor, dan favorit; slot iklan serta margin bawah panel terakhir tetap dipertahankan.

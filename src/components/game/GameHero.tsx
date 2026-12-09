@@ -41,16 +41,16 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
 
         <div className="relative z-10 grid grid-cols-1 items-center gap-10 lg:grid-cols-12 lg:gap-8">
           {/* Kolom Kiri: Headline & CTA PlayForge Style */}
-          <div className="lg:col-span-7 space-y-4">
+          <div className="lg:col-span-7 xl:col-span-8 space-y-4">
             <div className="space-y-2">
-              <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-extrabold uppercase tracking-tight text-white leading-[1.05]">
+              <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold uppercase tracking-tight text-white leading-[1.05]">
                 {t.hero.title1}
                 <br />
                 <span className="text-[#d9141d]">
                   {t.hero.title2}
                 </span>
               </h1>
-              <p className="pt-2 text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
+              <p className="pt-2 text-base sm:text-lg text-slate-300 leading-relaxed max-w-xl">
                 {t.hero.subtitlePrefix} <strong className="text-white">PT Teknotama Prakarsa Mulia</strong>. {t.hero.subtitleSuffix}
               </p>
             </div>
@@ -58,24 +58,24 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
             <div className="flex flex-wrap items-center gap-3.5 pt-2">
               <Link
                 href={`/play/${mainHero.slug}`}
-                className="inline-flex min-h-12 items-center gap-2.5 rounded-full bg-[#d9141d] px-7 py-3 text-sm font-bold text-white shadow-[0_8px_25px_rgba(217,20,29,0.4)] transition-all hover:scale-105 hover:bg-[#b10f17] hover:shadow-[0_12px_30px_rgba(217,20,29,0.6)]"
+                className="inline-flex min-h-14 items-center gap-2.5 rounded-full bg-[#d9141d] px-8 py-3.5 text-base font-bold text-white shadow-[0_8px_25px_rgba(217,20,29,0.4)] transition-all hover:scale-105 hover:bg-[#b10f17] hover:shadow-[0_12px_30px_rgba(217,20,29,0.6)]"
               >
-                <Play className="h-4 w-4 fill-current" />
+                <Play className="h-5 w-5 fill-current" />
                 <span>{t.hero.ctaPrimary}</span>
               </Link>
 
               <Link
                 href="#katalog"
-                className="inline-flex min-h-12 items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-6 py-3 text-sm font-semibold text-slate-200 transition-all hover:border-rose-400/50 hover:bg-white/[0.08] hover:text-white"
+                className="inline-flex min-h-14 items-center gap-2 rounded-full border border-white/15 bg-white/[0.06] px-7 py-3.5 text-base font-semibold text-slate-200 transition-all hover:border-rose-400/50 hover:bg-white/[0.08] hover:text-white"
               >
                 <span>{t.hero.ctaSecondary}</span>
-                <ArrowDown className="h-4 w-4" />
+                <ArrowDown className="h-5 w-5" />
               </Link>
             </div>
           </div>
 
           {/* Kolom Kanan: 2 Kartu Bertumpuk Modern (PlayForge Hero 3D Card Stack) */}
-          <div className="lg:col-span-5 relative flex items-center justify-center py-6 sm:py-8">
+          <div className="lg:col-span-5 xl:col-span-4 relative flex items-center justify-center py-6 sm:py-8">
             {/* Kartu Belakang (Secondary Game) */}
             {/* Kartu Belakang (Secondary Game) */}
             <Link
@@ -86,7 +86,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
                   setSecondaryOnTop(true);
                 }
               }}
-              className={`group absolute top-2 right-4 sm:right-8 flex w-56 sm:w-64 aspect-[4/5] -rotate-6 flex-col justify-between rounded-3xl border border-white/20 bg-gradient-to-br from-purple-500 via-purple-700 to-violet-700 p-5 shadow-2xl opacity-100 transition-all overflow-hidden ${
+              className={`group absolute top-2 right-4 sm:right-8 flex w-56 sm:w-72 aspect-[4/5] -rotate-6 flex-col justify-between rounded-3xl border border-white/20 bg-gradient-to-br from-purple-500 via-purple-700 to-violet-700 p-5 shadow-2xl opacity-100 transition-all overflow-hidden ${
                 secondaryOnTop ? "z-20 hover:rotate-0 hover:scale-105" : ""
               }`}
             >
@@ -119,16 +119,16 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
                   <span className="block truncate text-[10px] font-bold uppercase tracking-wider text-rose-200">
                     Tekno Game
                   </span>
-                  <h3 className="truncate text-sm font-bold text-white">
+                  <h3 className="truncate text-base font-bold text-white">
                     {secondaryHero.title.split(":")[0]}
                   </h3>
                 </div>
                 <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white text-rose-900 shadow-md ${
+                  className={`flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white text-rose-900 shadow-md ${
                     secondaryOnTop ? "transition-transform group-hover:scale-110" : ""
                   }`}
                 >
-                  <Play className="ml-0.5 h-4 w-4 fill-current" />
+                  <Play className="ml-0.5 h-5 w-5 fill-current" />
                 </span>
               </div>
             </Link>
@@ -142,7 +142,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
                   setSecondaryOnTop(false);
                 }
               }}
-              className={`group relative z-10 w-64 sm:w-72 aspect-[4/5] rounded-3xl bg-gradient-to-br from-rose-500 via-red-600 to-rose-400 p-6 shadow-[0_25px_60px_rgba(0,0,0,0.7)] rotate-3 transform transition-all duration-300 overflow-hidden ${
+              className={`group relative z-10 w-64 sm:w-80 aspect-[4/5] rounded-3xl bg-gradient-to-br from-rose-500 via-red-600 to-rose-400 p-6 shadow-[0_25px_60px_rgba(0,0,0,0.7)] rotate-3 transform transition-all duration-300 overflow-hidden ${
                 secondaryOnTop ? "" : "hover:rotate-0 hover:scale-105"
               } border border-white/20 flex flex-col justify-between`}
             >
@@ -181,16 +181,16 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
                   <span className="text-[10px] uppercase font-bold text-rose-200 tracking-wider block truncate">
                     Tekno Game
                   </span>
-                  <h3 className="text-sm font-bold text-white truncate">
+                  <h3 className="text-base font-bold text-white truncate">
                     {mainHero.title.split(":")[0]}
                   </h3>
                 </div>
                 <span
-                  className={`h-9 w-9 shrink-0 rounded-full bg-white text-rose-900 flex items-center justify-center shadow-md ${
+                  className={`h-10 w-10 shrink-0 rounded-full bg-white text-rose-900 flex items-center justify-center shadow-md ${
                     secondaryOnTop ? "" : "transition-transform group-hover:scale-110"
                   }`}
                 >
-                  <Play className="h-4 w-4 fill-current ml-0.5" />
+                  <Play className="h-5 w-5 fill-current ml-0.5" />
                 </span>
               </div>
             </Link>
