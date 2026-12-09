@@ -25,6 +25,7 @@ import { GameCategory, Game } from "@/types/game";
 import { getLocalScores, getLocalFavorites } from "@/lib/local-storage";
 import { fetchGameOrder, getCachedGameOrder } from "@/lib/cms-supabase";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
+import { TEKNOTAMA_REF_URL } from "@/lib/site";
 
 function sortGamesByOrder(baseGames: Game[], orderSlugs: string[]): Game[] {
   if (!orderSlugs || orderSlugs.length === 0) return baseGames;
@@ -418,9 +419,7 @@ export default function HomePage() {
             </h2>
           </div>
           <a
-            href="https://teknotama.com"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={TEKNOTAMA_REF_URL}
             className="teknotama-cta partner-service-link inline-flex min-h-11 items-center gap-2 rounded-full border px-3 sm:px-4 text-xs font-semibold transition-colors"
           >
             <span>{t.about.partnerButton}</span>
@@ -452,9 +451,7 @@ export default function HomePage() {
           ].map((service) => (
             <a
               key={service.title}
-              href="https://teknotama.com"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={TEKNOTAMA_REF_URL}
               className="partner-service-card group rounded-2xl border border-white/10 bg-white/[0.025] p-4 sm:p-5 transition-all duration-200 hover:border-[#d9141d]/50 hover:bg-white/[0.045] flex flex-col justify-between"
             >
               <div>
@@ -488,9 +485,7 @@ export default function HomePage() {
         </div>
         <div className="relative z-10 w-full shrink-0 md:w-auto">
           <a
-            href="https://teknotama.com"
-            target="_blank"
-            rel="noopener noreferrer"
+            href={TEKNOTAMA_REF_URL}
             className="teknotama-cta inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold btn-sponsor-clean md:w-auto shadow-md"
           >
             <span>{t.about.partnerPanelButton}</span>

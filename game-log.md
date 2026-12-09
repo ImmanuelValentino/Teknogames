@@ -1,3 +1,7 @@
+### 2026-12-09 - Undercover: Classified Dossier (Hotfix Multiplayer Mr. White & Voting)
+- **Folder Game:** public/games/undercover
+- **Perbaikan:** Guard render per-fase (`lastMrWhiteKey`, `lastVotingKey`, dll.), deadline lokal anti-clock-skew, Host-only timeout dengan grace period 4s, dukungan Enter, catch-up sync saat `SUBSCRIBED`, dan `.maybeSingle()` bebas HTTP 406; lulus simulasi E2E 5 instance Chrome terisolasi (Ronde 1 eliminasi & tebakan Mr. White -> Ronde 2 voting -> eliminasi Undercover -> Game Over) dengan 0 error.
+
 ### 2026-12-08 - Dervish (Geometric Arena & Roguelite)
 - **Folder Game:** public/games/dervish
 - **Deskripsi:** Game pertarungan arena geometris HTML5 (`index.html`, `styles.css`, `game-1.js`..`game-4.js`, 0 CDN) dengan mode Roguelite (pilihan kelas, skill `Q`, Essence) dan mode Singleplayer Arena (Deathmatch, Battle Royale, loadout primer/sekunder, momentum slide `Shift` + `Spasi`).

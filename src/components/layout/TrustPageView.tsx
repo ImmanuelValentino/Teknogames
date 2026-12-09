@@ -15,6 +15,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { useTranslation } from "@/lib/i18n";
+import { TEKNOTAMA_REF_URL } from "@/lib/site";
 
 export type TrustPageKey = "about" | "privacy-policy" | "terms" | "contact";
 
@@ -80,7 +81,7 @@ const TRUST_CONTENT: Record<"id" | "en", Record<TrustPageKey, TrustContent>> = {
             },
             {
               label: "Kunjungi Situs Resmi PT Teknotama Prakarsa Mulia",
-              href: "https://teknotama.com/",
+              href: TEKNOTAMA_REF_URL,
               external: true,
             },
             {
@@ -247,7 +248,7 @@ const TRUST_CONTENT: Record<"id" | "en", Record<TrustPageKey, TrustContent>> = {
           links: [
             {
               label: "Kunjungi Portal Korporat teknotama.com",
-              href: "https://teknotama.com/",
+              href: TEKNOTAMA_REF_URL,
               external: true,
             },
             {
@@ -302,7 +303,7 @@ const TRUST_CONTENT: Record<"id" | "en", Record<TrustPageKey, TrustContent>> = {
             },
             {
               label: "Visit PT Teknotama Prakarsa Mulia Website",
-              href: "https://teknotama.com/",
+              href: TEKNOTAMA_REF_URL,
               external: true,
             },
             {
@@ -469,7 +470,7 @@ const TRUST_CONTENT: Record<"id" | "en", Record<TrustPageKey, TrustContent>> = {
           links: [
             {
               label: "Visit Corporate Site teknotama.com",
-              href: "https://teknotama.com/",
+              href: TEKNOTAMA_REF_URL,
               external: true,
             },
             {
@@ -645,8 +646,6 @@ export default function TrustPageView({ pageKey }: { pageKey: TrustPageKey }) {
                     <a
                       key={lIdx}
                       href={lnk.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-full border border-[#d9141d]/40 px-3.5 py-1.5 text-xs font-semibold text-[#d9141d] hover:bg-[#d9141d] hover:text-white transition-colors"
                     >
                       <span>{lnk.label}</span>

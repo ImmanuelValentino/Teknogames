@@ -17,6 +17,7 @@ import {
   Sun,
 } from "lucide-react";
 import { INITIAL_GAMES, CATEGORIES } from "@/lib/games-data";
+import { TEKNOTAMA_REF_URL } from "@/lib/site";
 import CategoryIcon from "@/components/game/CategoryIcon";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 
@@ -259,9 +260,7 @@ export default function Navbar() {
               {theme === "dark" ? <Sun className="h-5 w-5" /> : <Moon className="h-5 w-5" />}
             </button>
             <a
-              href="https://teknotama.com"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={TEKNOTAMA_REF_URL}
               className="teknotama-cta hidden min-h-11 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold shadow-sm transition sm:inline-flex btn-sponsor"
             >
               <span>teknotama.com</span>
@@ -340,9 +339,7 @@ export default function Navbar() {
 
           <div className="pt-2">
             <a
-              href="https://teknotama.com"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={TEKNOTAMA_REF_URL}
                 className="teknotama-cta flex min-h-11 w-full items-center justify-between rounded-full px-4 py-2.5 text-xs font-semibold shadow-md btn-sponsor"
             >
               <span>{t.nav.visitTeknotama}</span>

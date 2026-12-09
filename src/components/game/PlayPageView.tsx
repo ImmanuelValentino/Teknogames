@@ -16,6 +16,7 @@ const GoogleAdSlot = dynamic(() => import("@/components/ads/GoogleAdSlot"), {
   ssr: false,
 });
 import { useTranslation, getLocalizedCategoryLabel, getLocalizedGame } from "@/lib/i18n";
+import { TEKNOTAMA_REF_URL } from "@/lib/site";
 import {
   ArrowLeft,
   Keyboard,
@@ -253,9 +254,7 @@ export default function PlayPageView({
             </p>
             <div className="pt-1">
               <a
-                href="https://teknotama.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href={TEKNOTAMA_REF_URL}
                 className="teknotama-cta block min-h-11 w-full rounded-full py-3 text-center btn-sponsor-clean text-xs font-semibold shadow-sm"
               >
                 <span>{t.play.sponsorButton}</span>

@@ -123,9 +123,25 @@ export default function RootLayout({
         />
 
         <link rel="preconnect" href="https://pagead2.googlesyndication.com" />
+        <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="preconnect" href="https://teknotama.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
+        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://teknotama.com" />
+
+        {/* Google tag (gtag.js) - Tekno Game (G-BB3GKDLTSQ) */}
+        <script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=G-BB3GKDLTSQ"
+        />
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', 'G-BB3GKDLTSQ');`,
+          }}
+        />
 
         <meta name="google-adsense-account" content="ca-pub-2185327779136938" />
         <script

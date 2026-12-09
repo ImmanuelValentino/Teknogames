@@ -1,4 +1,5 @@
 export const SITE_URL = "https://teknotama.com";
+export const TEKNOTAMA_REF_URL = "https://teknotama.com/?ref=teknogames";
 
 export const GAME_BASE_PATH = (
   process.env.NEXT_PUBLIC_BASE_PATH ?? "/games"

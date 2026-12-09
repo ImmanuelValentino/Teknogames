@@ -6,6 +6,7 @@ import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { ExternalLink } from "lucide-react";
 import { CATEGORIES, INITIAL_GAMES } from "@/lib/games-data";
+import { TEKNOTAMA_REF_URL } from "@/lib/site";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 
 export default function Footer() {
@@ -135,9 +136,7 @@ export default function Footer() {
             </p>
             <div className="pt-1">
               <a
-                href="https://teknotama.com"
-                target="_blank"
-                rel="noopener noreferrer"
+                href={TEKNOTAMA_REF_URL}
                 className="teknotama-cta footer-visit-link inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 py-1.5 btn-sponsor-clean text-xs font-medium shadow-sm"
               >
                 <span>{t.footer.visitButton}</span>
@@ -164,9 +163,7 @@ export default function Footer() {
               {t.footer.contact}
             </Link>
             <a
-              href="https://teknotama.com"
-              target="_blank"
-              rel="noopener noreferrer"
+              href={TEKNOTAMA_REF_URL}
               className="flex items-center gap-1 text-[#ff6b70] hover:text-white transition-colors"
             >
               <span>PT Teknotama Prakarsa Mulia</span>
