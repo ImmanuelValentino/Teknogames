@@ -35,10 +35,6 @@
   --ivory: #fffafa;
   --pearl: #fffafa;
   --silver: #8a7777;
-  --lavender: #fffafa;
-  --amber: #d9141d;
-  --emerald: #d9141d;
-  --orange: #101010;
 }
 
 html {
@@ -1199,10 +1195,6 @@ html[data-theme="dark"] {
   --ivory: #202127;
   --pearl: #292a31;
   --silver: #a4a6ae;
-  --lavender: #303139;
-  --amber: #ff6b70;
-  --emerald: #ff6b70;
-  --orange: #fffafa;
 }
 
 html[data-theme="dark"] body {
@@ -1305,16 +1297,22 @@ html[data-theme="dark"] header.glass-nav a.navbar-brand:hover span.navbar-brand-
   color: #ff6b70;
 }
 
+html .glass-nav .navbar-theme-toggle {
+  background: #d9141d;
+  border-color: #d9141d;
+  color: #fffafa;
+}
+
 html .glass-nav .navbar-theme-toggle:hover,
 html .glass-nav .navbar-theme-toggle:focus-visible {
-  background: #ff6b70;
-  border-color: #ff6b70;
-  color: #101010;
+  background: #d9141d;
+  border-color: #d9141d;
+  color: #fffafa;
 }
 
 html .glass-nav .navbar-theme-toggle:hover svg,
 html .glass-nav .navbar-theme-toggle:focus-visible svg {
-  color: #101010;
+  color: #fffafa;
 }
 
 .glass-nav [role="group"] button[aria-pressed="false"]:hover,

@@ -247,11 +247,7 @@ export default function Navbar() {
             <button
               type="button"
               onClick={toggleTheme}
-              className={`navbar-theme-toggle flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors ${
-                theme === "dark"
-                  ? "border-[#51535c] bg-[#2b2d34] text-[#fffafa]"
-                  : "border-[#e5d9d5] bg-[#fffafa] text-[#101010]"
-              }`}
+              className="navbar-theme-toggle flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors"
               aria-label={theme === "dark" ? t.nav.themeToggleLight : t.nav.themeToggleDark}
               aria-pressed={theme === "dark"}
               title={theme === "dark" ? t.nav.themeDark : t.nav.themeLight}

@@ -1,3 +1,10 @@
+### [2026-12-09 11:16] - [Frontend] - Warna Switch Tema dan Pembersihan Token CSS
+- **Kondisi Sebelum:** Switch tema berwarna putih/abu-abu pada kondisi normal dan memakai coral `#ff6b70` saat hover/focus. Empat token warna lama di `globals.css` tidak digunakan portal dan sebagian nilainya tidak cocok dengan nama token.
+- **Perubahan Sesudah:** Latar, border, dan ikon switch memakai `#d9141d` dengan ikon putih pada kedua tema; token `--lavender`, `--amber`, `--emerald`, dan `--orange` dihapus dari definisi tema; static export dibangun ulang.
+- **Masalah yang Ditemukan:** Tidak ada pada implementasi; dev server mencatat error koneksi HMR saat verifikasi, tetapi nilai computed style dapat diperiksa ulang.
+- **Penyelesaian:** Memusatkan warna switch pada selector global dan menghapus variabel yang tidak memiliki konsumen; computed style light/dark diverifikasi di browser.
+- **File Terdampak:** `src/app/globals.css`, `src/components/layout/Navbar.tsx`, `UPDATE.md`, `game/UPDATE.md`, `laporan.md`, `out/*`
+
 ### [2026-12-09 11:06] - [Frontend] - Upgrade Keamanan Next.js 16.5.1
 - **Kondisi Sebelum:** Aplikasi memakai Next.js dan `eslint-config-next` versi `16.4.3`, yang dihentikan oleh build dengan rekomendasi upgrade keamanan.
 - **Perubahan Sesudah:** Memutakhirkan kedua paket ke `16.5.1`, mengaktifkan `experimental.agentUpgrade: "security"`, dan menghasilkan ulang static export.

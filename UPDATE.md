@@ -10,6 +10,10 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 \*\* Perbaikan bug, hotfix styling, optimasi performa, atau perbaikan minor.
 
+## [3.24.3] - 2026-12-09
+### Fixed (Warna Switch Tema dan Token CSS)
+- Menyamakan latar switch tema dengan warna brand `#d9141d` pada light/dark mode, menghapus token warna global yang tidak digunakan, dan membangun ulang static export.
+
 ## [3.24.2] - 2026-12-09
 ### Fixed (Upgrade Keamanan Next.js)
 - Memutakhirkan `next` dan `eslint-config-next` dari `16.4.3` ke `16.5.1`, serta mengaktifkan `experimental.agentUpgrade: "security"` untuk pengingat upgrade keamanan berikutnya.
