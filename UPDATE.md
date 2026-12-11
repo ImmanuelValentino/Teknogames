@@ -12,6 +12,16 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.20.0] - 2026-12-11
+### Changed (Docs: Spec-Driven Development / SDD Workflow Migration)
+- **Pemisahan Dokumen Inti SDD ([constitution.md](constitution.md), [spec.md](spec.md), [plan.md](plan.md), [tasks.md](tasks.md), [docs/specs/README.md](docs/specs/README.md)):**
+  - Memisahkan aturan mutlak, Zero-Emoji, proteksi `.env*`/`public/ads.txt`/AdSense (`ca-pub-2185327779136938`), GA4 (`G-BB3GKDLTSQ`), referensi `game-guide.md`/`SEO.md`/`Design.md`, guardrails agen (`Read Before Write`, `Zero Scope Creep`, `No Fake Completion`, `3-Strike Circuit Breaker`), dan release gates ke `constitution.md`.
+  - Mengekstrak visi, target pengguna, kebutuhan fungsional, dan kriteria penerimaan ke `spec.md` (bebas detail teknis implementasi) serta menyatukan stack Next.js static export, skema Supabase, kontrak iframe, SEO, dan deployment ke `plan.md`.
+  - Menyediakan checklist tugas atomik & template fitur di `tasks.md` serta pola folder `docs/specs/<nama-fitur>/`.
+- **Deprekasi `PRD.md` & Pembaruan [AGENTS.md](AGENTS.md):**
+  - Menandai `PRD.md` sebagai arsip historis *Deprecated* menunjuk ke `spec.md` dan `plan.md`.
+  - Memperbarui `AGENTS.md` dengan kewajiban alur 7 tahap (`constitution` -> `specify` -> `clarify` -> `plan` -> `tasks` -> `analyze` -> `implement`) beserta pengecualian bugfix ringan `<= 2` file.
+
 ## [3.19.0] - 2026-12-09
 ### Fixed & Added (Undercover Multiplayer Fixes, GA4 G-BB3GKDLTSQ & Teknotama Ref Links)
 - **Perbaikan Bug Multiplayer Undercover ([public/games/undercover/online-supabase.js](public/games/undercover/online-supabase.js), [offline-engine.js](public/games/undercover/offline-engine.js)):**

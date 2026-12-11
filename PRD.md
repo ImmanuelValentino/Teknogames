@@ -1,3 +1,12 @@
+> **[DEPRECATED — ARSIP HISTORIS]**  
+> Dokumen ini sudah **dipisah dan dimigrasikan ke pendekatan Spec-Driven Development (SDD)** agar tidak terjadi konflik sumber kebenaran (*single source of truth*):  
+> - **Kebutuhan Produk & Pengguna (Apa & Mengapa):** Lihat [`spec.md`](./spec.md)  
+> - **Arsitektur, Tech Stack & Detail Implementasi:** Lihat [`plan.md`](./plan.md)  
+> - **Aturan Mutlak & Guardrails Proyek:** Lihat [`constitution.md`](./constitution.md)  
+> *(Catatan historis di bawah dipertahankan hanya sebagai arsip; untuk pengembangan aktif dan deployment gunakan `spec.md`, `plan.md`, `Design.md`, `game-guide.md`, dan `SEO.md`).*
+
+---
+
 # PRODUCT REQUIREMENTS DOCUMENT (PRD)
 ## Project: Platform Permainan Web Tekno Game
 
