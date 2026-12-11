@@ -8,6 +8,7 @@ import { ExternalLink } from "lucide-react";
 import { CATEGORIES, INITIAL_GAMES } from "@/lib/games-data";
 import { TEKNOTAMA_REF_URL } from "@/lib/site";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
+import { openFeedbackModal } from "@/components/FeedbackModal";
 
 export default function Footer() {
   const router = useRouter();
@@ -122,6 +123,15 @@ export default function Footer() {
                 <Link href="/contact" className="hover:text-white transition-colors">
                   {t.footer.contact}
                 </Link>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => openFeedbackModal()}
+                  className="border-0 bg-transparent p-0 text-left font-sans tracking-normal hover:text-white transition-colors cursor-pointer"
+                >
+                  {t.footer.feedback}
+                </button>
               </li>
             </ul>
           </div>

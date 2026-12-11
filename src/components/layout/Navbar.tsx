@@ -15,9 +15,11 @@ import {
   Gamepad2,
   Moon,
   Sun,
+  MessageSquare,
 } from "lucide-react";
 import { INITIAL_GAMES, CATEGORIES } from "@/lib/games-data";
 import { TEKNOTAMA_REF_URL } from "@/lib/site";
+import { openFeedbackModal } from "@/components/FeedbackModal";
 import CategoryIcon from "@/components/game/CategoryIcon";
 import { useTranslation, getLocalizedCategoryLabel } from "@/lib/i18n";
 
@@ -247,6 +249,20 @@ export default function Navbar() {
 
             <button
               type="button"
+              onClick={() => openFeedbackModal()}
+              className={`hidden sm:flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors ${
+                theme === "dark"
+                  ? "border-[#51535c] bg-[#2b2d34] text-[#fffafa] hover:border-white/30"
+                  : "border-[#e5d9d5] bg-[#fffafa] text-[#101010] hover:border-[#ce7c8a]"
+              }`}
+              aria-label={t.nav.feedback}
+              title={t.nav.feedback}
+            >
+              <MessageSquare className="h-4 w-4 sm:h-5 sm:w-5" />
+            </button>
+
+            <button
+              type="button"
               onClick={toggleTheme}
               className={`navbar-theme-toggle flex h-10 w-10 sm:h-11 sm:w-11 shrink-0 items-center justify-center rounded-full border shadow-sm transition-colors ${
                 theme === "dark"
@@ -336,6 +352,18 @@ export default function Navbar() {
             <Heart className="w-4 h-4 text-[var(--ink)]" />
             <span>{t.nav.favorites}</span>
           </Link>
+
+          <button
+            type="button"
+            onClick={() => {
+              setMobileMenuOpen(false);
+              openFeedbackModal();
+            }}
+            className="flex min-h-11 w-full items-center gap-2.5 rounded-xl px-3 py-2 text-sm font-semibold text-slate-200 transition-colors hover:bg-white/8"
+          >
+            <MessageSquare className="w-4 h-4 text-[var(--ink)]" />
+            <span>{t.nav.feedback}</span>
+          </button>
 
           <div className="pt-2">
             <a

@@ -17,8 +17,10 @@ const GoogleAdSlot = dynamic(() => import("@/components/ads/GoogleAdSlot"), {
 });
 import { useTranslation, getLocalizedCategoryLabel, getLocalizedGame } from "@/lib/i18n";
 import { TEKNOTAMA_REF_URL } from "@/lib/site";
+import { openFeedbackModal } from "@/components/FeedbackModal";
 import {
   ArrowLeft,
+  MessageSquare,
   Keyboard,
   Smartphone,
   Info,
@@ -82,10 +84,20 @@ export default function PlayPageView({
           <div className="rounded-2xl card-natural p-6 space-y-6 text-slate-300">
             {/* Bagian 1: Tentang Permainan & Mekanik Unik */}
             <div className="space-y-3">
-              <h3 className="font-heading text-base font-bold text-white flex items-center gap-2">
-                <Info className="w-4 h-4 text-[#d9141d]" />
-                <span>{t.play.aboutTitle}</span>
-              </h3>
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <h3 className="font-heading text-base font-bold text-white flex items-center gap-2">
+                  <Info className="w-4 h-4 text-[#d9141d]" />
+                  <span>{t.play.aboutTitle}</span>
+                </h3>
+                <button
+                  type="button"
+                  onClick={() => openFeedbackModal(game.slug)}
+                  className="inline-flex min-h-9 items-center gap-1.5 rounded-xl border border-white/15 bg-white/5 px-3 py-1.5 text-xs font-semibold text-slate-200 hover:border-[#d9141d]/50 hover:text-white transition-colors cursor-pointer"
+                >
+                  <MessageSquare className="w-3.5 h-3.5 text-[#d9141d]" />
+                  <span>{t.play.feedbackButton}</span>
+                </button>
+              </div>
               {editorial ? (
                 <div className="space-y-2.5 text-xs sm:text-sm text-slate-300 leading-relaxed">
                   {editorial.storyOverview.map((para, idx) => (

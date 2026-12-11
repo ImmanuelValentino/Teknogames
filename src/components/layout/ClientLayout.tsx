@@ -5,6 +5,7 @@ import dynamic from "next/dynamic";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import LayoutWrapper from "./LayoutWrapper";
+import FeedbackModal from "../FeedbackModal";
 
 const AdBottomAnchor = dynamic(() => import("../ads/AdBottomAnchor"), {
   ssr: false,
@@ -28,6 +29,9 @@ export default function ClientLayout({ children }: ClientLayoutProps) {
 
       {/* Footer Resmi */}
       <Footer />
+
+      {/* Modal Feedback Pengguna (Global, tanpa floating button) */}
+      <FeedbackModal />
     </div>
   );
 }

@@ -12,6 +12,15 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.21.0] - 2026-12-11
+### Added (Fitur Feedback Pengguna & Lapor Bug via Web3Forms)
+- **Komponen Modal Feedback ([src/components/FeedbackModal.tsx](src/components/FeedbackModal.tsx), [src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [.env.example](.env.example)):**
+  - Menambahkan modal feedback dwibahasa (ID/EN) dan dual-theme (Dark `#292a31` & Light) terintegrasi langsung ke Web3Forms (`https://api.web3forms.com/submit`, `NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY`) dengan honeypot `botcheck`.
+  - Menyertakan 4 kategori pill SVG (`Lapor Bug`, `Request Game`, `Saran Fitur`, `Lainnya`), rating kepuasan wajib 1–5 bintang SVG interaktif (`>= 40x40px`), dropdown seluruh game aktif (otomatis memilih game saat dibuka dari `/play/[slug]`), textarea maks 1000 karakter + counter & placeholder dinamis, kontak opsional, metadata otomatis (`subject`, `from_name`, `page_url`, `device_info`, `language`), serta status loading/sukses/error ramah.
+- **Pemicu AdSense Safe-Zone ([ClientLayout.tsx](src/components/layout/ClientLayout.tsx), [Navbar.tsx](src/components/layout/Navbar.tsx), [PlayPageView.tsx](src/components/game/PlayPageView.tsx), [Footer.tsx](src/components/layout/Footer.tsx)):**
+  - Menambahkan pemicu di Navbar (ikon `MessageSquare` desktop & menu hamburger mobile), tombol sekunder `"Beri Feedback / Lapor Bug"` di bawah frame game, serta tautan `"Kirim Feedback"` di Footer tanpa floating button yang bertabrakan dengan `AdBottomAnchor`.
+  - Dokumen SDD fitur tercatat pada `docs/specs/user-feedback/` (`spec.md`, `plan.md`, `tasks.md`).
+
 ## [3.20.0] - 2026-12-11
 ### Changed (Docs: Spec-Driven Development / SDD Workflow Migration)
 - **Pemisahan Dokumen Inti SDD ([constitution.md](constitution.md), [spec.md](spec.md), [plan.md](plan.md), [tasks.md](tasks.md), [docs/specs/README.md](docs/specs/README.md)):**
