@@ -637,6 +637,90 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "tekno-chess": {
+    playMode: ["SinglePlayer", "MultiPlayer"],
+    storyOverview: [
+      "Tekno Chess menghadirkan permainan catur klasik dalam antarmuka gelap bergaya Modern Tactical dengan bidak vektor Staunton berketajaman tinggi. Seluruh aturan resmi catur diterapkan secara penuh mulai dari validasi anti-skak diri sendiri, Rokade sisi Raja maupun Menteri, En Passant, promosi pion, hingga deteksi skakmat, seri pat, materi tidak cukup, aturan 50 langkah, dan pengulangan 3 kali.",
+      "Anda dapat memilih 3 mode utama tanpa perlu login: berlatih melawan mesin AI Minimax Alpha-Beta (Easy, Tactical, Master) lengkap dengan tombol Undo, bertanding 2 pemain pada 1 perangkat dengan fitur Auto-Flip papan 180 derajat, atau menantang teman lintas perangkat melalui room kode 6 digit waktu nyata lengkap dengan jam catur, tawar seri, dan Room Chat.",
+    ],
+    mechanicsGuide:
+      "Ketuk bidak Anda untuk menyorot seluruh petak langkah sah dan lingkaran target tangkapan, lalu ketuk petak tujuan. Pilih kontrol waktu Tanpa Timer, Blitz 3 Menit, atau Rapid 10 Menit sebelum memulai pertandingan; riwayat notasi SAN, bidak yang termakan, dan statistik kemenangan Vs AI tersimpan otomatis di browser.",
+    strategyTips: [
+      "Kuasai empat petak pusat papan (d4, d5, e4, e5) di fase pembukaan lalu segera amankan Raja dengan Rokade sebelum melancarkan serangan sayap.",
+      "Gunakan tombol Undo saat berlatih melawan AI level Tactical atau Master untuk mengevaluasi ulang variasi langkah taktis yang terlewat.",
+      "Pada kontrol waktu Blitz 3 Menit, pantau indikator jam catur dan prioritaskan langkah pengembangan aktif agar tidak kehabisan waktu di fase akhir.",
+    ],
+    faqs: [
+      {
+        q: "Apakah Tekno Chess mendukung Rokade, En Passant, dan Promosi Pion?",
+        a: "Ya, mesin catur Tekno Chess memvalidasi penuh Rokade (O-O dan O-O-O), tangkapan En Passant, modal pilihan Promosi Pion (Queen, Rook, Bishop, Knight), serta seluruh kondisi seri resmi.",
+      },
+      {
+        q: "Bagaimana cara main catur online bersama teman di Tekno Chess?",
+        a: "Pilih tab Online 6 Digit, klik Buat Kode 6 Digit, lalu bagikan 6 angka room tersebut ke lawan Anda agar langsung masuk dan bermain real-time tanpa login.",
+      },
+      {
+        q: "Apakah statistik melawan AI tersimpan otomatis?",
+        a: "Ya, rekor menang, seri, dan kalah Anda terhadap AI tersimpan otomatis di localStorage browser dan tampil langsung di menu utama.",
+      },
+    ],
+  },
+  "tekno-block-blast": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Block Blast membawa sensasi puzzle balok 8x8 bergaya Cyber Neon tanpa gravitasi langsung di peramban HP dan desktop. Setiap ronde menyajikan 3 balok pilihan dari Smart Piece Generator yang menjaga keseimbangan papan, lengkap dengan Ghost Snap Preview dan sorotan cahaya saat baris atau kolom siap meledak.",
+      "Tersedia dua mode permainan lengkap: Classic Mode untuk mengejar High Score tanpa batas serta Stage Mode (Adventure) dengan target permata khusus yang tersimpan permanen. Setiap langkah otomatis tersimpan di browser dan dapat dipindahkan ke perangkat lain menggunakan Kode Simpan luring (TBB-...) tanpa perlu login.",
+    ],
+    mechanicsGuide:
+      "Seret balok dari tray bawah ke petak kosong di papan 8x8 (atau ketuk balok lalu ketuk petak tujuan). Melengkapi baris horizontal maupun kolom vertikal secara bersamaan memicu bonus Multi-Clear dan Combo Streak beruntun hingga 3 langkah antar-clear, ditambah bonus +500 jika berhasil mengosongkan seluruh papan (All Clear).",
+    strategyTips: [
+      "Sisakan satu area kosong berukuran 3x3 di salah satu sudut papan agar balok besar 3x3 atau balok panjang 1x5 tidak membuat permainan cepat buntu.",
+      "Susun dua hingga tiga baris hampir penuh sekaligus sebelum meletakkan balok penutup untuk memicu ledakan Multi-Clear dan mempertahankan Combo Streak.",
+      "Gunakan tombol Backup di pojok atas secara berkala untuk menyalin Kode Simpan jika ingin melanjutkan High Score dan Stage di perangkat lain.",
+    ],
+    faqs: [
+      {
+        q: "Apakah progres Tekno Block Blast hilang jika halaman di-refresh?",
+        a: "Tidak. Papan 8x8, sisa 3 balok di tray, skor, kombo, dan progres Stage otomatis tersimpan di localStorage setiap kali Anda meletakkan balok.",
+      },
+      {
+        q: "Bagaimana cara memindahkan progres ke HP atau PC lain tanpa login?",
+        a: "Klik ikon Backup di header, salin Kode Simpan berformat TBB-..., lalu tempelkan kode tersebut di kolom Impor pada perangkat baru Anda.",
+      },
+      {
+        q: "Apakah balok di layar HP tertutup jempol saat diseret?",
+        a: "Tidak, saat diseret dengan sentuhan layar HP, posisi visual balok otomatis terangkat sekitar 60 piksel di atas titik jari agar pembidikan tetap presisi.",
+      },
+    ],
+  },
+  "angkringan-game": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Angkringan Game: Penjaga Pasar Malam adalah game aksi pertahanan 2D pixel-art bertema kuliner malam Nusantara. Lindungi gerobak angkringan dari gelombang Pocong, Kuntilanak, Nenek Gayung, hingga bos Genderuwo di tengah suasana malam yang mencekam.",
+      "Pilih satu dari 4 karakter penjaga (Audrey, Hyorie, April, atau Richardo), kumpulkan koin untuk meracik upgrade kuliner seperti Jahe Hangat, Kopi Jos, Sambal Pedas, dan Wedang Uwuh, serta simpan progres akun lokal ber-password langsung di perangkat Anda.",
+    ],
+    mechanicsGuide:
+      "Bergerak ke kiri dan kanan jalur pasar malam (A/D atau Panah) untuk menghadang musuh sebelum merusak gerobak. Tekan Spasi untuk menyerang, aktifkan Skill karakter dengan tombol E saat gelombang padat datang, dan pilih kartu upgrade (1/2/3) di setiap jeda gelombang.",
+    strategyTips: [
+      "Daftar akun lokal terlebih dahulu di tab DAFTAR dengan password minimal 6 karakter agar progres dan skor tersimpan terpisah di perangkat.",
+      "Simpan Skill (E) untuk menyapu gelombang campuran saat Kuntilanak atau Genderuwo muncul bersamaan.",
+      "Ambil upgrade daya serang lebih awal agar gelombang musuh cepat tumbang sebelum menyentuh gerobak angkringan.",
+    ],
+    faqs: [
+      {
+        q: "Bagaimana cara mendaftar akun di Angkringan Game?",
+        a: "Pada layar awal, pilih tab DAFTAR lalu masukkan username dan password minimal 6 karakter. Akun dan progres Anda disimpan secara lokal di browser perangkat ini.",
+      },
+      {
+        q: "Karakter apa saja yang tersedia untuk dimainkan?",
+        a: "Anda dapat memilih Audrey, Hyorie, April, atau Richardo yang masing-masing memiliki animasi serangan dan skill khusus berbeda.",
+      },
+      {
+        q: "Apakah game ini membutuhkan server eksternal untuk berjalan?",
+        a: "Tidak, versi web Angkringan Game berjalan mandiri di browser dengan penyimpanan akun dan progres lokal di localStorage.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -1056,6 +1140,63 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "Why does Space not slide when standing still?", a: "Sliding requires movement momentum—run in a direction first (hold Shift for extra distance), then press Space." },
       { q: "What modes are playable in Dervish?", a: "Dervish includes a Roguelite mode with classes and Essence, plus single-player Arena modes like Deathmatch and Battle Royale." },
       { q: "Are high scores and settings saved?", a: "Yes, high scores, audio preferences, and camera settings are saved automatically in browser localStorage." },
+    ],
+  },
+  "tekno-chess": {
+    playMode: ["SinglePlayer", "MultiPlayer"],
+    storyOverview: [
+      "Tekno Chess brings classic chess into a sleek Modern Tactical dark interface with crisp Staunton SVG pieces. Every official rule is enforced—full legal-move validation, Kingside and Queenside castling, En Passant, pawn promotion, checkmate, stalemate, insufficient material, 50-move rule, and threefold repetition.",
+      "Play across 3 full modes without registration: challenge the 3-tier Alpha-Beta AI (Easy, Tactical, Master) with Undo support, enjoy 2-player local pass-and-play with 180-degree Auto-Flip, or duel friends online using a temporary 6-digit room code with live clocks, draw offers, and Room Chat.",
+    ],
+    mechanicsGuide:
+      "Tap any piece to highlight legal destination dots and capture rings, then tap the target square. Choose No Timer, 3-Minute Blitz, or 10-Minute Rapid; SAN move history, captured pieces, and Vs AI win/draw/loss records are tracked automatically.",
+    strategyTips: [
+      "Control the central squares (d4, d5, e4, e5) early and castle promptly to keep your King safe.",
+      "Use Undo while practicing against Tactical or Master AI to test alternative lines after tactical mistakes.",
+      "In 3-Minute Blitz games, watch the chess clock closely and prioritize active piece development.",
+    ],
+    faqs: [
+      { q: "Does Tekno Chess support Castling, En Passant, and Promotion?", a: "Yes, castling (O-O / O-O-O), en passant captures, pawn promotion choices (Q/R/B/N), and all official draw conditions are fully supported." },
+      { q: "How do I play online with a friend?", a: "Open the Online 6-Digit tab, create a room to generate a 6-digit code, and share it with your opponent to join instantly without login." },
+      { q: "Are my Vs AI stats saved?", a: "Yes, your wins, draws, and losses against the AI are automatically stored in browser localStorage." },
+    ],
+  },
+  "tekno-block-blast": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Block Blast delivers crisp 8x8 Cyber Neon block puzzle action with zero gravity. Each round offers 3 pieces from a Smart Piece Generator alongside Ghost Snap Previews and glowing line-clear highlights before you drop.",
+      "Play endless Classic Mode for top scores or tackle Stage Mode with gem targets. Every placement auto-saves locally, and offline Save Codes (TBB-...) let you transfer progress across devices without an account.",
+    ],
+    mechanicsGuide:
+      "Drag blocks from the bottom tray onto the 8x8 grid (or tap-select then tap-place). Clearing multiple rows and columns at once triggers Multi-Clear blasts, Combo Streaks within 3 moves, and a +500 All Clear bonus.",
+    strategyTips: [
+      "Keep a 3x3 pocket open in one corner so bulky 3x3 blocks or 1x5 bars never trap your run.",
+      "Line up two or more near-complete rows or columns to trigger high-multiplier Multi-Clear combos.",
+      "Export your offline Save Code via the top Backup icon whenever you want to continue on another device.",
+    ],
+    faqs: [
+      { q: "Will refreshing the page erase my current board?", a: "No, your 8x8 grid, tray pieces, score, combo, and Stage progress auto-save after every move." },
+      { q: "How do I transfer my progress without logging in?", a: "Open the Backup icon, copy your TBB-... Save Code, and paste it into the Import box on your other device." },
+      { q: "Does my thumb block the piece on mobile?", a: "No, touch dragging automatically offsets the piece roughly 60px above your finger for clear aiming." },
+    ],
+  },
+  "angkringan-game": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Angkringan Game: Night Market Guardian is a 2D pixel-art Indonesian folklore action defense game. Protect your angkringan cart against relentless waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo bosses across atmospheric night stages.",
+      "Pick among 4 unique defenders—Audrey, Hyorie, April, or Richardo—unlock Indonesian street-food upgrades like Jahe Hangat, Kopi Jos, Sambal Pedas, and Wedang Uwuh, and keep password-protected player profiles saved locally in your browser.",
+    ],
+    mechanicsGuide:
+      "Patrol both sides of the angkringan cart with A/D or Arrow keys, strike incoming enemies with Space, trigger your character skill with E to clear dense waves, and select upgrades with keys 1, 2, or 3.",
+    strategyTips: [
+      "Create a local profile on the DAFTAR tab with at least a 6-character password to keep your progress separate on this device.",
+      "Save your E skill for multi-lane surges when Kuntilanak or Genderuwo arrive.",
+      "Prioritize offense upgrades early so waves fall before reaching the angkringan cart.",
+    ],
+    faqs: [
+      { q: "How do I create an account in Angkringan Game?", a: "Select the DAFTAR tab on the login screen and enter a username plus a password (minimum 6 characters). Profiles are stored locally in your browser." },
+      { q: "Which characters can I play?", a: "You can play as Audrey, Hyorie, April, or Richardo, each featuring unique attacks and special skills." },
+      { q: "Does Angkringan Game work without an external backend?", a: "Yes, this browser build runs standalone and stores local accounts and progress in browser localStorage." },
     ],
   },
 };

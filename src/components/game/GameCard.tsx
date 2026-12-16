@@ -57,6 +57,12 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-amber-700 via-purple-900 to-slate-950";
     case "dervish":
       return "from-sky-500 via-indigo-700 to-slate-950";
+    case "tekno-chess":
+      return "from-slate-700 via-red-800 to-slate-950";
+    case "tekno-block-blast":
+      return "from-cyan-500 via-fuchsia-600 to-slate-950";
+    case "angkringan-game":
+      return "from-orange-700 via-amber-800 to-slate-950";
     default:
       switch (category) {
         case "arcade":

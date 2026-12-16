@@ -1,4 +1,19 @@
 # Update Game
+## [3.27.0] - 2026-12-15
+### Added (Game Baru: Angkringan Game — Penjaga Pasar Malam)
+- **Angkringan Game (`public/games/angkringan-game/`, kategori `action`):** Mengompilasi source Python/Pygame `Angkringan-Game-main` ke WebAssembly melalui `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` tanpa backend server, autentikasi akun lokal ber-password SHA-256, dan perbaikan rasio canvas web) dengan `<meta name="robots" content="noindex, follow">` serta canonical `/games/play/angkringan-game`.
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` 134 KB & `.webp` 40 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`) dan dokumen SDD `docs/specs/angkringan-game/`.
+
+## [3.26.0] - 2026-12-14
+### Added (Game Baru: Tekno Block Blast — Cyber Neon 8x8 + Auto-Save & Save Code)
+- **Tekno Block Blast (`public/games/tekno-block-blast/index.html`, kategori `puzzle`):** Membangun game puzzle balok 8x8 *single-file HTML5* bertema Cyber Neon (0 CDN, 0 emoji, 0 `alert`/`prompt`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan Smart Piece Generator, Ghost Snap Preview, Line Clear Glow Highlight, Combo Streak + Multi-Clear + All Clear + partikel, Classic & Stage Mode, Pointer Events + 62px touch drag offset + Tap-to-Place, Web Audio API synth, Auto-Save dual-key (`teknogames_block_blast_stats` & `teknogames_block_blast_session`), serta Backup/Restore Save Code (`TBB-<base64>-<checksum>`).
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` & `.webp`) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
+## [3.25.0] - 2026-12-14
+### Added (Game Baru: Tekno Chess — 3 Mode: Vs AI, 2P Lokal & Online 6 Digit)
+- **Tekno Chess (`public/games/tekno-chess/`, kategori `puzzle`):** Membangun game catur modular multi-file (*Modern Tactical Chess*, 12 bidak Staunton SVG vektor, 0 emoji, 0 Unicode bidak, Web Audio API synth, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan mesin aturan catur penuh (`chess-engine.js`: FEN, SAN, rokade `O-O`/`O-O-O`, *en passant*, promosi pion SVG, skakmat, pat, materi tidak cukup, aturan 50 langkah, pengulangan 3 kali), AI Minimax + Alpha-Beta + PST 3 level (`ai-engine.js`), mode 2P lokal dengan Auto-Flip 180 derajat, dan mode Online 6 digit Supabase (`online-supabase.js` + `supabase-chess-schema.sql`: CAS `updated_at`, Realtime, Broadcast Room Chat, `sessionStorage` + URL sync, `pagehide` keepalive, auto-cleanup 30s & >2h).
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` & `.webp`) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.24.10] - 2026-12-09
 ### Fixed (Kontras Judul Tentang Portal Dark Mode)
 - Mengubah warna teks utama heading pada panel Tentang Portal menjadi warna teks tema saat dark mode; aksen merah muda pada span tetap dipertahankan.

@@ -1,6 +1,39 @@
+### 2026-12-15 - Angkringan Game: Penjaga Pasar Malam
+- **Folder Game:** `public/games/angkringan-game`
+- **Deskripsi:** Game aksi pertahanan 2D pixel-art Nusantara dari source `Angkringan-Game-main` untuk melindungi gerobak angkringan dari gelombang Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo. Dibangun ke WebAssembly via `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` dengan autentikasi akun lokal ber-password SHA-256 serta perbaikan rasio canvas web).
+- **Fitur Utama:**
+  - [x] Build WebAssembly Pygbag (`nightmarketdefender.apk` + `nightmarketdefender.tar.gz` + `index.html`)
+  - [x] Mode Offline Browser `localStorage` dengan Akun Lokal Ber-Password & Perbaikan Rasio Canvas
+  - [x] Meta `noindex, follow` + Canonical `/games/play/angkringan-game`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (di-build & diintegrasikan oleh AI Agent)
+
 ### 2026-12-09 - Undercover: Classified Dossier (Hotfix Multiplayer Mr. White & Voting)
 - **Folder Game:** public/games/undercover
 - **Perbaikan:** Guard render per-fase (`lastMrWhiteKey`, `lastVotingKey`, dll.), deadline lokal anti-clock-skew, Host-only timeout dengan grace period 4s, dukungan Enter, catch-up sync saat `SUBSCRIBED`, dan `.maybeSingle()` bebas HTTP 406; lulus simulasi E2E 5 instance Chrome terisolasi (Ronde 1 eliminasi & tebakan Mr. White -> Ronde 2 voting -> eliminasi Undercover -> Game Over) dengan 0 error.
+
+### 2026-12-14 - Tekno Block Blast (Cyber Neon 8x8 Block Puzzle)
+- **Folder Game:** public/games/tekno-block-blast
+- **Deskripsi:** Game puzzle balok 8x8 *single-file HTML5* (`public/games/tekno-block-blast/index.html`, 0 CDN, 0 emoji) bertema Cyber Neon dengan Smart Piece Generator, Ghost Snap Preview, Line Clear Glow Highlight, Combo Streak + Multi-Clear + All Clear, Classic Mode & Stage Mode (target permata), kontrol Pointer Events + 62px touch drag offset + Tap-to-Place, Web Audio API synth, Auto-Save per langkah (`teknogames_block_blast_stats` & `teknogames_block_blast_session`), serta modal internal Backup/Restore Save Code (`TBB-<base64>-<checksum>`).
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN Eksternal, 0 Emoji, 0 `alert`/`prompt`) + AdSense `ca-pub-2185327779136938` & `noindex, follow`
+  - [x] Classic & Stage Mode, Smart Piece Generator, Ghost Snap & Line Clear Glow, Combo Streak & Partikel Neon
+  - [x] Auto-Save Otomatis Per Langkah + Offline Base64 Save Code (`TBB-...`) dengan Validasi Checksum
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-14 - Tekno Chess (Strategy / Board Game: Vs AI, 2P Local & Online 6-Digit)
+- **Folder Game:** public/games/tekno-chess
+- **Deskripsi:** Game catur klasik bertema *Modern Tactical Chess* dengan 12 bidak vektor Staunton SVG, mesin aturan catur penuh (FEN, SAN, rokade, *en passant*, promosi pion SVG, skakmat, pat, materi tidak cukup, aturan 50 langkah, pengulangan 3 kali), AI Minimax + Alpha-Beta + PST 3 level (*Easy, Tactical, Master*) + Undo, mode 2P lokal dengan Auto-Flip 180 derajat, dan mode Online room 6 digit Supabase Realtime (CAS `updated_at`, Tawar Seri, Menyerah, Room Chat Broadcast, `sessionStorage` + URL sync, auto-cleanup).
+- **Fitur Utama:**
+  - [x] Arsitektur Modular Multi-File (`chess-engine.js`, `ai-engine.js`, `online-supabase.js`, `svg-pieces.js`, `audio.js`, `app.js`, `supabase-chess-schema.sql`)
+  - [x] 12 Bidak Staunton SVG Tajam (0 Emoji, 0 Unicode Bidak) + Web Audio Synth + Modal Internal (0 `alert`/`confirm`)
+  - [x] Statistik `teknogames_tekno_chess_stats` + `postMessage` `GAME_OVER` + Meta `noindex, follow` + AdSense `ca-pub-2185327779136938`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 
 ### 2026-12-08 - Dervish (Geometric Arena & Roguelite)
 - **Folder Game:** public/games/dervish

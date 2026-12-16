@@ -450,6 +450,37 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
       },
     },
+    "tekno-chess": {
+      description: "Catur klasik bertema taktis modern dengan 3 mode lengkap: lawan AI 3 level, 2 pemain lokal (Auto-Flip), dan duel Online kode room 6 digit!",
+      controlsGuide: {
+        keyboard: [
+          "Klik Bidak lalu Klik Petak Tujuan (Tap-to-Move)",
+          "Gunakan tombol Undo (Vs AI/2P), Putar Papan, Tawar Seri, Menyerah, & Room Chat",
+        ],
+        touch: "Ketuk bidak untuk melihat sorotan langkah sah, lalu ketuk petak tujuan",
+      },
+    },
+    "tekno-block-blast": {
+      description: "Susun balok neon di papan 8x8 tanpa gravitasi! Raih kombo multi-clear di Classic & Stage Mode dengan Auto-Save otomatis dan Kode Simpan luring.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Seret balok dari tray ke papan 8x8 (atau klik balok lalu klik petak tujuan)",
+          "Gunakan ikon Backup untuk menyalin/memuat Kode Simpan (TBB-...) antar perangkat",
+        ],
+        touch: "Seret balok ke papan 8x8 (otomatis terangkat di atas jari) atau ketuk pilih lalu ketuk papan",
+      },
+    },
+    "angkringan-game": {
+      description: "Pertahankan gerobak angkringan dari serbuan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter, racik upgrade kuliner, dengan akun lokal ber-password.",
+      controlsGuide: {
+        keyboard: [
+          "A / D atau Panah Kiri/Kanan : Bergerak",
+          "Spasi : Serang | E : Aktifkan Skill Karakter",
+          "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -894,6 +925,37 @@ export const enDictionary: Dictionary = {
           "Mouse : Aim & Attack | Scroll : Camera Zoom",
         ],
         touch: "Best played on PC/Laptop with keyboard and mouse",
+      },
+    },
+    "tekno-chess": {
+      description: "Modern tactical chess with 3 full modes: 3-level AI, 2-player local pass-and-play (Auto-Flip), and real-time Online 6-digit room duels!",
+      controlsGuide: {
+        keyboard: [
+          "Click a piece then click a highlighted target square (Tap-to-Move)",
+          "Use Undo (Vs AI/2P), Flip Board, Offer Draw, Resign, and Room Chat controls",
+        ],
+        touch: "Tap a piece to highlight legal moves and capture targets, then tap the destination",
+      },
+    },
+    "tekno-block-blast": {
+      description: "Arrange cyber-neon blocks on a gravity-free 8x8 grid! Chain multi-clear combos in Classic & Stage Modes with per-move Auto-Save and offline Save Codes.",
+      controlsGuide: {
+        keyboard: [
+          "Click and drag blocks from the tray onto the 8x8 grid (or tap-select then tap-place)",
+          "Use the Backup icon to export or import an offline Save Code (TBB-...) across devices",
+        ],
+        touch: "Drag blocks onto the 8x8 board (lifted above your finger) or tap to select and place",
+      },
+    },
+    "angkringan-game": {
+      description: "Defend the angkringan street-food cart from waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo! Pick 4 defenders, unlock culinary upgrades, and save local password-protected profiles.",
+      controlsGuide: {
+        keyboard: [
+          "A / D or Left/Right Arrows : Move",
+          "Space : Attack | E : Trigger Character Skill",
+          "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
+        ],
+        touch: "Best played on PC/Laptop with keyboard",
       },
     },
   },

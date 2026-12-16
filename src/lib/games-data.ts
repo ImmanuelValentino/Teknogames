@@ -437,6 +437,73 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
     },
   },
+  // 23. Tekno Chess (Puzzle / Strategy Board Game)
+  {
+    id: "tekno-chess",
+    slug: "tekno-chess",
+    title: "Tekno Chess",
+    description: "Catur klasik bertema taktis modern dengan 3 mode lengkap: lawan AI 3 level, 2 pemain lokal (Auto-Flip), dan duel Online kode room 6 digit!",
+    category: "puzzle",
+    thumbnailUrl: "/games/tekno-chess/preview.png",
+    gamePath: "/games/tekno-chess/index.html",
+    playCount: 1680,
+    likesCount: 255,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik Bidak lalu Klik Petak Tujuan (Tap-to-Move)",
+        "Gunakan tombol Undo (Vs AI/2P), Putar Papan, Tawar Seri, Menyerah, & Room Chat",
+      ],
+      touch: "Ketuk bidak untuk melihat sorotan langkah sah, lalu ketuk petak tujuan",
+    },
+  },
+  // 24. Tekno Block Blast (Puzzle / Cyber Neon Block Puzzle)
+  {
+    id: "tekno-block-blast",
+    slug: "tekno-block-blast",
+    title: "Tekno Block Blast",
+    description: "Susun balok neon di papan 8x8 tanpa gravitasi! Raih kombo multi-clear di Classic & Stage Mode dengan Auto-Save otomatis dan Kode Simpan luring.",
+    category: "puzzle",
+    thumbnailUrl: "/games/tekno-block-blast/preview.png",
+    gamePath: "/games/tekno-block-blast/index.html",
+    playCount: 1920,
+    likesCount: 290,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Seret balok dari tray ke papan 8x8 (atau klik balok lalu klik petak tujuan)",
+        "Gunakan ikon Backup untuk menyalin/memuat Kode Simpan (TBB-...) antar perangkat",
+      ],
+      touch: "Seret balok ke papan 8x8 (otomatis terangkat di atas jari) atau ketuk pilih lalu ketuk papan",
+    },
+  },
+  // 25. Angkringan Game (Action / Nusantara Cart Defense)
+  {
+    id: "angkringan-game",
+    slug: "angkringan-game",
+    title: "Angkringan Game: Penjaga Pasar Malam",
+    description: "Pertahankan gerobak angkringan dari serbuan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter, racik upgrade kuliner, dengan akun lokal ber-password.",
+    category: "action",
+    thumbnailUrl: "/games/angkringan-game/preview.png",
+    gamePath: "/games/angkringan-game/index.html",
+    playCount: 980,
+    likesCount: 155,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "A / D atau Panah Kiri/Kanan : Bergerak",
+        "Spasi : Serang | E : Aktifkan Skill Karakter",
+        "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {
