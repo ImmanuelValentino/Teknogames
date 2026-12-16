@@ -1,4 +1,8 @@
 # Update Game
+## [3.28.1] - 2026-12-16
+### Changed (Docs: Pembaruan Design.md Sesuai Desain Web Aktual)
+- **Pembaruan Dokumentasi Desain (`Design.md`):** Menyelaraskan seluruh isi `Design.md` dengan desain web aktual pada `globals.css` dan `src/components/`: token warna mode terang (`#fffafa`, `#e5d9d5`, `#101010`, merah brand `#d9141d`) & mode gelap (`#17181c`, `#202127`, `#292a31`, `#ff6b70`), tipografi `Segoe UI` / system-ui, susunan Navbar + Hero (`16px` section spacing, 2 kartu thumbnail bertumpuk), kartu katalog `3:2`, halaman bermain dengan Dual-Layer & Landscape Fullscreen, Modal Feedback, audit viewport 25 game, dan lokalisasi ID/EN.
+
 ## [3.28.0] - 2026-12-16
 ### Added (Responsivitas Mobile, Landscape Fullscreen & Audit Viewport 25 Game)
 - **Dual-Layer & Landscape Fullscreen (`GameFrame.tsx`, `PlayPageView.tsx`, `games-data.ts`, `dictionaries.ts`, `globals.css`):** Menambahkan mekanisme fullscreen ganda (Native Fullscreen API + CSS Viewport Fallback `fixed inset-0 z-[9999] w-screen h-[100dvh]` dengan lock scroll body untuk dukungan iOS Safari), properti `preferredOrientation` untuk 15 game landscape, tombol **Landscape Fullscreen** dengan `screen.orientation.lock('landscape')` / `unlock()`, banner petunjuk rotasi non-emoji saat tetap di portrait, floating controls aman safe-area (`Keluar` & `Muat Ulang`), serta perbaikan tinggi frame mobile (`min-h-[380px] h-[64dvh] max-h-[560px]`) dan wrap bilah kontrol bebas overflow di `360px`.
