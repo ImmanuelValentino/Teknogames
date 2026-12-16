@@ -22,6 +22,7 @@ export interface Game {
   rating: number; // 1.0 - 5.0
   badge?: GameBadge;
   featured?: boolean; // For Hero section
+  preferredOrientation?: "landscape" | "portrait" | "any";
   controlsGuide?: {
     keyboard?: string[];
     touch?: string;

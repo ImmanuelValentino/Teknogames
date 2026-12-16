@@ -38,6 +38,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "kapal-feri",
     slug: "kapal-feri",
+    preferredOrientation: "landscape",
     title: "Kapal Feri: Island Hopper",
     description: "Kemudikan kapal penyeberangan antar pulau Merak - Bakauheni. Arungi ombak dan sandar di dermaga!",
     category: "adventure",
@@ -76,6 +77,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "becak-drift",
     slug: "becak-drift",
+    preferredOrientation: "landscape",
     title: "Becak Drift: Malioboro Rush",
     description: "Ngebut meliuk di lorong Malioboro & Keraton Jogja! Lakukan drifting tajam, hindari andong, dan jemput turis!",
     category: "arcade",
@@ -112,6 +114,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "layangan-sanur",
     slug: "layangan-sanur",
+    preferredOrientation: "landscape",
     title: "Layangan Sanur: Wind Battle",
     description: "Adu tarik-ulur benang layangan bebean di pantai Bali! Potong benang lawan tanpa membuat benang sendiri putus!",
     category: "action",
@@ -148,6 +151,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "pasar-terapung",
     slug: "pasar-terapung",
+    preferredOrientation: "landscape",
     title: "Pasar Terapung: Fruit Catch",
     description: "Geser perahu jukung di Sungai Martapura Banjarmasin! Tangkap buah-buahan segar nusantara & hindari batu sungai!",
     category: "arcade",
@@ -166,6 +170,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "werewolf",
     slug: "werewolf",
+    preferredOrientation: "landscape",
     title: "Werewolf: Malam & Desa",
     description: "Permainan deduksi sosial legendaris! Temukan Werewolf di antara warga desa atau mangsa penduduk saat malam tiba.",
     category: "casual",
@@ -237,6 +242,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "undercover",
     slug: "undercover",
+    preferredOrientation: "landscape",
     title: "Undercover: Classified Dossier",
     description: "Permainan deduksi kata dan penyamaran agen rahasia untuk 4-20 pemain secara online maupun pass-and-play.",
     category: "casual",
@@ -272,6 +278,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "garuda-penalty",
     slug: "garuda-penalty",
+    preferredOrientation: "landscape",
     title: "Garuda Penalty: Adu Penalti Nusantara",
     description: "Adu penalti dramatis di stadion Gelora malam hari! Taklukkan 3 babak turnamen melawan kiper AI progresif atau duel lokal 2 pemain.",
     category: "sports",
@@ -291,6 +298,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "smash-badminton",
     slug: "smash-badminton",
+    preferredOrientation: "landscape",
     title: "Smash Badminton: Istora Clash",
     description: "Duel bulu tangkis 2D cepat ala Istora Senayan! Padukan pukulan Lob jauh, Dropshot tipis di net, dan Jumping Smash melawan AI atau 2 pemain.",
     category: "sports",
@@ -328,6 +336,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "ashes-of-oakhaven",
     slug: "ashes-of-oakhaven",
+    preferredOrientation: "landscape",
     title: "Ashes of Oakhaven: The Hollow Crown",
     description: "Petualangan Action RPG 2D gelap di reruntuhan Oakhaven! Kuasai tebasan pedang, dodge roll slow-mo, skill Ash Cleave, dan kalahkan para bos.",
     category: "adventure",
@@ -351,6 +360,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "cahik",
     slug: "cahik",
+    preferredOrientation: "landscape",
     title: "CAHIK: Cindaku Arena",
     description: "Jelajahi Desa Cindaku secara real-time multiplayer! Ungkap siapa Cindaku di antara warga, gunakan kemampuan peran malam hari, dan selamatkan kampung.",
     category: "action",
@@ -372,6 +382,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "mech-protocol-overdrive",
     slug: "mech-protocol-overdrive",
+    preferredOrientation: "landscape",
     title: "Mech Protocol: Overdrive",
     description: "Bertahan hidup dari gelombang robot musuh dengan 5 pilihan Mech, 12 senjata dasar, 8 evolusi ultimate, upgrade permanen Hangar Armory, dan 3 sektor pertempuran!",
     category: "action",
@@ -395,6 +406,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "nightmarket-defender",
     slug: "nightmarket-defender",
+    preferredOrientation: "landscape",
     title: "Night Market Defender",
     description: "Lindungi gerobak pasar malam dari serangan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter unik dan racik upgrade kuliner Nusantara.",
     category: "action",
@@ -418,6 +430,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "dervish",
     slug: "dervish",
+    preferredOrientation: "landscape",
     title: "Dervish",
     description: "Pertarungan arena geometris berkecepatan tinggi dengan mode Roguelite dan Arena! Kuasai sprint, slide momentum, skill Q, serta kombinasi senjata primer dan sekunder.",
     category: "action",
@@ -441,6 +454,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "tekno-chess",
     slug: "tekno-chess",
+    preferredOrientation: "landscape",
     title: "Tekno Chess",
     description: "Catur klasik bertema taktis modern dengan 3 mode lengkap: lawan AI 3 level, 2 pemain lokal (Auto-Flip), dan duel Online kode room 6 digit!",
     category: "puzzle",
@@ -485,6 +499,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "angkringan-game",
     slug: "angkringan-game",
+    preferredOrientation: "landscape",
     title: "Angkringan Game: Penjaga Pasar Malam",
     description: "Pertahankan gerobak angkringan dari serbuan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter, racik upgrade kuliner, dengan akun lokal ber-password.",
     category: "action",

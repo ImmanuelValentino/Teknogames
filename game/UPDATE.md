@@ -1,4 +1,9 @@
 # Update Game
+## [3.28.0] - 2026-12-16
+### Added (Responsivitas Mobile, Landscape Fullscreen & Audit Viewport 25 Game)
+- **Dual-Layer & Landscape Fullscreen (`GameFrame.tsx`, `PlayPageView.tsx`, `games-data.ts`, `dictionaries.ts`, `globals.css`):** Menambahkan mekanisme fullscreen ganda (Native Fullscreen API + CSS Viewport Fallback `fixed inset-0 z-[9999] w-screen h-[100dvh]` dengan lock scroll body untuk dukungan iOS Safari), properti `preferredOrientation` untuk 15 game landscape, tombol **Landscape Fullscreen** dengan `screen.orientation.lock('landscape')` / `unlock()`, banner petunjuk rotasi non-emoji saat tetap di portrait, floating controls aman safe-area (`Keluar` & `Muat Ulang`), serta perbaikan tinggi frame mobile (`min-h-[380px] h-[64dvh] max-h-[560px]`) dan wrap bilah kontrol bebas overflow di `360px`.
+- **Audit Viewport 25 Game (`public/games/*/index.html`):** Menyeragamkan tag `<meta name="viewport" ... viewport-fit=cover>` tunggal, menambahkan CSS scroll modal/menu pada layar landscape pendek (`max-height: 500px`), serta handler `orientationchange` dan `visualViewport` untuk memicu kalkulasi ulang ukuran kanvas/DPR secara dinamis; terverifikasi 20/20 PASS di Chrome headless terisolasi (`360x800`, `800x360`, `844x390`, `1920x1080`).
+
 ## [3.27.0] - 2026-12-15
 ### Added (Game Baru: Angkringan Game — Penjaga Pasar Malam)
 - **Angkringan Game (`public/games/angkringan-game/`, kategori `action`):** Mengompilasi source Python/Pygame `Angkringan-Game-main` ke WebAssembly melalui `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` tanpa backend server, autentikasi akun lokal ber-password SHA-256, dan perbaikan rasio canvas web) dengan `<meta name="robots" content="noindex, follow">` serta canonical `/games/play/angkringan-game`.

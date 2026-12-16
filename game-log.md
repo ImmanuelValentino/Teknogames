@@ -1,3 +1,13 @@
+### 2026-12-16 - Audit Viewport Portrait/Landscape Seluruh 25 Game
+- **Folder Game:** `public/games/*` (seluruh 25 game aktif)
+- **Deskripsi:** Penyeragaman `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">` tunggal (menghapus duplikasi viewport pada 3 build Pygbag), penambahan aturan CSS scroll vertikal modal/menu pada tinggi layar pendek (`max-height: 500px`, `max-height: 100dvh; overflow-y: auto`), dan injeksi listener `orientationchange` + `visualViewport.resize` untuk sinkronisasi ukuran kanvas/DPR saat beralih ke Landscape Fullscreen.
+- **Fitur Utama:**
+  - [x] Viewport tunggal `viewport-fit=cover` pada 25/25 game (0 emoji baru, `noindex` & AdSense utuh)
+  - [x] Scrollable overlay/menu pada layar landscape pendek (`800x360` & `844x390`)
+  - [x] Sinkronisasi `orientationchange` -> `resize` (0ms, 120ms, 320ms)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-15 - Angkringan Game: Penjaga Pasar Malam
 - **Folder Game:** `public/games/angkringan-game`
 - **Deskripsi:** Game aksi pertahanan 2D pixel-art Nusantara dari source `Angkringan-Game-main` untuk melindungi gerobak angkringan dari gelombang Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo. Dibangun ke WebAssembly via `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` dengan autentikasi akun lokal ber-password SHA-256 serta perbaikan rasio canvas web).
