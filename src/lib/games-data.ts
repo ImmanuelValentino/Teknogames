@@ -519,6 +519,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard",
     },
   },
+  // 26. Tekno Fruit Split (Casual / Precision Fruit Slicing)
+  {
+    id: "fruit-split",
+    slug: "fruit-split",
+    preferredOrientation: "any",
+    title: "Tekno Fruit Split",
+    description: "Potong 10 jenis buah asimetris menjadi dua bagian sama berat (50:50)! Uji akurasi potonganmu hingga 1 desimal di Endless Mode dan Challenge 10 Ronde.",
+    category: "casual",
+    thumbnailUrl: "/games/fruit-split/preview.png",
+    gamePath: "/games/fruit-split/index.html",
+    playCount: 1150,
+    likesCount: 180,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Tarik Mouse melewati buah, lalu lepas untuk memotong",
+        "Klik lagi setelah hasil muncul untuk langsung lanjut ke buah berikutnya",
+      ],
+      touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

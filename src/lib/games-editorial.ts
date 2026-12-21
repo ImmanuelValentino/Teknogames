@@ -721,6 +721,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "fruit-split": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Split adalah game kasual presisi yang menantang Anda membelah 10 jenis buah asimetris (Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, dan Jeruk) menjadi dua bagian sama berat (50:50).",
+      "Karena bentuk buah tidak simetris dan muncul dalam rotasi acak, titik tengah visual sering kali menipu. Setiap potongan dihitung secara akurat berdasarkan luas area potongan kedua sisi hingga 1 angka desimal.",
+    ],
+    mechanicsGuide:
+      "Tarik garis bidik putus-putus melewati buah lalu lepas untuk mengiris. Raih PERFECT (selisih <= 1.0%, +100 poin + bonus Combo), GREAT (<= 3.0%, +70), atau GOOD (<= 6.0%, +40). Pada ronde lanjutan muncul variasi target 40:60 dan 30:70.",
+    strategyTips: [
+      "Pada buah berbentuk mengerucut seperti Pir, Alpukat, atau Stroberi, geser garis potong sedikit lebih dekat ke bagian yang gemuk agar luas kedua sisi seimbang.",
+      "Untuk Pisang yang melengkung, potong melintang mengikuti lekukan tengah daripada garis lurus vertikal.",
+      "Perhatikan indikator Target di atas layar karena ronde lanjutan dapat berubah dari 50:50 menjadi 40:60 atau 30:70.",
+    ],
+    faqs: [
+      {
+        q: "Apa bedanya Mode Endless dan Challenge 10 Ronde?",
+        a: "Mode Endless memberi 3 nyawa untuk mengejar skor tertinggi selama mungkin, sedangkan Challenge 10 Ronde menguji rata-rata akurasi dari 10 buah beruntun untuk meraih Grade S, A, B, atau C.",
+      },
+      {
+        q: "Bagaimana cara kerja perhitungan persentase berat potongan?",
+        a: "Game membelah poligon buah secara geometris tepat mengikuti garis iris Anda dan menghitung luas eksak kedua potongan hingga 1 desimal (misal 49.6% vs 50.4%).",
+      },
+      {
+        q: "Apakah skor tertinggi dan akurasi terbaik tersimpan otomatis?",
+        a: "Ya, skor tertinggi dan akurasi terbaik otomatis tersimpan di localStorage browser dan tercatat pada Papan Skor portal.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -1197,6 +1225,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "How do I create an account in Angkringan Game?", a: "Select the DAFTAR tab on the login screen and enter a username plus a password (minimum 6 characters). Profiles are stored locally in your browser." },
       { q: "Which characters can I play?", a: "You can play as Audrey, Hyorie, April, or Richardo, each featuring unique attacks and special skills." },
       { q: "Does Angkringan Game work without an external backend?", a: "Yes, this browser build runs standalone and stores local accounts and progress in browser localStorage." },
+    ],
+  },
+  "fruit-split": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Split is a crisp precision-slicing game challenging you to split 10 asymmetric fruits—Watermelon, Apple, Pear, Avocado, Mango, Banana, Strawberry, Pineapple, Papaya, and Orange—into exact 50:50 weight halves.",
+      "Irregular fruit silhouettes and random rotations make the visual midpoint deceptive. Every cut computes the exact polygon area on both sides of your slice down to 0.1%.",
+    ],
+    mechanicsGuide:
+      "Drag a dashed aiming line across the fruit and release to slice. Score PERFECT (<= 1.0% diff, +100 pts + Combo bonus), GREAT (<= 3.0%, +70), or GOOD (<= 6.0%, +40). Later rounds introduce 40:60 and 30:70 split targets.",
+    strategyTips: [
+      "For tapered fruits like Pear, Avocado, or Strawberry, shift your cut slightly toward the wider base to balance total area.",
+      "Watch the top Target pill on later rounds as the goal can shift from 50:50 to 40:60 or 30:70.",
+      "Chain PERFECT slices to build Combo multipliers in Endless Mode.",
+    ],
+    faqs: [
+      { q: "What is the difference between Endless Mode and 10-Round Challenge?", a: "Endless Mode gives you 3 lives to chase a top score, while 10-Round Challenge grades your average deviation across 10 consecutive slices (S, A, B, or C)." },
+      { q: "How are the split percentages calculated?", a: "The game clips the fruit polygon along your exact slice line and measures both areas mathematically to one decimal place." },
+      { q: "Are high scores saved automatically?", a: "Yes, your high score and best accuracy are stored locally in browser storage and reported to the portal Leaderboard." },
     ],
   },
 };

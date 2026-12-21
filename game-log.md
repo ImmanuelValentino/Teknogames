@@ -1,3 +1,14 @@
+### 2026-12-21 - Tekno Fruit Split (Precision 50:50 Fruit Slicing)
+- **Folder Game:** `public/games/fruit-split`
+- **Deskripsi:** Game kasual/arkade *single-file HTML5* (`public/games/fruit-split/index.html`, 0 CDN, 0 emoji) memotong 10 buah asimetris (Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, Jeruk) berdasarkan luas area eksak (*Sutherland-Hodgman polygon clipping* + *Shoelace*) hingga 1 desimal, dilengkapi Endless Mode (3 nyawa), Challenge 10 Ronde (Grade `S/A/B/C`), variasi target `50:50`/`40:60`/`30:70`, Web Audio synth, Pointer Events, i18n ID/EN (`LANG_CHANGE`), `localStorage` (`teknogames_fruit_split_highscore`), dan `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji, `noindex, follow`, AdSense `ca-pub-2185327779136938`)
+  - [x] 10 Buah Asimetris Canvas 2D + Polygon Clipping Area Akurat (1 Desimal) + Partikel Jus
+  - [x] Endless Mode (3 Nyawa) & Challenge 10 Ronde (Grade S/A/B/C) + Web Audio API Synth
+  - [x] Preview Thumbnail `600x400` (`preview.png` 15 KB & `.webp` 20 KB) + Terdaftar di Katalog, i18n, dan Editorial
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-21 - Undercover: Anti-Repeat Word History & Reset Riwayat Kata
 - **Folder Game:** `public/games/undercover`
 - **Deskripsi:** Menambahkan pelacakan `usedWordIds` (`teknogames_undercover_used_words` di `localStorage` dan `game_state.usedWordIds` di `undercover_rooms`) agar pasangan kata tidak pernah berulang pada mode Offline maupun Online/Rematch, auto-reset khusus kategori saat 100% kata habis dengan toast non-emoji dwibahasa, serta indikator `Sisa Kata: X/Y` dan tombol `Reset Riwayat Kata` di Lobi.

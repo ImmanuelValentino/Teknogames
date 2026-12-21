@@ -12,6 +12,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.31.0] - 2026-12-21
+### Added (Game Baru: Tekno Fruit Split — Potong Buah Presisi 50:50)
+- **Tekno Fruit Split (`public/games/fruit-split/index.html`, kategori `casual`):** Membangun game kasual/arkade *single-file HTML5* mandiri (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 jenis buah asimetris Canvas 2D (*Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, Jeruk*), pemotongan poligon presisi (*Sutherland-Hodgman clipping* + rumus *Shoelace* hingga 1 desimal), 2 mode (**Endless Mode** 3 nyawa & **Challenge 10 Ronde** Grade `S/A/B/C`), variasi target `50:50` / `40:60` / `30:70`, efek partikel jus, Web Audio API synth + Mute SVG, Pointer Events (`touch-action: none`), dwibahasa `ID`/`EN` (`LANG_CHANGE`), penyimpanan `teknogames_fruit_split_highscore`, dan `postMessage` `GAME_OVER`.
+- **Thumbnail & Katalog Portal:** Membuat thumbnail `600x400` (`preview.png` 15 KB & `.webp` 20 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+
 ## [3.30.0] - 2026-12-21
 ### Added (Undercover: Anti-Repeat Word History, Auto-Reset Pool & Indikator Sisa Kata)
 - **Riwayat Kata Anti-Duplikat (`public/games/undercover/words-data.js`, `offline-engine.js`, `online-supabase.js`, `app.js`, `index.html`):** Menambahkan pelacakan `usedWordIds` di `localStorage` (`teknogames_undercover_used_words`) dan `game_state.usedWordIds` pada tabel `undercover_rooms` sehingga pasangan kata tidak berulang antar ronde Offline maupun Online/Rematch; auto-reset khusus kategori saat pool habis 100% dengan toast non-emoji dwibahasa (`ID`/`EN`); serta indikator `Sisa Kata: X/Y` dan tombol sekunder **Reset Riwayat Kata** di Lobi Offline & Online Host.

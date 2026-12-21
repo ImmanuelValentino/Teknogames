@@ -485,6 +485,16 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard",
       },
     },
+    "fruit-split": {
+      description: "Potong 10 jenis buah asimetris menjadi dua bagian sama berat (50:50)! Uji akurasi potonganmu hingga 1 desimal di Endless Mode dan Challenge 10 Ronde.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Tarik Mouse melewati buah, lalu lepas untuk memotong",
+          "Klik lagi setelah hasil muncul untuk langsung lanjut ke buah berikutnya",
+        ],
+        touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -964,6 +974,16 @@ export const enDictionary: Dictionary = {
           "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
         ],
         touch: "Best played on PC/Laptop with keyboard",
+      },
+    },
+    "fruit-split": {
+      description: "Slice 10 asymmetric fruits into equal weight halves (50:50)! Test your precision down to 0.1% across Endless Mode and the 10-Round Challenge.",
+      controlsGuide: {
+        keyboard: [
+          "Click and drag across the fruit, then release to slice",
+          "Click after the result appears to jump straight to the next fruit",
+        ],
+        touch: "Drag your finger cleanly across the fruit to cut it to the target ratio",
       },
     },
   },
