@@ -1,3 +1,9 @@
+### 2026-12-21 - Pemeliharaan Katalog: Hapus Night Market Defender (Versi Lama) & Renew Preview CABHIK
+- **Folder Game:** `public/games/nightmarket-defender` (dihapus), `public/games/cahik` (preview diperbarui)
+- **Deskripsi:** Menghapus permanen game `nightmarket-defender` versi terlama (rilis 2026-12-08) beserta seluruh aset yatim & entri katalognya sambil mempertahankan versi terbaru `angkringan-game`; serta memperbarui thumbnail preview `cahik` menjadi bertuliskan **"CABHIK"** secara seragam di 4 jalur aset portal (`600x400`, < 20 KB, 0 emoji).
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-21 - Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas)
 - **Folder Game:** `public/games/fruit-christmas`
 - **Deskripsi:** Game aksi arkade *single-file HTML5* (`public/games/fruit-christmas/index.html`, 0 CDN, 0 emoji) bertema malam Natal bersalju dengan 10 buah & suguhan Natal beraksesoris topi Santa/pita/syal, bom berduri, power-up Kado Santa (Frost Freeze / Frenzy) & Kristal Es (pembeku bom), Mode Classic (3 nyawa lonceng SVG) & Mode Blitz (60 detik), Combo 3+ (*3x / Christmas / Jolly Combo!*), jejak pedang es biru, Web Audio Natal, Pointer Events, i18n ID/EN (`LANG_CHANGE`), `localStorage` (`teknogames_fruit_christmas_highscore`), dan `postMessage` `GAME_OVER`.

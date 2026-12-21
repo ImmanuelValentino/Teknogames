@@ -1,4 +1,9 @@
 # Update Game
+## [3.33.0] - 2026-12-21
+### Removed & Changed (Hapus Night Market Defender Versi Lama & Renew Preview CABHIK)
+- **Penghapusan Bersih `nightmarket-defender` (Versi Terlama):** Menghapus entri katalog, i18n, editorial, gradasi kartu, folder `public/games/nightmarket-defender/`, dan seluruh thumbnail `nightmarket-defender.{png,webp}` agar tidak duplikat dengan versi terbaru (`angkringan-game`) serta bebas file yatim dan 404 di `out/sitemap.xml`.
+- **Pembaruan Thumbnail `cahik` -> `CABHIK`:** Memperbarui desain preview `600x400` (`preview.png` 20 KB & `.webp` 16 KB, 0 emoji) dengan teks **"CABHIK"** dan menyinkronkannya ke seluruh 4 jalur aset portal (`public/games/cahik/preview.png`, `public/images/games/cahik.{png,webp}`, `public/games/images/games/cahik.webp`).
+
 ## [3.32.0] - 2026-12-21
 ### Added (Game Baru: Tekno Fruit Ninja: Christmas Edition — Fruit Slice Christmas)
 - **Fruit Slice Christmas (`public/games/fruit-christmas/index.html`, kategori `arcade`):** Membangun game aksi tebas buah *single-file HTML5* bertema malam Natal bersalju (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 buah & suguhan Natal beraksesoris topi Santa/pita/syal (*Semangka, Apel, Jeruk, Pisang, Stroberi, Kelapa, Kiwi, Ceri Natal, Candy Cane, Gingerbread*), bom hiasan Natal berduri, power-up **Kado Santa** (*Frost Freeze* / *Frenzy*) & **Kristal Es** (pembeku bom), Mode Classic (3 nyawa lonceng SVG) & Mode Blitz (60 detik), Combo 3+ (*3x / Christmas / Jolly Combo!*), jejak pedang es biru, Web Audio Natal + Mute SVG, Pointer Events (`touch-action: none`), i18n `ID`/`EN` (`LANG_CHANGE`), `teknogames_fruit_christmas_highscore`, dan `postMessage` `GAME_OVER`.
