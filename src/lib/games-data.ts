@@ -542,6 +542,29 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
     },
   },
+  // 27. Tekno Fruit Ninja: Christmas Edition (Arcade / Holiday Fruit Slicing)
+  {
+    id: "fruit-christmas",
+    slug: "fruit-christmas",
+    preferredOrientation: "any",
+    title: "Tekno Fruit Ninja: Christmas Edition",
+    description: "Tebas buah bertopi Santa, Candy Cane, dan Gingerbread di malam bersalju! Aktifkan Kado Santa & Kristal Es, raih Combo 3+, dan hindari bom Natal di Mode Classic & Blitz 60 detik.",
+    category: "arcade",
+    thumbnailUrl: "/games/fruit-christmas/preview.png",
+    gamePath: "/games/fruit-christmas/index.html",
+    playCount: 1290,
+    likesCount: 210,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Geser Mouse cepat melintasi buah untuk menebas dengan pedang es",
+        "Potong 3 buah atau lebih sekaligus untuk memicu Christmas & Jolly Combo",
+      ],
+      touch: "Geser jari cepat melintasi buah di layar, hindari bom hiasan Natal berduri",
+    },
+  },
 ];
 
 export function getGameBySlug(slug: string): Game | undefined {

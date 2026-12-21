@@ -749,6 +749,34 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
+  "fruit-christmas": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas) menghadirkan aksi tebas buah cepat dalam suasana malam musim dingin bersalju lengkap dengan lampu Natal berkedip, garland hijau, dan aksesoris topi Santa pada setiap buah.",
+      "Tebas 10 variasi buah & suguhan Natal termasuk Semangka, Apel, Jeruk, Pisang, Stroberi, Kelapa, Kiwi, Ceri Natal, Candy Cane, dan Gingerbread sambil memanfaatkan Kado Santa (Frost Freeze / Frenzy) serta Kristal Es pembeku bom.",
+    ],
+    mechanicsGuide:
+      "Geser jari atau mouse dengan cepat untuk memotong buah yang terlontar dari bawah layar. Potong 3 buah atau lebih sekaligus dalam satu sapuan untuk memicu 3x Combo, Christmas Combo, dan Jolly Combo. Pilih Mode Classic (3 nyawa lonceng Natal) atau Mode Blitz (60 detik).",
+    strategyTips: [
+      "Tunggu sejenak hingga beberapa buah mencapai titik puncak lintasan agar bisa menebas 3 hingga 5 buah sekaligus dalam satu garis untuk bonus Combo besar.",
+      "Prioritaskan menebas Kado Santa untuk memicu Frost Freeze (gerak lambat) atau Frenzy hujan buah bebas bom.",
+      "Saat Kristal Es aktif, bom yang membeku aman untuk ditebas dan memberi tambahan poin.",
+    ],
+    faqs: [
+      {
+        q: "Apa perbedaan Mode Classic dan Mode Blitz di Fruit Slice Christmas?",
+        a: "Mode Classic memberi 3 nyawa lonceng Natal (jatuh buah mengurangi nyawa dan menebas bom tak beku langsung mengakhiri permainan), sedangkan Mode Blitz memberi waktu 60 detik untuk mengejar skor tertinggi tanpa kehilangan nyawa dari buah jatuh.",
+      },
+      {
+        q: "Apa fungsi Kado Santa dan Kristal Es?",
+        a: "Kado Santa memicu Frost Freeze (melambatkan waktu) atau Frenzy (hujan buah cepat tanpa bom), sedangkan Kristal Es membekukan seluruh bom selama beberapa detik agar aman disentuh.",
+      },
+      {
+        q: "Apakah rekor Classic dan Blitz tersimpan terpisah?",
+        a: "Ya, skor tertinggi Mode Classic dan Mode Blitz tersimpan otomatis di localStorage browser dan dikirim ke Papan Skor portal saat permainan berakhir.",
+      },
+    ],
+  },
 };
 
 const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
@@ -1244,6 +1272,25 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "What is the difference between Endless Mode and 10-Round Challenge?", a: "Endless Mode gives you 3 lives to chase a top score, while 10-Round Challenge grades your average deviation across 10 consecutive slices (S, A, B, or C)." },
       { q: "How are the split percentages calculated?", a: "The game clips the fruit polygon along your exact slice line and measures both areas mathematically to one decimal place." },
       { q: "Are high scores saved automatically?", a: "Yes, your high score and best accuracy are stored locally in browser storage and reported to the portal Leaderboard." },
+    ],
+  },
+  "fruit-christmas": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas) brings fast-paced arcade fruit slicing into a snowy winter night with twinkling garland lights, falling snow, and Santa-hatted fruits.",
+      "Slash 10 holiday fruits and treats—including Watermelon, Apple, Orange, Banana, Strawberry, Coconut, Kiwi, Christmas Cherry, Candy Cane, and Gingerbread—while triggering Santa's Gift and Ice Crystal power-ups.",
+    ],
+    mechanicsGuide:
+      "Swipe rapidly across launched fruits with your glowing ice blade. Slice 3 or more targets in a single swipe for 3x Combo, Christmas Combo, and Jolly Combo bonuses. Play Classic Mode (3 holiday bell lives) or 60-second Blitz Mode.",
+    strategyTips: [
+      "Time your swipes near the apex of the arc to slice 3 to 5 fruits at once for big Combo bonuses.",
+      "Always slice Santa's Gift boxes to trigger slow-motion Frost Freeze or bomb-free Frenzy showers.",
+      "While Ice Crystal is active, frozen bombs are safe to slice for extra bonus points.",
+    ],
+    faqs: [
+      { q: "How do Classic Mode and Blitz Mode differ?", a: "Classic Mode gives you 3 holiday bell lives where slicing an unfrozen bomb ends the run, while Blitz Mode is a 60-second score rush where bombs deduct 10 seconds." },
+      { q: "What do Santa's Gift and Ice Crystal do?", a: "Santa's Gift triggers Frost Freeze slow-motion or Frenzy fruit showers, while Ice Crystal freezes bombs for 6 seconds so they shatter safely." },
+      { q: "Are Classic and Blitz records saved separately?", a: "Yes, both high scores save locally in browser storage and report your final score to the portal Leaderboard." },
     ],
   },
 };

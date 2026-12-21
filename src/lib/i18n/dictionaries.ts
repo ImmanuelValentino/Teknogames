@@ -495,6 +495,16 @@ export const idDictionary = {
         touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
       },
     },
+    "fruit-christmas": {
+      description: "Tebas buah bertopi Santa, Candy Cane, dan Gingerbread di malam bersalju! Aktifkan Kado Santa & Kristal Es, raih Combo 3+, dan hindari bom Natal di Mode Classic & Blitz 60 detik.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Geser Mouse cepat melintasi buah untuk menebas dengan pedang es",
+          "Potong 3 buah atau lebih sekaligus untuk memicu Christmas & Jolly Combo",
+        ],
+        touch: "Geser jari cepat melintasi buah di layar, hindari bom hiasan Natal berduri",
+      },
+    },
   } as Record<string, GameTranslation>,
 };
 
@@ -984,6 +994,16 @@ export const enDictionary: Dictionary = {
           "Click after the result appears to jump straight to the next fruit",
         ],
         touch: "Drag your finger cleanly across the fruit to cut it to the target ratio",
+      },
+    },
+    "fruit-christmas": {
+      description: "Slice Santa-hat fruits, Candy Canes, and Gingerbread in a snowy winter night! Trigger Santa's Gift & Ice Crystal power-ups, chain 3+ Combos, and dodge holiday bombs in Classic & 60s Blitz modes.",
+      controlsGuide: {
+        keyboard: [
+          "Click and swipe rapidly across flying fruits with your glowing ice blade",
+          "Slice 3 or more fruits in one swipe to trigger Christmas and Jolly Combos",
+        ],
+        touch: "Swipe rapidly across fruits on screen while avoiding spiky holiday bombs",
       },
     },
   },

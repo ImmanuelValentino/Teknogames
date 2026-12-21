@@ -65,6 +65,8 @@ const getPlayForgeGradient = (slug: string, category: string) => {
       return "from-orange-700 via-amber-800 to-slate-950";
     case "fruit-split":
       return "from-rose-600 via-emerald-700 to-slate-950";
+    case "fruit-christmas":
+      return "from-sky-700 via-red-700 to-slate-950";
     default:
       switch (category) {
         case "arcade":

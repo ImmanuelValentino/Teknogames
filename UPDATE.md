@@ -12,6 +12,11 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.32.0] - 2026-12-21
+### Added (Game Baru: Tekno Fruit Ninja: Christmas Edition — Fruit Slice Christmas)
+- **Fruit Slice Christmas (`public/games/fruit-christmas/index.html`, kategori `arcade`):** Membangun game aksi tebas buah *single-file HTML5* bertema malam Natal bersalju (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 buah & suguhan Natal beraksesoris topi Santa/pita/syal (*Semangka, Apel, Jeruk, Pisang, Stroberi, Kelapa, Kiwi, Ceri Natal, Candy Cane, Gingerbread*), bom hiasan Natal berduri, power-up **Kado Santa** (*Frost Freeze* / *Frenzy*) & **Kristal Es** (pembeku bom), Mode Classic (3 nyawa lonceng SVG) & Mode Blitz (60 detik), Combo 3+ (*3x / Christmas / Jolly Combo!*), jejak pedang es biru, Web Audio Natal + Mute SVG, Pointer Events (`touch-action: none`), i18n `ID`/`EN` (`LANG_CHANGE`), `teknogames_fruit_christmas_highscore`, dan `postMessage` `GAME_OVER`.
+- **Thumbnail & Katalog Portal:** Membuat thumbnail `600x400` (`preview.png` 9 KB & `.webp` 23 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+
 ## [3.31.0] - 2026-12-21
 ### Added (Game Baru: Tekno Fruit Split — Potong Buah Presisi 50:50)
 - **Tekno Fruit Split (`public/games/fruit-split/index.html`, kategori `casual`):** Membangun game kasual/arkade *single-file HTML5* mandiri (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 jenis buah asimetris Canvas 2D (*Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, Jeruk*), pemotongan poligon presisi (*Sutherland-Hodgman clipping* + rumus *Shoelace* hingga 1 desimal), 2 mode (**Endless Mode** 3 nyawa & **Challenge 10 Ronde** Grade `S/A/B/C`), variasi target `50:50` / `40:60` / `30:70`, efek partikel jus, Web Audio API synth + Mute SVG, Pointer Events (`touch-action: none`), dwibahasa `ID`/`EN` (`LANG_CHANGE`), penyimpanan `teknogames_fruit_split_highscore`, dan `postMessage` `GAME_OVER`.
