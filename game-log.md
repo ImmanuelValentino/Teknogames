@@ -1,3 +1,13 @@
+### 2026-12-21 - Undercover: Anti-Repeat Word History & Reset Riwayat Kata
+- **Folder Game:** `public/games/undercover`
+- **Deskripsi:** Menambahkan pelacakan `usedWordIds` (`teknogames_undercover_used_words` di `localStorage` dan `game_state.usedWordIds` di `undercover_rooms`) agar pasangan kata tidak pernah berulang pada mode Offline maupun Online/Rematch, auto-reset khusus kategori saat 100% kata habis dengan toast non-emoji dwibahasa, serta indikator `Sisa Kata: X/Y` dan tombol `Reset Riwayat Kata` di Lobi.
+- **Fitur Utama:**
+  - [x] Pelacakan `usedWordIds` bersama untuk Mode Offline & Mode Online
+  - [x] Auto-reset per kategori saat pool habis + toast notifikasi ID/EN (0 emoji)
+  - [x] Indikator `Sisa Kata` & tombol `Reset Riwayat Kata` di Lobi Offline & Online Host
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-21 - Perbaikan Scroll Mobile (Tekno Chess & 25 Game) + Sinkronisasi i18n ID/EN
 - **Folder Game:** `public/games/tekno-chess`, `public/games/undercover`, dan seluruh 25 `public/games/*/index.html`
 - **Deskripsi:** Memperbaiki scroll menu `tekno-chess` di layar mobile `360x800` (scroll vertikal mulus + tombol Mulai *sticky* + padding ringkas), memperluas aturan scroll menu `#tg-mobile-viewport-fix` di 25 game ke `@media (max-height: 640px), (max-width: 640px)`, serta menyinkronkan penuh teks header, subheader, kesulitan (`Mudah/Taktis/Master`), timer, dan tombol dengan toggle `ID`/`EN` portal (`LANG_CHANGE` + `teknogame-lang`).

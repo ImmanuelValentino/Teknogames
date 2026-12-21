@@ -1,4 +1,8 @@
 # Update Game
+## [3.30.0] - 2026-12-21
+### Added (Undercover: Anti-Repeat Word History, Auto-Reset Pool & Indikator Sisa Kata)
+- **Riwayat Kata Anti-Duplikat (`public/games/undercover/words-data.js`, `offline-engine.js`, `online-supabase.js`, `app.js`, `index.html`):** Menambahkan pelacakan `usedWordIds` di `localStorage` (`teknogames_undercover_used_words`) dan `game_state.usedWordIds` pada tabel `undercover_rooms` sehingga pasangan kata tidak berulang antar ronde Offline maupun Online/Rematch; auto-reset khusus kategori saat pool habis 100% dengan toast non-emoji dwibahasa (`ID`/`EN`); serta indikator `Sisa Kata: X/Y` dan tombol sekunder **Reset Riwayat Kata** di Lobi Offline & Online Host.
+
 ## [3.29.0] - 2026-12-21
 ### Fixed & Changed (Scroll Mobile Tekno Chess, Standarisasi Subheader & Konsistensi Bahasa ID/EN)
 - **Perbaikan Scroll Mobile (`public/games/tekno-chess/styles.css` & 25 `public/games/*/index.html`):** Mengaktifkan scroll vertikal mulus (`overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y`), padding mobile ringkas, serta tombol CTA Mulai *sticky* di bawah menu `tekno-chess` agar selalu terjangkau pada `360x800`; memperluas aturan `#tg-mobile-viewport-fix` pada seluruh 25 game ke `@media (max-height: 640px), (max-width: 640px)` agar menu dalam iframe `64dvh` tidak terpotong.

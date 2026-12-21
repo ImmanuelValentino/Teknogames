@@ -1,4 +1,4 @@
 :HL["/games/_next/static/css/c01fcdb6af07c77a.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"manage-games","h":96,"c":"$Q2"}]]
-0:{"b":"Uw2__snvnsCgA20bVrUj4","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"27NIw4ZZQfaf8G2OlVM56","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
