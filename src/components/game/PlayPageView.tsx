@@ -53,7 +53,7 @@ export default function PlayPageView({
     <div className="pt-6 space-y-6">
       {/* Navigasi Breadcrumb */}
       <nav
-        aria-label="Jejak navigasi"
+        aria-label={lang === "en" ? "Breadcrumb" : "Jejak navigasi"}
         className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-300"
       >
         <Link

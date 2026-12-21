@@ -1,3 +1,13 @@
+### 2026-12-21 - Perbaikan Scroll Mobile (Tekno Chess & 25 Game) + Sinkronisasi i18n ID/EN
+- **Folder Game:** `public/games/tekno-chess`, `public/games/undercover`, dan seluruh 25 `public/games/*/index.html`
+- **Deskripsi:** Memperbaiki scroll menu `tekno-chess` di layar mobile `360x800` (scroll vertikal mulus + tombol Mulai *sticky* + padding ringkas), memperluas aturan scroll menu `#tg-mobile-viewport-fix` di 25 game ke `@media (max-height: 640px), (max-width: 640px)`, serta menyinkronkan penuh teks header, subheader, kesulitan (`Mudah/Taktis/Master`), timer, dan tombol dengan toggle `ID`/`EN` portal (`LANG_CHANGE` + `teknogame-lang`).
+- **Fitur Utama:**
+  - [x] Scroll mobile mulus & tombol Mulai selalu terjangkau di `360x800`
+  - [x] Sinkronisasi penuh `ID` <-> `EN` pada `tekno-chess` & `undercover` tanpa bahasa campur aduk
+  - [x] Terverifikasi 10/10 PASS di Chrome headless terisolasi (`360x800` & `1920x1080`)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-16 - Audit Viewport Portrait/Landscape Seluruh 25 Game
 - **Folder Game:** `public/games/*` (seluruh 25 game aktif)
 - **Deskripsi:** Penyeragaman `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">` tunggal (menghapus duplikasi viewport pada 3 build Pygbag), penambahan aturan CSS scroll vertikal modal/menu pada tinggi layar pendek (`max-height: 500px`, `max-height: 100dvh; overflow-y: auto`), dan injeksi listener `orientationchange` + `visualViewport.resize` untuk sinkronisasi ukuran kanvas/DPR saat beralih ke Landscape Fullscreen.

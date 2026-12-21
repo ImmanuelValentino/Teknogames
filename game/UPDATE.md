@@ -1,4 +1,9 @@
 # Update Game
+## [3.29.0] - 2026-12-21
+### Fixed & Changed (Scroll Mobile Tekno Chess, Standarisasi Subheader & Konsistensi Bahasa ID/EN)
+- **Perbaikan Scroll Mobile (`public/games/tekno-chess/styles.css` & 25 `public/games/*/index.html`):** Mengaktifkan scroll vertikal mulus (`overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y`), padding mobile ringkas, serta tombol CTA Mulai *sticky* di bawah menu `tekno-chess` agar selalu terjangkau pada `360x800`; memperluas aturan `#tg-mobile-viewport-fix` pada seluruh 25 game ke `@media (max-height: 640px), (max-width: 640px)` agar menu dalam iframe `64dvh` tidak terpotong.
+- **Standarisasi Subheader & Konsistensi Bahasa Penuh ID/EN (`dictionaries.ts`, `PlayPageView.tsx`, `tekno-chess`, `undercover`):** Menyelaraskan tombol `Layar Penuh Lanskap` (`ID`) / `Landscape Fullscreen` (`EN`), `aria-label` breadcrumb terlokalisasi, lokalisasi penuh `tekno-chess` (`Papan Taktis`/`Tactical Board`, `Mudah/Taktis/Master`, `Kilat 3m/Cepat 10m`, `Urungkan`, `Obrolan Room`), serta sinkronisasi `LANG_CHANGE` + `teknogame-lang` pada `undercover`.
+
 ## [3.28.1] - 2026-12-16
 ### Changed (Docs: Pembaruan Design.md Sesuai Desain Web Aktual)
 - **Pembaruan Dokumentasi Desain (`Design.md`):** Menyelaraskan seluruh isi `Design.md` dengan desain web aktual pada `globals.css` dan `src/components/`: token warna mode terang (`#fffafa`, `#e5d9d5`, `#101010`, merah brand `#d9141d`) & mode gelap (`#17181c`, `#202127`, `#292a31`, `#ff6b70`), tipografi `Segoe UI` / system-ui, susunan Navbar + Hero (`16px` section spacing, 2 kartu thumbnail bertumpuk), kartu katalog `3:2`, halaman bermain dengan Dual-Layer & Landscape Fullscreen, Modal Feedback, audit viewport 25 game, dan lokalisasi ID/EN.
