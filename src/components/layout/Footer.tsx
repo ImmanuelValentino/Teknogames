@@ -147,6 +147,8 @@ export default function Footer() {
             <div className="pt-1">
               <a
                 href={TEKNOTAMA_REF_URL}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="teknotama-cta footer-visit-link inline-flex min-h-11 items-center gap-1.5 rounded-full px-3 py-1.5 btn-sponsor-clean text-xs font-medium shadow-sm"
               >
                 <span>{t.footer.visitButton}</span>
@@ -174,6 +176,8 @@ export default function Footer() {
             </Link>
             <a
               href={TEKNOTAMA_REF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex items-center gap-1 text-[#ff6b70] hover:text-white transition-colors"
             >
               <span>PT Teknotama Prakarsa Mulia</span>

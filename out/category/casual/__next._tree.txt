@@ -1,5 +1,5 @@
-:HL["/games/_next/static/css/9b706465ca1b9f77.css","style"]
+:HL["/games/_next/static/css/6c27f5a47cafde40.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"category","t":"d","k":"casual","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"category","h":96,"c":"$Q2"}]]
-0:{"b":"7AwzMdRp-px4VloJ6qujR","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"js_B-9oUifS9lKJp4Jpbp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

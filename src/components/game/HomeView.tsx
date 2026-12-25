@@ -420,6 +420,8 @@ export default function HomePage() {
           </div>
           <a
             href={TEKNOTAMA_REF_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="teknotama-cta partner-service-link inline-flex min-h-11 items-center gap-2 rounded-full border px-3 sm:px-4 text-xs font-semibold transition-colors"
           >
             <span>{t.about.partnerButton}</span>
@@ -452,6 +454,8 @@ export default function HomePage() {
             <a
               key={service.title}
               href={TEKNOTAMA_REF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="partner-service-card group rounded-2xl border border-white/10 bg-white/[0.025] p-4 sm:p-5 transition-all duration-200 hover:border-[#d9141d]/50 hover:bg-white/[0.045] flex flex-col justify-between"
             >
               <div>
@@ -486,6 +490,8 @@ export default function HomePage() {
         <div className="relative z-10 w-full shrink-0 md:w-auto">
           <a
             href={TEKNOTAMA_REF_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="teknotama-cta inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold btn-sponsor-clean md:w-auto shadow-md"
           >
             <span>{t.about.partnerPanelButton}</span>

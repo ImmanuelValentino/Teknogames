@@ -12,6 +12,15 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.24.1] - 2026-12-25
+### Fixed & Docs (Pembersihan SEO, `SEO.md`, & Penyeragaman `_blank` Teknotama)
+- **Dokumentasi [SEO.md](SEO.md):**
+  - Menutup blok kode yang tidak tertutup di bagian 2E, menyelaraskan canonical beranda ke `https://teknotama.com/games/`, menambahkan kategori `game-mabar-online` di bagian 2C, membersihkan syntax markdown pada contoh `robots.txt`, serta mendokumentasikan batas meta description `<= 155` karakter, `playMode` JSON-LD, dan tracking event GA4 (`game_start`, `game_complete`).
+- **Pembersihan Aset & Penyeragaman Tautan ([games-editorial.ts](src/lib/games-editorial.ts), [Footer.tsx](src/components/layout/Footer.tsx), [HomeView.tsx](src/components/game/HomeView.tsx), `public/lembah-bromo`):**
+  - Menghapus folder yatim blacklist `public/lembah-bromo` dan hasil ekspornya di `out/lembah-bromo`.
+  - Mengubah teks hardcoded `"17+ Judul Unik"` / `"17+ Unique Titles"` di `games-editorial.ts` menjadi dinamis mengikuti `INITIAL_GAMES.length`.
+  - Menambahkan `target="_blank" rel="noopener noreferrer"` pada tautan `TEKNOTAMA_REF_URL` di `Footer.tsx` dan `HomeView.tsx` agar seragam dengan header.
+
 ## [3.24.0] - 2026-12-25
 ### Fixed & Improved (Mobile UX Tekno Tetris & Kompatibilitas Safari iOS / In-App Webview)
 - **Kontainer Iframe & Fullscreen Fallback ([src/components/game/GameFrame.tsx](src/components/game/GameFrame.tsx)):**

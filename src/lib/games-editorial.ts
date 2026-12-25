@@ -1,4 +1,7 @@
 import { GameCategory } from "@/types/game";
+import { INITIAL_GAMES } from "@/lib/games-data";
+
+const ACTIVE_GAME_COUNT = INITIAL_GAMES.length;
 
 export interface GameFaqItem {
   q: string;
@@ -1068,7 +1071,7 @@ const CATEGORY_EDITORIAL_ID: Record<GameCategory, CategoryEditorialContent> = {
       "Jelajahi seluruh katalog game web HTML5 buatan PT Teknotama Prakarsa Mulia dari kategori arkade cepat, olahraga stadion, puzzle logika, aksi pantai, hingga permainan pesta sosial.",
       "Setiap judul dirancang agar langsung berjalan mulus pada peramban desktop dan ponsel modern tanpa instalasi aplikasi maupun proses pendaftaran akun.",
     ],
-    highlights: ["17+ Judul Unik", "Tanpa Login & Gratis", "Simpan Rekor Otomatis"],
+    highlights: [`${ACTIVE_GAME_COUNT}+ Judul Unik`, "Tanpa Login & Gratis", "Simpan Rekor Otomatis"],
   },
   "game-mabar-online": {
     kicker: "Main Bareng Tanpa Download",
@@ -1143,7 +1146,7 @@ const CATEGORY_EDITORIAL_EN: Record<GameCategory, CategoryEditorialContent> = {
       "Browse Teknogames' entire free HTML5 library developed by PT Teknotama Prakarsa Mulia—spanning fast arcade action, sports duels, spatial puzzles, and group social games.",
       "Every title launches instantly inside modern mobile and desktop browsers with zero downloads or sign-up gates.",
     ],
-    highlights: ["17+ Unique Titles", "No Login Required", "Instant High Scores"],
+    highlights: [`${ACTIVE_GAME_COUNT}+ Unique Titles`, "No Login Required", "Instant High Scores"],
   },
   "game-mabar-online": {
     kicker: "Play Together in Browser",
