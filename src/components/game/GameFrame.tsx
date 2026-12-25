@@ -27,10 +27,26 @@ interface GameFrameProps {
   onOpenLeaderboard?: () => void;
 }
 
+type GtagWindow = Window & {
+  gtag?: (...args: unknown[]) => void;
+};
+
+function trackGameEvent(
+  eventName: "game_start" | "game_complete",
+  params: Record<string, string | number>
+) {
+  if (typeof window === "undefined") return;
+  const gtag = (window as GtagWindow).gtag;
+  if (typeof gtag === "function") {
+    gtag("event", eventName, params);
+  }
+}
+
 export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
   const { lang, t } = useTranslation();
   const containerRef = useRef<HTMLDivElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
+  const hasTrackedStartRef = useRef(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [isFavorite, setIsFavorite] = useState(false);
   const [showToast, setShowToast] = useState(false);
@@ -41,20 +57,39 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
     const favs = getLocalFavorites();
     setIsFavorite(favs.includes(game.id));
     addRecentGame(game.id);
+    hasTrackedStartRef.current = false;
   }, [game.id]);
 
   useEffect(() => {
     const handleMessage = (e: MessageEvent) => {
-      if (e.data && e.data.type === "GAME_OVER") {
+      if (e.origin && e.origin !== window.location.origin) return;
+      if (!e.data || typeof e.data !== "object") return;
+
+      const msgType = e.data.type;
+      if (
+        msgType === "GAME_OVER" ||
+        msgType === "teknogames_game_over" ||
+        msgType === "GAME_COMPLETE"
+      ) {
         const score = Number(e.data.score) || 0;
-        setLastScore(score);
-        saveLocalScore(game.id, score);
+        if (msgType === "GAME_OVER") {
+          setLastScore(score);
+          saveLocalScore(game.id, score);
+        } else if (score > 0) {
+          saveLocalScore(game.id, score);
+        }
+        trackGameEvent("game_complete", {
+          game_slug: game.slug,
+          game_category: game.category,
+          game_title: game.title,
+          score,
+        });
       }
     };
 
     window.addEventListener("message", handleMessage);
     return () => window.removeEventListener("message", handleMessage);
-  }, [game.id]);
+  }, [game.id, game.slug, game.category, game.title]);
 
   useEffect(() => {
     if (lastScore !== null) {
@@ -109,6 +144,7 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
   };
 
   const handleReload = () => {
+    hasTrackedStartRef.current = false;
     if (iframeRef.current) {
       iframeRef.current.src = iframeRef.current.src;
     }
@@ -160,7 +196,17 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
           src={gameSrc}
           title={game.title}
           loading="lazy"
-          onLoad={() => syncIframeLanguage(lang)}
+          onLoad={() => {
+            syncIframeLanguage(lang);
+            if (!hasTrackedStartRef.current) {
+              hasTrackedStartRef.current = true;
+              trackGameEvent("game_start", {
+                game_slug: game.slug,
+                game_category: game.category,
+                game_title: game.title,
+              });
+            }
+          }}
           className="w-full h-full border-0 select-none"
           allow="autoplay; fullscreen; pointer-lock"
           sandbox="allow-scripts allow-same-origin allow-pointer-lock"

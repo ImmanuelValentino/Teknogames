@@ -4,7 +4,11 @@ import ClientLayout from "@/components/layout/ClientLayout";
 import {
   GAME_BASE_PATH,
   SITE_URL,
+  getGamePortalUrl,
 } from "@/lib/site";
+import { INITIAL_GAMES } from "@/lib/games-data";
+
+const HOME_META_DESCRIPTION = `Mainkan ${INITIAL_GAMES.length}+ game online HTML5 gratis tanpa download di Teknogames. Tersedia game arkade, olahraga, puzzle, dan multiplayer di browser.`;
 
 export const viewport: Viewport = {
   width: "device-width",
@@ -20,8 +24,7 @@ export const metadata: Metadata = {
     default: "Teknogames - Game Online Gratis Tanpa Download",
     template: "%s | Teknogames",
   },
-  description:
-    "Mainkan 17+ game online HTML5 gratis tanpa download di Teknogames! Arcade, olahraga, puzzle, strategi & multiplayer ringan langsung dari browser.",
+  description: HOME_META_DESCRIPTION,
   authors: [{ name: "PT Teknotama Prakarsa Mulia", url: "https://teknotama.com" }],
   creator: "PT Teknotama Prakarsa Mulia",
   publisher: "PT Teknotama Prakarsa Mulia",
@@ -47,11 +50,10 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://teknotama.com/games/",
+    url: getGamePortalUrl(""),
     siteName: "Teknogames",
     title: "Teknogames - Game Online Gratis Tanpa Download",
-    description:
-      "Mainkan 17+ game HTML5 gratis: arcade, olahraga, puzzle, petualangan, aksi & kasual langsung di browser tanpa instalasi.",
+    description: HOME_META_DESCRIPTION,
     images: [
       {
         url: "https://teknotama.com/games/TeknoGame_logo_red.png",
@@ -62,8 +64,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Teknogames - Game Online Gratis Tanpa Download",
-    description:
-      "Mainkan 17+ game HTML5 gratis langsung di browser. Pilih arcade, olahraga, puzzle, petualangan, dan kasual.",
+    description: HOME_META_DESCRIPTION,
     images: ["https://teknotama.com/games/TeknoGame_logo_red.png"],
   },
 };
@@ -128,6 +129,20 @@ export default function RootLayout({
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://teknotama.com" />
+
+        {/* Normalisasi URL /games vs /games/ sebelum GA4 mencatat page_view */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try {
+              var p = window.location.pathname;
+              if (p === "/games") {
+                window.history.replaceState(null, "", "/games/" + window.location.search + window.location.hash);
+              } else if (p.length > 7 && p.indexOf("/games/") === 0 && p.charAt(p.length - 1) === "/") {
+                window.history.replaceState(null, "", p.replace(/\\/+$/, "") + window.location.search + window.location.hash);
+              }
+            } catch {}`,
+          }}
+        />
 
         {/* Google tag (gtag.js) - Tekno Game (G-BB3GKDLTSQ) */}
         <script

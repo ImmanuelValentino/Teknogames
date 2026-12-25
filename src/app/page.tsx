@@ -3,12 +3,13 @@ import HomeView from "@/components/game/HomeView";
 import { INITIAL_GAMES } from "@/lib/games-data";
 import { getGameAssetUrl, getGamePortalUrl } from "@/lib/site";
 
+const HOME_META_DESCRIPTION = `Mainkan ${INITIAL_GAMES.length}+ game online HTML5 gratis tanpa download di Teknogames. Tersedia game arkade, olahraga, puzzle, dan multiplayer di browser.`;
+
 export const metadata: Metadata = {
   title: {
     absolute: "Teknogames - Game Online Gratis Tanpa Download",
   },
-  description:
-    "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
+  description: HOME_META_DESCRIPTION,
   alternates: {
     canonical: getGamePortalUrl(""),
   },
@@ -18,8 +19,7 @@ export const metadata: Metadata = {
     url: getGamePortalUrl(""),
     siteName: "Teknogames",
     title: "Teknogames - Game Online Gratis Tanpa Download",
-    description:
-      "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
+    description: HOME_META_DESCRIPTION,
     images: [
       {
         url: getGameAssetUrl("/TeknoGame_logo_red.png"),
@@ -30,8 +30,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Teknogames - Game Online Gratis Tanpa Download",
-    description:
-      "Mainkan 17+ game web HTML5 gratis tanpa download di Teknogames! Pilihan game arcade, olahraga, puzzle, strategi & multiplayer langsung di browser.",
+    description: HOME_META_DESCRIPTION,
     images: [getGameAssetUrl("/TeknoGame_logo_red.png")],
   },
 };

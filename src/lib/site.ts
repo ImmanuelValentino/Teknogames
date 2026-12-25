@@ -44,3 +44,12 @@ export function getGameThumbnailUrl(slug: string, fallbackPath?: string): string
   }
   return getGameAssetUrl(fallbackPath || "/TeknoGame_logo_red.png");
 }
+
+export function formatMetaDescription(text: string, maxLength = 155): string {
+  const clean = text.replace(/\s+/g, " ").trim();
+  if (clean.length <= maxLength) return clean;
+  const slice = clean.slice(0, maxLength - 3);
+  const lastSpace = slice.lastIndexOf(" ");
+  const cut = lastSpace > 0 ? slice.slice(0, lastSpace) : slice;
+  return `${cut.replace(/[\s,.;:!?-]+$/, "")}...`;
+}

@@ -7,7 +7,11 @@ import {
   getGameBySlug,
   INITIAL_GAMES,
 } from "@/lib/games-data";
-import { getGamePortalPath, getGamePortalUrl, getGameThumbnailUrl } from "@/lib/site";
+import {
+  formatMetaDescription,
+  getGamePortalUrl,
+  getGameThumbnailUrl,
+} from "@/lib/site";
 import { getGameEditorial } from "@/lib/games-editorial";
 import PlayPageView from "@/components/game/PlayPageView";
 
@@ -35,8 +39,11 @@ export async function generateMetadata({
   }
 
   const seoTitle = `Main ${game.title} Gratis`;
-  const rawDesc = `${game.description} Mainkan langsung di browser tanpa instalasi di Teknogames.`;
-  const seoDesc = rawDesc.length > 158 ? `${rawDesc.slice(0, 155).trimEnd()}...` : rawDesc;
+  const withSuffix = `${game.description} Main gratis di browser Teknogames.`;
+  const seoDesc =
+    withSuffix.length <= 155
+      ? withSuffix
+      : formatMetaDescription(game.description, 155);
   const thumbUrl = getGameThumbnailUrl(game.slug, game.thumbnailUrl);
 
   return {

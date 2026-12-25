@@ -12,6 +12,17 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.23.0] - 2026-12-25
+### Changed & Added (Perbaikan SEO Teknis & Tracking GA4 Key Events)
+- **H1 Beranda & Meta Description Dinamis ([src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [src/components/game/GameHero.tsx](src/components/game/GameHero.tsx), [src/lib/site.ts](src/lib/site.ts), [src/app/layout.tsx](src/app/layout.tsx), [src/app/page.tsx](src/app/page.tsx), [src/app/play/[slug]/page.tsx](src/app/play/[slug]/page.tsx), [src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx)):**
+  - Memperbarui H1 beranda menjadi dinamis bermuatan kata kunci utama (`Main 22+ Game Online Gratis Tanpa Download di Teknogames` / versi EN) dengan tetap mempertahankan tepat 1 tag `<h1>` dan proporsi desain hero.
+  - Memperbarui meta description beranda dari angka statis `"17+ game"` menjadi dinamis `${INITIAL_GAMES.length}+ game` (134 karakter), serta menambahkan helper `formatMetaDescription` berbasis batas kata agar seluruh 22 halaman game (termasuk `werewolf`, `undercover`, `tetris`) dan 7 halaman kategori memiliki panjang <= 155 karakter tanpa terpotong di tengah kata.
+- **Schema JSON-LD, Konsistensi URL & Key Events GA4 ([src/lib/games-editorial.ts](src/lib/games-editorial.ts), [src/app/layout.tsx](src/app/layout.tsx), [src/components/game/GameFrame.tsx](src/components/game/GameFrame.tsx)):**
+  - Mengoreksi `playMode` Werewolf (ID & EN) dari `SinglePlayer` menjadi `MultiPlayer` agar konsisten dengan game multipemain lainnya (`undercover`, `cahik`, `garuda-penalty`, `smash-badminton`).
+  - Menambahkan skrip normalisasi trailing slash (`window.history.replaceState`) sebelum `gtag('config', 'G-BB3GKDLTSQ')` untuk menyatukan kunjungan `/games` dan `/games/` serta sub-rute di GA4 dan canonical.
+  - Memasang pengiriman custom event GA4 `game_start` (saat iframe game selesai dimuat) dan `game_complete` (saat `postMessage` `GAME_OVER`, `teknogames_game_over`, atau `GAME_COMPLETE` diterima) beserta parameter `game_slug`, `game_category`, `game_title`, dan `score`.
+  - Dokumen SDD tercatat di `docs/specs/seo-ga4-optimization/`.
+
 ## [3.22.0] - 2026-12-25
 ### Added & Changed (Kategori Game Mabar Online & Tab Baru Tautan Header Teknotama)
 - **Kategori Baru Game Mabar Online ([src/types/game.ts](src/types/game.ts), [src/lib/games-data.ts](src/lib/games-data.ts), [src/components/game/HomeView.tsx](src/components/game/HomeView.tsx), [src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx), [src/components/game/CategoryView.tsx](src/components/game/CategoryView.tsx)):**

@@ -43,7 +43,7 @@ export default function GameHero({ featuredGames }: GameHeroProps) {
           {/* Kolom Kiri: Headline & CTA PlayForge Style */}
           <div className="lg:col-span-7 xl:col-span-8 space-y-4">
             <div className="space-y-2">
-              <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl xl:text-[4rem] font-extrabold uppercase tracking-tight text-white leading-[1.05]">
+              <h1 className="font-heading text-3xl sm:text-4xl lg:text-5xl xl:text-[3.25rem] font-extrabold uppercase tracking-tight text-white leading-[1.08]">
                 {t.hero.title1}
                 <br />
                 <span className="text-[#d9141d]">
