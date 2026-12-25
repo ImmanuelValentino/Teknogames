@@ -246,7 +246,7 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
     ],
   },
   "werewolf": {
-    playMode: "SinglePlayer",
+    playMode: "MultiPlayer",
     storyOverview: [
       "Werewolf: Malam & Desa mengadaptasi permainan papan deduksi sosial klasik ke format satu perangkat praktis tanpa membutuhkan kartu fisik. Cocok dimainkan bersama keluarga, teman sekampus, atau rekan kantor saat istirahat.",
       "Sistem secara otomatis mengacak peran tersembunyi (Warga Desa, Werewolf, hingga peran penyelidik) dan memandu pergantian fase Malam dan Siang lengkap dengan alur diskusi maupun pemungutan suara.",
@@ -793,7 +793,7 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
     ],
   },
   "werewolf": {
-    playMode: "SinglePlayer",
+    playMode: "MultiPlayer",
     storyOverview: [
       "Werewolf: Night & Village brings the beloved social bluffing party experience to a single zero-card browser setup—ideal for hangouts, study breaks, and team icebreakers.",
       "Built-in moderator automation deals balanced villager, investigator, and hidden werewolf roles across smooth Day debate and Night phase transitions.",
@@ -1070,6 +1070,15 @@ const CATEGORY_EDITORIAL_ID: Record<GameCategory, CategoryEditorialContent> = {
     ],
     highlights: ["17+ Judul Unik", "Tanpa Login & Gratis", "Simpan Rekor Otomatis"],
   },
+  "game-mabar-online": {
+    kicker: "Main Bareng Tanpa Download",
+    title: "Koleksi Game Mabar Online Gratis di Browser",
+    paragraphs: [
+      "Cari game mabar online gratis tanpa download bareng teman tongkrongan atau di Discord? Teknogames menghadirkan pilihan game party dan duel seru mulai dari Werewolf, Undercover, CAHIK Cindaku Arena, hingga duel 2 pemain di Garuda Penalty dan Smash Badminton.",
+      "Cukup buka link game langsung dari browser HP atau laptop, buat room atau main bergiliran dalam satu perangkat, tanpa perlu instal aplikasi tambahan.",
+    ],
+    highlights: ["Mabar Online & 2P Lokal", "Cocok untuk Discord & Nongkrong", "Gratis Tanpa Download"],
+  },
   arcade: {
     kicker: "Uji Kecepatan Refleks",
     title: "Koleksi Game Arkade Cepat di Browser",
@@ -1135,6 +1144,15 @@ const CATEGORY_EDITORIAL_EN: Record<GameCategory, CategoryEditorialContent> = {
       "Every title launches instantly inside modern mobile and desktop browsers with zero downloads or sign-up gates.",
     ],
     highlights: ["17+ Unique Titles", "No Login Required", "Instant High Scores"],
+  },
+  "game-mabar-online": {
+    kicker: "Play Together in Browser",
+    title: "Free Online Multiplayer & Party Browser Games",
+    paragraphs: [
+      "Play free online multiplayer and local 2-player games with friends directly in your browser—featuring Werewolf, Undercover, CAHIK Cindaku Arena, Garuda Penalty, and Smash Badminton.",
+      "Share a room code over Discord or pass one device around with zero app downloads required.",
+    ],
+    highlights: ["Online Rooms & 2P Duels", "Discord-Friendly Party Games", "Zero Installation"],
   },
   arcade: {
     kicker: "Fast Reflex Loops",

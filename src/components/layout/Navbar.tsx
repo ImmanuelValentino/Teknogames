@@ -277,6 +277,8 @@ export default function Navbar() {
             </button>
             <a
               href={TEKNOTAMA_REF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="teknotama-cta hidden min-h-11 items-center gap-1.5 rounded-full px-3.5 text-xs font-semibold shadow-sm transition sm:inline-flex btn-sponsor"
             >
               <span>teknotama.com</span>
@@ -368,6 +370,8 @@ export default function Navbar() {
           <div className="pt-2">
             <a
               href={TEKNOTAMA_REF_URL}
+              target="_blank"
+              rel="noopener noreferrer"
                 className="teknotama-cta flex min-h-11 w-full items-center justify-between rounded-full px-4 py-2.5 text-xs font-semibold shadow-md btn-sponsor"
             >
               <span>{t.nav.visitTeknotama}</span>

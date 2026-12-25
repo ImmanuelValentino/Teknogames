@@ -1,5 +1,6 @@
 export type GameCategory =
   | "all"
+  | "game-mabar-online"
   | "arcade"
   | "adventure"
   | "puzzle"
@@ -15,6 +16,7 @@ export interface Game {
   title: string;
   description: string;
   category: GameCategory;
+  additionalCategories?: GameCategory[];
   thumbnailUrl: string;
   gamePath: string; // URL /path to index.html (e.g. /games/nusantara-runner/index.html)
   playCount: number;

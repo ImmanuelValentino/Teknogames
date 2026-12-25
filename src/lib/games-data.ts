@@ -2,6 +2,7 @@ import { Game, CategoryInfo, GameCategory } from "@/types/game";
 
 export const CATEGORIES: CategoryInfo[] = [
   { id: "all", label: "Semua Permainan", icon: "Gamepad2", colorClass: "bg-red-600" },
+  { id: "game-mabar-online", label: "Game Mabar Online", icon: "Users", colorClass: "bg-[#d9141d]" },
   { id: "arcade", label: "Arkade", icon: "Gamepad", colorClass: "bg-rose-600" },
   { id: "adventure", label: "Petualangan", icon: "Compass", colorClass: "bg-[#d9141d]" },
   { id: "puzzle", label: "Teka-teki", icon: "Puzzle", colorClass: "bg-rose-600" },
@@ -169,6 +170,7 @@ export const INITIAL_GAMES: Game[] = [
     title: "Werewolf: Malam & Desa",
     description: "Permainan deduksi sosial legendaris! Temukan Werewolf di antara warga desa atau mangsa penduduk saat malam tiba.",
     category: "casual",
+    additionalCategories: ["game-mabar-online"],
     thumbnailUrl: "/games/werewolf/preview.png",
     gamePath: "/games/werewolf/index.html",
     playCount: 8940,
@@ -240,6 +242,7 @@ export const INITIAL_GAMES: Game[] = [
     title: "Undercover: Classified Dossier",
     description: "Permainan deduksi kata dan penyamaran agen rahasia untuk 4-20 pemain secara online maupun pass-and-play.",
     category: "casual",
+    additionalCategories: ["game-mabar-online"],
     thumbnailUrl: "/games/undercover/preview.png",
     gamePath: "/games/undercover/index.html",
     playCount: 1200,
@@ -275,6 +278,7 @@ export const INITIAL_GAMES: Game[] = [
     title: "Garuda Penalty: Adu Penalti Nusantara",
     description: "Adu penalti dramatis di stadion Gelora malam hari! Taklukkan 3 babak turnamen melawan kiper AI progresif atau duel lokal 2 pemain.",
     category: "sports",
+    additionalCategories: ["game-mabar-online"],
     thumbnailUrl: "/games/garuda-penalty/preview.png",
     gamePath: "/games/garuda-penalty/index.html",
     playCount: 1850,
@@ -294,6 +298,7 @@ export const INITIAL_GAMES: Game[] = [
     title: "Smash Badminton: Istora Clash",
     description: "Duel bulu tangkis 2D cepat ala Istora Senayan! Padukan pukulan Lob jauh, Dropshot tipis di net, dan Jumping Smash melawan AI atau 2 pemain.",
     category: "sports",
+    additionalCategories: ["game-mabar-online"],
     thumbnailUrl: "/games/smash-badminton/preview.png",
     gamePath: "/games/smash-badminton/index.html",
     playCount: 1640,
@@ -354,6 +359,7 @@ export const INITIAL_GAMES: Game[] = [
     title: "CAHIK: Cindaku Arena",
     description: "Jelajahi Desa Cindaku secara real-time multiplayer! Ungkap siapa Cindaku di antara warga, gunakan kemampuan peran malam hari, dan selamatkan kampung.",
     category: "action",
+    additionalCategories: ["game-mabar-online"],
     thumbnailUrl: "/games/cahik/preview.png",
     gamePath: "/games/cahik/index.html",
     playCount: 950,
@@ -443,11 +449,19 @@ export function getGameBySlug(slug: string): Game | undefined {
   return INITIAL_GAMES.find((g) => g.slug === slug);
 }
 
+export function matchesCategory(game: Game, category: string): boolean {
+  if (!category || category === "all") return true;
+  return (
+    game.category === category ||
+    Boolean(game.additionalCategories?.includes(category as GameCategory))
+  );
+}
+
 export function getGamesByCategory(category: string): Game[] {
   if (!category || category === "all") {
     return INITIAL_GAMES;
   }
-  return INITIAL_GAMES.filter((g) => g.category === category);
+  return INITIAL_GAMES.filter((g) => matchesCategory(g, category));
 }
 
 export function searchGames(query: string): Game[] {

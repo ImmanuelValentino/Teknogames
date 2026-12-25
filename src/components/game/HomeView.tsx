@@ -20,7 +20,7 @@ import GameCard from "@/components/game/GameCard";
 const GoogleAdSlot = dynamic(() => import("@/components/ads/GoogleAdSlot"), {
   ssr: false,
 });
-import { CATEGORIES, INITIAL_GAMES } from "@/lib/games-data";
+import { CATEGORIES, INITIAL_GAMES, matchesCategory } from "@/lib/games-data";
 import { GameCategory, Game } from "@/types/game";
 import { getLocalScores, getLocalFavorites } from "@/lib/local-storage";
 import { fetchGameOrder, getCachedGameOrder } from "@/lib/cms-supabase";
@@ -183,7 +183,7 @@ export default function HomePage() {
   const displayGames =
     selectedCategory === "all"
       ? games
-      : games.filter((g) => g.category === selectedCategory);
+      : games.filter((g) => matchesCategory(g, selectedCategory));
 
   return (
     <div className="pt-5 sm:pt-8">

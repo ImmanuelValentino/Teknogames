@@ -93,7 +93,15 @@ export default function CategoryView({
       ) : (
         <GameGrid
           games={games}
-          title={lang === "en" ? `${catLabel} Games` : `Permainan ${catLabel}`}
+          title={
+            categoryId === "game-mabar-online"
+              ? lang === "en"
+                ? "Online Multiplayer Games"
+                : "Koleksi Game Mabar Online"
+              : lang === "en"
+                ? `${catLabel} Games`
+                : `Permainan ${catLabel}`
+          }
         />
       )}
 

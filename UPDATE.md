@@ -12,6 +12,15 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.22.0] - 2026-12-25
+### Added & Changed (Kategori Game Mabar Online & Tab Baru Tautan Header Teknotama)
+- **Kategori Baru Game Mabar Online ([src/types/game.ts](src/types/game.ts), [src/lib/games-data.ts](src/lib/games-data.ts), [src/components/game/HomeView.tsx](src/components/game/HomeView.tsx), [src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx), [src/components/game/CategoryView.tsx](src/components/game/CategoryView.tsx)):**
+  - Menambahkan kategori `game-mabar-online` (`Game Mabar Online` / `Online Multiplayer`) beserta properti `additionalCategories` dan helper `matchesCategory()` untuk 5 game (`werewolf`, `undercover`, `cahik`, `garuda-penalty`, `smash-badminton`) tanpa menghapusnya dari kategori asal (`casual`, `action`, `sports`).
+  - Menambahkan ikon SVG `Users` ([CategoryIcon.tsx](src/components/game/CategoryIcon.tsx)), token warna tema ([globals.css](src/app/globals.css)), label i18n ID/EN ([dictionaries.ts](src/lib/i18n/dictionaries.ts)), konten editorial SEO ID/EN ([games-editorial.ts](src/lib/games-editorial.ts)), serta prarender statis `out/category/game-mabar-online.html` dan pendaftaran otomatis ke `out/sitemap.xml`.
+- **Tautan Header Teknotama Tab Baru ([src/components/layout/Navbar.tsx](src/components/layout/Navbar.tsx)):**
+  - Menambahkan `target="_blank" rel="noopener noreferrer"` pada tombol `teknotama.com` di header kanan atas (desktop dan drawer mobile) agar membuka situs utama Teknotama di tab baru tanpa menutup Teknogames.
+  - Dokumen SDD tercatat di `docs/specs/game-mabar-online/` (`spec.md`, `plan.md`, `tasks.md`).
+
 ## [3.21.0] - 2026-12-11
 ### Added (Fitur Feedback Pengguna & Lapor Bug via Web3Forms)
 - **Komponen Modal Feedback ([src/components/FeedbackModal.tsx](src/components/FeedbackModal.tsx), [src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [.env.example](.env.example)):**

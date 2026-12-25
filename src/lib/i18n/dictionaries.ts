@@ -1,4 +1,7 @@
 import { GameCategory } from "@/types/game";
+import { INITIAL_GAMES } from "@/lib/games-data";
+
+const ACTIVE_GAME_COUNT = INITIAL_GAMES.length;
 
 export interface GameTranslation {
   title?: string;
@@ -30,6 +33,7 @@ export const idDictionary = {
   },
   categories: {
     all: "Semua Permainan",
+    "game-mabar-online": "Game Mabar Online",
     arcade: "Arkade",
     adventure: "Petualangan",
     puzzle: "Teka-teki",
@@ -38,8 +42,8 @@ export const idDictionary = {
     sports: "Olahraga",
   } as Record<GameCategory, string>,
   hero: {
-    title1: "Petualangan Baru",
-    title2: "Dimulai Di Sini.",
+    title1: `Main ${ACTIVE_GAME_COUNT}+ Game Online Gratis`,
+    title2: "Tanpa Download di Teknogames",
     subtitlePrefix: "Temukan aneka game web HTML5 gratis berkualitas persembahan resmi",
     subtitleSuffix: "Main langsung bersama teman tanpa instalasi.",
     ctaPrimary: "Jelajahi Permainan",
@@ -476,6 +480,7 @@ export const enDictionary: Dictionary = {
   },
   categories: {
     all: "All Games",
+    "game-mabar-online": "Online Multiplayer",
     arcade: "Arcade",
     adventure: "Adventure",
     puzzle: "Puzzle",
@@ -484,8 +489,8 @@ export const enDictionary: Dictionary = {
     sports: "Sports",
   },
   hero: {
-    title1: "A New Adventure",
-    title2: "Starts Right Here.",
+    title1: `Play ${ACTIVE_GAME_COUNT}+ Free Online Games`,
+    title2: "No Download on Teknogames",
     subtitlePrefix: "Discover quality free HTML5 web games proudly presented by",
     subtitleSuffix: "Play instantly with friends with zero installation.",
     ctaPrimary: "Explore Games",

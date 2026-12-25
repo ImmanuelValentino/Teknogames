@@ -741,6 +741,12 @@ aside[aria-label="Iklan Bawah Layar"] div.border-dashed[class*="bg-white"] [clas
   --category-icon-on-dark: #86efac;
 }
 
+.category-icon-game-mabar-online {
+  --category-icon-light: #d9141d;
+  --category-icon-dark: #fda4af;
+  --category-icon-on-dark: #fda4af;
+}
+
 .category-icon {
   color: var(--category-icon-light);
 }

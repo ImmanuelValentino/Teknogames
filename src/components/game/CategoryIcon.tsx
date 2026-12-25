@@ -4,6 +4,7 @@ import {
   Dumbbell,
   Gamepad2,
   Puzzle,
+  Users,
   Zap,
   type LucideIcon,
 } from "lucide-react";
@@ -11,6 +12,7 @@ import { GameCategory } from "@/types/game";
 
 const icons: Record<GameCategory, LucideIcon> = {
   all: Gamepad2,
+  "game-mabar-online": Users,
   arcade: Gamepad2,
   adventure: Compass,
   puzzle: Puzzle,
