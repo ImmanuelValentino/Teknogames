@@ -53,8 +53,8 @@ export default function PlayPageView({
     <div className="pt-6 space-y-6">
       {/* Navigasi Breadcrumb */}
       <nav
-        aria-label="Jejak navigasi"
-        className="flex items-center gap-2 text-xs font-medium text-slate-300"
+        aria-label={lang === "en" ? "Breadcrumb" : "Jejak navigasi"}
+        className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-slate-300"
       >
         <Link
           href="/"
@@ -77,7 +77,7 @@ export default function PlayPageView({
 
       {/* Tata Letak Gameplay */}
       <div className="grid grid-cols-1 xl:grid-cols-4 gap-6">
-        <div className="xl:col-span-3 space-y-6">
+        <div className="xl:col-span-3 min-w-0 space-y-6">
           <GameFrame game={game} />
 
           {/* Kartu Informasi & Panduan Kendali */}
@@ -251,10 +251,10 @@ export default function PlayPageView({
         </div>
 
         {/* Sidebar Kanan: Companion Ad & Sponsor Card */}
-        <div className="xl:col-span-1 flex flex-col items-center space-y-6 self-start xl:sticky xl:top-20 xl:items-start">
+        <div className="xl:col-span-1 min-w-0 flex flex-col items-center space-y-6 self-start xl:sticky xl:top-20 xl:items-start">
           <AdCompanion />
 
-          <div className="w-[300px] rounded-2xl card-natural p-5 space-y-2.5">
+          <div className="w-full max-w-[300px] rounded-2xl card-natural p-5 space-y-2.5">
             <span className="text-[10px] uppercase font-semibold text-[#d9141d] tracking-wider">
               {t.play.sponsorBadge}
             </span>

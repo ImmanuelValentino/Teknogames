@@ -39,6 +39,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "kapal-feri",
     slug: "kapal-feri",
+    preferredOrientation: "landscape",
     title: "Kapal Feri: Island Hopper",
     description: "Kemudikan kapal penyeberangan antar pulau Merak - Bakauheni. Arungi ombak dan sandar di dermaga!",
     category: "adventure",
@@ -77,6 +78,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "becak-drift",
     slug: "becak-drift",
+    preferredOrientation: "landscape",
     title: "Becak Drift: Malioboro Rush",
     description: "Ngebut meliuk di lorong Malioboro & Keraton Jogja! Lakukan drifting tajam, hindari andong, dan jemput turis!",
     category: "arcade",
@@ -113,6 +115,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "layangan-sanur",
     slug: "layangan-sanur",
+    preferredOrientation: "landscape",
     title: "Layangan Sanur: Wind Battle",
     description: "Adu tarik-ulur benang layangan bebean di pantai Bali! Potong benang lawan tanpa membuat benang sendiri putus!",
     category: "action",
@@ -149,6 +152,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "pasar-terapung",
     slug: "pasar-terapung",
+    preferredOrientation: "landscape",
     title: "Pasar Terapung: Fruit Catch",
     description: "Geser perahu jukung di Sungai Martapura Banjarmasin! Tangkap buah-buahan segar nusantara & hindari batu sungai!",
     category: "arcade",
@@ -167,6 +171,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "werewolf",
     slug: "werewolf",
+    preferredOrientation: "landscape",
     title: "Werewolf: Malam & Desa",
     description: "Permainan deduksi sosial legendaris! Temukan Werewolf di antara warga desa atau mangsa penduduk saat malam tiba.",
     category: "casual",
@@ -239,6 +244,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "undercover",
     slug: "undercover",
+    preferredOrientation: "landscape",
     title: "Undercover: Classified Dossier",
     description: "Permainan deduksi kata dan penyamaran agen rahasia untuk 4-20 pemain secara online maupun pass-and-play.",
     category: "casual",
@@ -275,6 +281,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "garuda-penalty",
     slug: "garuda-penalty",
+    preferredOrientation: "landscape",
     title: "Garuda Penalty: Adu Penalti Nusantara",
     description: "Adu penalti dramatis di stadion Gelora malam hari! Taklukkan 3 babak turnamen melawan kiper AI progresif atau duel lokal 2 pemain.",
     category: "sports",
@@ -295,6 +302,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "smash-badminton",
     slug: "smash-badminton",
+    preferredOrientation: "landscape",
     title: "Smash Badminton: Istora Clash",
     description: "Duel bulu tangkis 2D cepat ala Istora Senayan! Padukan pukulan Lob jauh, Dropshot tipis di net, dan Jumping Smash melawan AI atau 2 pemain.",
     category: "sports",
@@ -333,6 +341,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "ashes-of-oakhaven",
     slug: "ashes-of-oakhaven",
+    preferredOrientation: "landscape",
     title: "Ashes of Oakhaven: The Hollow Crown",
     description: "Petualangan Action RPG 2D gelap di reruntuhan Oakhaven! Kuasai tebasan pedang, dodge roll slow-mo, skill Ash Cleave, dan kalahkan para bos.",
     category: "adventure",
@@ -356,6 +365,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "cahik",
     slug: "cahik",
+    preferredOrientation: "landscape",
     title: "CAHIK: Cindaku Arena",
     description: "Jelajahi Desa Cindaku secara real-time multiplayer! Ungkap siapa Cindaku di antara warga, gunakan kemampuan peran malam hari, dan selamatkan kampung.",
     category: "action",
@@ -378,6 +388,7 @@ export const INITIAL_GAMES: Game[] = [
   {
     id: "mech-protocol-overdrive",
     slug: "mech-protocol-overdrive",
+    preferredOrientation: "landscape",
     title: "Mech Protocol: Overdrive",
     description: "Bertahan hidup dari gelombang robot musuh dengan 5 pilihan Mech, 12 senjata dasar, 8 evolusi ultimate, upgrade permanen Hangar Armory, dan 3 sektor pertempuran!",
     category: "action",
@@ -397,33 +408,11 @@ export const INITIAL_GAMES: Game[] = [
       touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
     },
   },
-  // 21. Night Market Defender (Action / Nusantara Defense)
-  {
-    id: "nightmarket-defender",
-    slug: "nightmarket-defender",
-    title: "Night Market Defender",
-    description: "Lindungi gerobak pasar malam dari serangan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter unik dan racik upgrade kuliner Nusantara.",
-    category: "action",
-    thumbnailUrl: "/games/nightmarket-defender/preview.png",
-    gamePath: "/games/nightmarket-defender/index.html",
-    playCount: 1180,
-    likesCount: 185,
-    rating: 4.9,
-    featured: true,
-    badge: "BARU",
-    controlsGuide: {
-      keyboard: [
-        "A / D atau Panah Kiri/Kanan : Bergerak",
-        "Spasi : Serang | E : Aktifkan Skill Karakter",
-        "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
-      ],
-      touch: "Direkomendasikan di PC/Laptop dengan keyboard",
-    },
-  },
   // 22. Dervish (Action / Geometric Arena & Roguelite)
   {
     id: "dervish",
     slug: "dervish",
+    preferredOrientation: "landscape",
     title: "Dervish",
     description: "Pertarungan arena geometris berkecepatan tinggi dengan mode Roguelite dan Arena! Kuasai sprint, slide momentum, skill Q, serta kombinasi senjata primer dan sekunder.",
     category: "action",
@@ -441,6 +430,121 @@ export const INITIAL_GAMES: Game[] = [
         "Mouse : Bidik & Serang | Scroll : Zoom Kamera",
       ],
       touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+    },
+  },
+  // 23. Tekno Chess (Puzzle / Strategy Board Game)
+  {
+    id: "tekno-chess",
+    slug: "tekno-chess",
+    preferredOrientation: "landscape",
+    title: "Tekno Chess",
+    description: "Catur klasik bertema taktis modern dengan 3 mode lengkap: lawan AI 3 level, 2 pemain lokal (Auto-Flip), dan duel Online kode room 6 digit!",
+    category: "puzzle",
+    thumbnailUrl: "/games/tekno-chess/preview.png",
+    gamePath: "/games/tekno-chess/index.html",
+    playCount: 1680,
+    likesCount: 255,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik Bidak lalu Klik Petak Tujuan (Tap-to-Move)",
+        "Gunakan tombol Undo (Vs AI/2P), Putar Papan, Tawar Seri, Menyerah, & Room Chat",
+      ],
+      touch: "Ketuk bidak untuk melihat sorotan langkah sah, lalu ketuk petak tujuan",
+    },
+  },
+  // 24. Tekno Block Blast (Puzzle / Cyber Neon Block Puzzle)
+  {
+    id: "tekno-block-blast",
+    slug: "tekno-block-blast",
+    title: "Tekno Block Blast",
+    description: "Susun balok neon di papan 8x8 tanpa gravitasi! Raih kombo multi-clear di Classic & Stage Mode dengan Auto-Save otomatis dan Kode Simpan luring.",
+    category: "puzzle",
+    thumbnailUrl: "/games/tekno-block-blast/preview.png",
+    gamePath: "/games/tekno-block-blast/index.html",
+    playCount: 1920,
+    likesCount: 290,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Seret balok dari tray ke papan 8x8 (atau klik balok lalu klik petak tujuan)",
+        "Gunakan ikon Backup untuk menyalin/memuat Kode Simpan (TBB-...) antar perangkat",
+      ],
+      touch: "Seret balok ke papan 8x8 (otomatis terangkat di atas jari) atau ketuk pilih lalu ketuk papan",
+    },
+  },
+  // 25. Angkringan Game (Action / Nusantara Cart Defense)
+  {
+    id: "angkringan-game",
+    slug: "angkringan-game",
+    preferredOrientation: "landscape",
+    title: "Angkringan Game: Penjaga Pasar Malam",
+    description: "Pertahankan gerobak angkringan dari serbuan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter, racik upgrade kuliner, dengan akun lokal ber-password.",
+    category: "action",
+    thumbnailUrl: "/games/angkringan-game/preview.png",
+    gamePath: "/games/angkringan-game/index.html",
+    playCount: 980,
+    likesCount: 155,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "A / D atau Panah Kiri/Kanan : Bergerak",
+        "Spasi : Serang | E : Aktifkan Skill Karakter",
+        "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+      ],
+      touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+    },
+  },
+  // 26. Tekno Fruit Split (Casual / Precision Fruit Slicing)
+  {
+    id: "fruit-split",
+    slug: "fruit-split",
+    preferredOrientation: "any",
+    title: "Tekno Fruit Split",
+    description: "Potong 10 jenis buah asimetris menjadi dua bagian sama berat (50:50)! Uji akurasi potonganmu hingga 1 desimal di Endless Mode dan Challenge 10 Ronde.",
+    category: "casual",
+    thumbnailUrl: "/games/fruit-split/preview.png",
+    gamePath: "/games/fruit-split/index.html",
+    playCount: 1150,
+    likesCount: 180,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Tarik Mouse melewati buah, lalu lepas untuk memotong",
+        "Klik lagi setelah hasil muncul untuk langsung lanjut ke buah berikutnya",
+      ],
+      touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
+    },
+  },
+  // 27. Tekno Fruit Ninja: Christmas Edition (Arcade / Holiday Fruit Slicing)
+  {
+    id: "fruit-christmas",
+    slug: "fruit-christmas",
+    preferredOrientation: "any",
+    title: "Tekno Fruit Ninja: Christmas Edition",
+    description: "Tebas buah bertopi Santa, Candy Cane, dan Gingerbread di malam bersalju! Aktifkan Kado Santa & Kristal Es, raih Combo 3+, dan hindari bom Natal di Mode Classic & Blitz 60 detik.",
+    category: "arcade",
+    thumbnailUrl: "/games/fruit-christmas/preview.png",
+    gamePath: "/games/fruit-christmas/index.html",
+    playCount: 1290,
+    likesCount: 210,
+    rating: 4.9,
+    featured: true,
+    badge: "BARU",
+    controlsGuide: {
+      keyboard: [
+        "Klik & Geser Mouse cepat melintasi buah untuk menebas dengan pedang es",
+        "Potong 3 buah atau lebih sekaligus untuk memicu Christmas & Jolly Combo",
+      ],
+      touch: "Geser jari cepat melintasi buah di layar, hindari bom hiasan Natal berduri",
     },
   },
 ];

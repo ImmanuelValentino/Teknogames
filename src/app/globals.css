@@ -1545,3 +1545,13 @@ html[data-theme="dark"] .partner-panel a.teknotama-cta:focus-visible {
 html[data-theme="dark"] ::-webkit-scrollbar-track {
   background: #17181c;
 }
+
+.game-frame-container {
+  touch-action: manipulation;
+  overscroll-behavior: contain;
+}
+
+body.game-fullscreen-active {
+  overflow: hidden !important;
+  overscroll-behavior: none;
+}

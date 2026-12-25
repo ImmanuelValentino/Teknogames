@@ -1,0 +1,188 @@
+<title>Night Market Defender Storyboard</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: night-market lantern strip header, then a grid of storyboard frames (16:9 pixel panel + shot sheet) grouped by act */
+:root{
+  --bg:#f3eee6; --paper:#fffaf2; --ink:#231c2e; --muted:#6c6278; --line:#d9cfc2;
+  --lantern:#d9522b; --gold:#c8961c; --night:#231c36;
+  --audrey:#e66e3c; --hyorie:#5aaae6; --april:#4fa76d; --richardo:#b39a2c;
+  --display:"Pixelify Sans",ui-monospace,monospace;
+  --body:"Atkinson Hyperlegible",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#17131f; --paper:#211b2c; --ink:#efe8f5; --muted:#a79cb4; --line:#3a3148;
+  --lantern:#f07a4f; --gold:#e8b94a; color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17131f; --paper:#211b2c; --ink:#efe8f5; --muted:#a79cb4; --line:#3a3148;
+  --lantern:#f07a4f; --gold:#e8b94a; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font:15px/1.55 var(--body)}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:16px;padding-block:28px 64px}
+header h1{font:700 clamp(30px,5vw,48px)/1.05 var(--display);margin:0;text-wrap:balance;color:var(--ink)}
+header p{max-width:65ch;color:var(--muted);margin:10px 0 0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;font:12px var(--mono)}
+.meta span{border:1px solid var(--line);padding:3px 8px;border-radius:3px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:24px}
+.who{background:var(--paper);border:1px solid var(--line);padding:12px;display:flex;gap:12px;align-items:center}
+.who canvas{width:48px;height:75px;image-rendering:pixelated;flex:none}
+.who b{font:700 17px var(--display)} .who small{display:block;color:var(--muted);font-size:12.5px}
+.act{margin-top:44px}
+.act h2{font:700 24px var(--display);margin:0 0 4px;display:flex;gap:10px;align-items:baseline}
+.act h2 em{font:600 12px var(--mono);font-style:normal;color:var(--lantern);letter-spacing:.08em;text-transform:uppercase}
+.act>p{color:var(--muted);margin:0 0 16px;max-width:70ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.frame{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.frame canvas{width:100%;aspect-ratio:16/9;display:block;image-rendering:pixelated;border-bottom:1px solid var(--line);max-width:100%}
+.sheet{padding:12px 14px 14px;display:grid;gap:6px}
+.top{display:flex;justify-content:space-between;gap:8px;font:600 12px var(--mono);color:var(--muted)}
+.top .no{color:var(--lantern)}
+.sheet h3{font:700 16px var(--body);margin:0}
+.sheet dl{margin:0;display:grid;grid-template-columns:62px 1fr;gap:3px 8px;font-size:13.5px}
+.sheet dt{font:600 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.05em;padding-top:2px}
+.sheet dd{margin:0;min-width:0}
+q{font-style:italic}
+footer{margin-top:48px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:14px}
+</style>
+
+<div class="wrap">
+<header>
+  <h1>Night Market Defender</h1>
+  <p>Storyboard Level 1 — Pinggir Jalan Kota. Arah art: pixel art pasar malam tradisional bernuansa hangat. Gerobak kayu beroda di bawah pohon beringin, lampu gantung dan pelita, gentong tanah liat, lantai bata, palet cokelat tanah. Karakter chibi dengan outline gelap. Empat pedagang pasar malam bertahan dari serbuan hantu sampai fajar. Panel disusun sesuai alur game di <code>main.py</code>: login → menu → pilih karakter → 3 wave → toko resep → menang atau kalah.</p>
+  <div class="meta"><span>Resolusi 960×540</span><span>Pixel art gaya RPG</span><span>Side-scroller, musuh dari kanan</span><span>20 panel</span></div>
+  <div class="cast" id="cast"></div>
+</header>
+<main id="acts"></main>
+<footer>Stat karakter dan musuh diambil dari <code>player.py</code>, <code>enemies.py</code>, <code>spawner.py</code>, dan <code>economy.py</code>. Gambar panel adalah thumbnail kasar; durasi adalah perkiraan untuk cutscene/animatic.</footer>
+</div>
+
+<script>
+const C={audrey:[230,110,60],hyorie:[90,170,230],april:[110,210,140],richardo:[210,190,90],
+pocong:[235,235,225],kunti:[200,70,150],genderuwo:[110,70,50],nenek:[150,150,180]};
+const rgb=a=>`rgb(${a})`;
+const CAST=[
+ ['audrey','Audrey','Racik Sate · Melee Brawler','HP 120 · DMG 18 · jangkauan 70'],
+ ['hyorie','Hyorie','Barista Wedang · Ranged','HP 90 · DMG 26 · lempar wedang'],
+ ['april','April','Cleaner · Knockback','HP 110 · DMG 10 · speed 5 · dorong 30px'],
+ ['richardo','Richardo','Kasir/Trapper · Support','HP 100 · pasang jebakan, slow 40%'],
+];
+// --- pixel drawing: 160x90 logical grid rendered at 2x so outlines can be half-cells ---
+// Art direction: RPG-style pixel art (dark outlines, pastel palette, detailed shopfronts, chibi characters), lit for night.
+const OL='#1e1a2e';
+function px(g,x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function ob(g,x,y,w,h,c){px(g,x-.5,y-.5,w+1,h+1,OL);px(g,x,y,w,h,c)}
+function shadow(g,x,y,w){g.fillStyle='rgba(20,16,40,.35)';g.beginPath();g.ellipse(x,y,w,1.5,0,0,7);g.fill()}
+function glow(g,x,y,r,a=.22){const gr=g.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,`rgba(255,190,100,${a})`);gr.addColorStop(1,'rgba(255,190,100,0)');g.fillStyle=gr;g.fillRect(x-r,y-r,2*r,2*r)}
+const HAIR={audrey:'#7a3a1c',hyorie:'#22263a',april:'#4a3220',richardo:'#3a3a3a'};
+const SHADE={audrey:'#b8502a',hyorie:'#3d7fb0',april:'#3f8f5c',richardo:'#a08a3a'};
+function person(g,x,y,k,f=1){const c=rgb(C[k]),h=HAIR[k];
+ shadow(g,x+5,y+20.5,5.5);
+ ob(g,x+2.5,y+16,2,4,'#3b3550');ob(g,x+5.5,y+16,2,4,'#3b3550');
+ ob(g,x+1.5,y+9.5,7,7,c);px(g,x+1.5,y+15,7,1.5,SHADE[k]);px(g,x+4.5,y+9.5,1,5.5,'rgba(255,255,255,.25)');
+ ob(g,x,y,10,9.5,'#f6d2b0');
+ px(g,x-.5,y-1.5,11,4,OL);px(g,x,y-1,10,3.5,h);px(g,x,y+2,1.5,4,h);px(g,x+8.5,y+2,1.5,4,h);
+ const e1=f>0?x+5:x+2,e2=f>0?x+7.5:x+4.5;px(g,e1,y+4.5,1,2,OL);px(g,e2,y+4.5,1,2,OL);
+ px(g,e1-1,y+6.8,1.5,.8,'#f0a0a0');px(g,e2+.5,y+6.8,1.5,.8,'#f0a0a0');
+ if(k==='audrey'){px(g,x,y+1,10,1.5,'#d8463a');const sx=f>0?x+9:x-5;px(g,sx,y+12,6,.6,'#c89060');ob(g,sx+1.5,y+11.3,1.5,1.5,'#8a4a22');ob(g,sx+3.8,y+11.3,1.5,1.5,'#8a4a22')}
+ if(k==='hyorie'){ob(g,f>0?x+9.5:x-3.5,y+11,3,3,'#f4efe6');px(g,f>0?x+10.5:x-2.5,y+9,.6,1.5,'rgba(255,255,255,.6)')}
+ if(k==='april'){px(g,f>0?x+10:x-1.5,y+4,1,13,'#b8894a');ob(g,f>0?x+9:x-2.5,y+17,3,3,'#e6c35a');px(g,x+1,y-1,8,1.2,'#e6c35a')}
+ if(k==='richardo'){ob(g,f>0?x+9.5:x-3,y+11,2.5,3.5,'#fffbe8');px(g,f>0?x+10:x-2.5,y+12,1.5,.5,'#999');ob(g,x+.5,y-2,9,2,'#2f5f9a');px(g,f>0?x+9:x-2,y-.5,3,1,'#2f5f9a')}}
+function ghost(g,x,y,k){
+ if(k==='pocong'){shadow(g,x+5,y+20,5);ob(g,x+2.5,y-1,5,3,'#ece9e2');ob(g,x,y+2,10,17,'#ece9e2');px(g,x+7.5,y+2,2.5,17,'#cfcbc2');ob(g,x+2.5,y+4.5,5,4.5,'#3a3030');px(g,x+3.5,y+6,1,1,'#ff3b3b');px(g,x+5.5,y+6,1,1,'#ff3b3b');px(g,x,y+11,10,.8,OL);px(g,x+4,y-2,2,1,OL)}
+ if(k==='kunti'){shadow(g,x+5,y+23,6);ob(g,x,y+6,10,16,'#f2eef4');px(g,x+7.5,y+6,2.5,16,'#d6cfe0');ob(g,x-1,y-1,12,12,'#18121c');px(g,x-1,y+11,2,9,'#18121c');px(g,x+9,y+11,2,9,'#18121c');ob(g,x+2.5,y+2,5,6,'#e2dbe6');px(g,x+3.5,y+4,1,1.5,'#d22');px(g,x+5.5,y+4,1,1.5,'#d22');px(g,x+3.5,y+6.5,3,.6,'#7a2030');px(g,x,y+20,10,2,rgb(C.kunti))}
+ if(k==='genderuwo'){shadow(g,x+8,y+24.5,10);ob(g,x-2.5,y+8,3,10,'#5a3828');ob(g,x+15.5,y+8,3,10,'#5a3828');ob(g,x,y,16,24,rgb(C.genderuwo));for(let i=0;i<10;i++)px(g,x+1+(i*5)%14,y+3+(i*7)%19,1,1.5,'#8a5a40');ob(g,x+3,y+4,3,2,'#ff5030');ob(g,x+10,y+4,3,2,'#ff5030');px(g,x+5,y+9,6,1,'#f0e0c0');glow(g,x+8,y+5,8,.15)}
+ if(k==='nenek'){shadow(g,x+5,y+20.5,6);ob(g,x+2,y-3,6,3,'#c8c8d4');ob(g,x+1,y,8,7.5,'#e4d6c4');px(g,x+1,y,8,2,'#c8c8d4');px(g,x+3,y+3.5,1,1,OL);px(g,x+6,y+3.5,1,1,OL);ob(g,x,y+7.5,10,12.5,rgb(C.nenek));px(g,x,y+13,10,1,'#7a7aa0');ob(g,x+10,y+9,4,4,'#4fa0c8');px(g,x+12,y+8,4,.8,'#4fa0c8')}}
+const CARTS=[[40,'#8a2e2a','SATE'],[80,'#2f4660','WEDANG'],[120,'#6a2a3a','GORENGAN']];
+function cart(g,x,ground,col,name){
+ px(g,x-11,ground-29,1,14,'#4a3222');px(g,x+10,ground-29,1,14,'#4a3222');
+ ob(g,x-13,ground-32,26,3.5,col);px(g,x-13,ground-29,26,.8,'rgba(0,0,0,.35)');
+ for(let j=0;j<6;j++){px(g,x-10+j*4,ground-28,1,1,'#ffd890');glow(g,x-9.5+j*4,ground-27.5,4,.18)}
+ ob(g,x-7,ground-26,14,4,'#e8d6a8');txt(g,name,x,ground-23,'#3a2418',2.8);
+ ob(g,x-12,ground-17,24,7,'#7a5234');px(g,x-12,ground-17,24,1.2,'#a8764a');px(g,x-12,ground-12.5,24,.6,'#5a3a24');
+ for(let j=0;j<5;j++)ob(g,x-9+j*4.2,ground-19.5,2.6,2.2,['#c87a3a','#e8e0d0','#6a9a50','#d8a040','#a0582a'][j]);
+ g.fillStyle='#2a1c16';g.beginPath();g.arc(x+6,ground-8,3.2,0,7);g.fill();g.strokeStyle='#8a6040';g.lineWidth=.6;g.stroke();px(g,x+5.7,ground-10.5,.6,5,'#8a6040');
+ glow(g,x,ground-16,14,.14)}
+function market(g,ground=72,dim=0){
+ px(g,0,0,160,90,'#120d10');
+ px(g,0,24,160,ground-24,'#1f1618');
+ const leaf=['#16241a','#1e3222','#284030'];
+ for(let i=0;i<46;i++){g.fillStyle=leaf[i%3];g.beginPath();g.arc((i*23)%176-8,(i*13)%20-3,6+(i%4)*2,0,7);g.fill()}
+ for(let i=0;i<16;i++){g.fillStyle=leaf[i%3];g.beginPath();g.arc(i<8?(i*5)%16:160-(i*5)%16,12+(i%8)*3,7,0,7);g.fill()}
+ ob(g,3,16,8,ground-16,'#3a2a20');ob(g,149,16,8,ground-16,'#3a2a20');
+ for(let i=0;i<7;i++){px(g,12+i*2.5,14,.5,10+(i*7)%14,'#33241a');px(g,146-i*2.5,14,.5,8+(i*5)%16,'#33241a')}
+ px(g,0,ground-6,160,96-ground,'#3a2a20');
+ for(let y=ground,r=0;y<90;y+=4,r++)for(let x=(r%2)*4-4;x<160;x+=8)px(g,x+.4,y+.4,7.2,3.2,r%2?'#4a3426':'#45301f');
+ CARTS.forEach(([x,col,name])=>cart(g,x,ground-6,col,name));
+ g.strokeStyle='#0c0808';g.lineWidth=.5;g.beginPath();for(let x=10;x<=150;x+=1){const y=26+9*(1-((x-80)/70)**2);x===10?g.moveTo(x,y):g.lineTo(x,y)}g.stroke();
+ for(let x=14;x<=146;x+=8){const y=26.5+9*(1-((x-80)/70)**2);px(g,x-.5,y,1.2,1.4,'#ffd890');glow(g,x,y+.6,6,.2)}
+ [[1,ground-7,'#8c4a30'],[8,ground-5,'#7a4028'],[151,ground-6,'#8c4a30']].forEach(([x,y,c])=>{ob(g,x,y,5,5,c);px(g,x+1,y-1,3,1,c);px(g,x+1,y+1,1,2,'rgba(255,255,255,.15)')});
+ [[22,ground-2],[138,ground-2]].forEach(([x,y])=>{ob(g,x,y-2,1.6,2.4,'#c89040');px(g,x+.4,y-3.2,.8,1,'#ffb050');glow(g,x+.8,y-2.5,10,.25)});
+ if(dim){g.fillStyle=`rgba(10,6,8,${dim})`;g.fillRect(0,0,160,90)}}
+function hud(g,hp=1,coins=0,wave=1){ob(g,4,4,40,4,'#401818');px(g,4,4,40*hp,4,'#46c864');px(g,4,4,40*hp,1,'#8ae89a');
+ ob(g,49,3.5,22,5.5,'#2a2440');txt(g,'◎ '+coins,60,7.9,'#ffd250',4.5);ob(g,118,3.5,38,5.5,'#2a2440');txt(g,'WAVE '+wave+'/3',137,7.9,'#fff',4.5)}
+function txt(g,s,x,y,c='#fff',sz=8){g.font=`bold ${sz}px monospace`;g.textAlign='center';g.fillStyle=OL;g.fillText(s,x+.5,y+.5);g.fillStyle=c;g.fillText(s,x,y);g.textAlign='left'}
+function box(g,x,y,w,h,c='#2a2440',b='#ffd250'){px(g,x-.5,y-.5,w+1,h+1,OL);px(g,x,y,w,h,b);px(g,x+1,y+1,w-2,h-2,c);px(g,x+1,y+1,w-2,1,'rgba(255,255,255,.12)')}
+function proj(g,x,y,c){ob(g,x,y,3,2,c);px(g,x-3,y+.5,3,1,'rgba(255,255,255,.35)')}
+
+const ACTS=[
+{id:'I',name:'Pembuka',desc:'Membangun suasana pasar malam yang ramai, lalu tiba-tiba sunyi.',frames:[
+ {t:'Pasar malam ramai',shot:'Wide · pan kanan',dur:'5 dtk',d:g=>{market(g);person(g,14,52,'audrey');person(g,54,52,'hyorie');person(g,94,52,'april');person(g,134,52,'richardo',-1)},
+  vis:'Deretan gerobak kayu di bawah pohon beringin, diterangi untaian lampu dan pelita. Keempat pedagang sibuk melayani pembeli.',aud:'Musik gamelan-lo-fi pelan, keramaian, desis sate.',dlg:''},
+ {t:'Lampu berkedip',shot:'Medium · statis',dur:'3 dtk',d:g=>{market(g,72,.45);person(g,74,52,'richardo');txt(g,'...',79,44,'#ffd250',8)},
+  vis:'Untaian lampu dan pelita padam satu per satu. Richardo menghitung uang di meja kasir lalu berhenti.',aud:'Musik berhenti mendadak. Angin.',dlg:'Richardo: <q>Lho, kok sepi?</q>'},
+ {t:'Pocong pertama',shot:'Close-up · zoom in',dur:'3 dtk',d:g=>{market(g,72,.6);ghost(g,120,50,'pocong');ghost(g,140,50,'pocong');px(g,0,0,160,90,'rgba(120,0,0,.12)')},
+  vis:'Dari ujung kanan jalan muncul sosok putih terbungkus kain kafan, melompat-lompat mendekat.',aud:'SFX lompatan "tuk… tuk…".',dlg:''},
+ {t:'Bersiap bertahan',shot:'Two-shot · cepat',dur:'4 dtk',d:g=>{market(g,72,.35);person(g,40,52,'audrey');person(g,58,52,'april');person(g,22,52,'hyorie');person(g,76,52,'richardo');ghost(g,132,50,'kunti')},
+  vis:'Keempatnya mengambil alat dagang masing-masing sebagai senjata: tusuk sate, termos wedang, sapu, gulungan struk.',aud:'Sting musik naik.',dlg:'Audrey: <q>Lapak ini nggak boleh tutup sebelum subuh!</q>'},
+]},
+{id:'II',name:'Menu & pilih karakter',desc:'Layar yang dilalui pemain sebelum masuk level.',frames:[
+ {t:'Login',shot:'UI · layar penuh',dur:'—',d:g=>{market(g,72,.55);box(g,40,24,80,44);txt(g,'NAMA PEMAIN',80,38,'#ffd250',6);px(g,52,44,56,9,'#fff');txt(g,'MASUK',80,63,'#fff',6)},
+  vis:'Logo di atas latar pasar yang diblur. Input nama, tombol Masuk.',aud:'Loop musik menu.',dlg:''},
+ {t:'Menu utama',shot:'UI · layar penuh',dur:'—',d:g=>{market(g,72,.55);txt(g,'NIGHT MARKET',80,20,'#ffd250',9);txt(g,'DEFENDER',80,30,'#e2552c',9);['MAIN','CARA MAIN','KREDIT','KELUAR'].forEach((s,i)=>{box(g,55,38+i*12,50,10);txt(g,s,80,45+i*12,'#fff',5)})},
+  vis:'Empat tombol: Main, Cara Main, Kredit, Keluar (kembali ke login).',aud:'Hover: SFX "klik" koin.',dlg:''},
+ {t:'Pilih karakter',shot:'UI · empat kartu',dur:'—',d:g=>{px(g,0,0,160,90,'#1c1630');['audrey','hyorie','april','richardo'].forEach((k,i)=>{box(g,6+i*38,14,34,56,'#2a2244',i==0?'#ffd250':'#4a3c60');person(g,18+i*38,30,k)});txt(g,'PILIH PEDAGANG',80,10,'#ffd250',6);txt(g,'AUDREY · MELEE',80,82,'#fff',6)},
+  vis:'Empat kartu sejajar. Kartu yang dipilih diberi bingkai emas dan menampilkan role + HP + damage.',aud:'Tiap karakter bersuara satu kata saat dipilih.',dlg:'Audrey: <q>Sate siap!</q> · Hyorie: <q>Panas, awas.</q> · April: <q>Minggir!</q> · Richardo: <q>Bayar dulu.</q>'},
+]},
+{id:'III',name:'Wave 1 — Pocong & Kuntilanak',desc:'5 musuh, jeda spawn 1,4 dtk. Mengajarkan gerak dan serangan dasar.',frames:[
+ {t:'Masuk arena',shot:'Gameplay · wide',dur:'2 dtk',d:g=>{market(g);hud(g,1,0,1);person(g,30,52,'audrey');txt(g,'WAVE 1',80,40,'#ffd250',10)},
+  vis:'Kamera tetap. Tulisan WAVE 1 muncul di tengah lalu memudar. HUD: HP, koin, wave.',aud:'Gong pendek.',dlg:''},
+ {t:'Pocong melompat pelan',shot:'Gameplay',dur:'—',d:g=>{market(g);hud(g,.95,6,1);person(g,60,52,'audrey');px(g,70,58,10,1,'#fff8');ghost(g,76,50,'pocong');ghost(g,130,50,'pocong')},
+  vis:'Pocong (HP 70, lambat 1,0) mendekat. Audrey menebas jarak dekat; angka damage melayang.',aud:'SFX tebas + "puff" saat musuh hancur, koin berdenting.',dlg:''},
+ {t:'Kuntilanak menyerbu',shot:'Gameplay',dur:'—',d:g=>{market(g);hud(g,.8,10,1);person(g,40,52,'hyorie');proj(g,54,59,'#e8e0d0');proj(g,80,59,'#e8e0d0');ghost(g,104,48,'kunti');ghost(g,136,48,'kunti')},
+  vis:'Kuntilanak cepat (2,6) tapi rapuh (HP 30). Paling pas dihadapi Hyorie dengan lemparan wedang jarak jauh.',aud:'Tawa melengking "hihihi" saat spawn.',dlg:''},
+]},
+{id:'IV',name:'Wave 2 — Nenek Gayung',desc:'7 musuh, jeda 1,2 dtk. Musuh baru dengan serangan area.',frames:[
+ {t:'Nenek Gayung muncul',shot:'Gameplay · close',dur:'—',d:g=>{market(g);hud(g,.75,22,2);person(g,50,52,'april');ghost(g,92,52,'nenek');g.strokeStyle='#4fa0c8';g.beginPath();g.arc(97,64,24,0,7);g.stroke()},
+  vis:'Setiap 2 dtk ia menyiram air dalam radius 60 px (4 damage). Lingkaran biru tipis jadi telegraph.',aud:'SFX "byur" air.',dlg:'Nenek Gayung: <q>Mandi dulu, Nak!</q>'},
+ {t:'April mendorong mundur',shot:'Gameplay',dur:'—',d:g=>{market(g);hud(g,.7,30,2);person(g,60,52,'april');px(g,72,56,14,1,'#fff');ghost(g,94,52,'nenek');txt(g,'→',90,48,'#ffd250',8)},
+  vis:'Sapu April mendorong musuh 30 px keluar dari radius siramnya. Ini momen yang memperlihatkan kegunaan knockback.',aud:'SFX sapu "srek".',dlg:''},
+ {t:'Jebakan Richardo',shot:'Gameplay',dur:'—',d:g=>{market(g);hud(g,.8,34,2);person(g,30,52,'richardo');px(g,64,70,16,2,'#d2be5a');ghost(g,66,50,'pocong');ghost(g,100,48,'kunti');txt(g,'SLOW',72,46,'#d2be5a',5)},
+  vis:'Richardo menaruh jebakan di tanah. Musuh yang menginjaknya melambat 40% selama 6 dtk.',aud:'SFX mesin kasir "cring".',dlg:''},
+ {t:'Toko resep',shot:'UI · overlay',dur:'—',d:g=>{market(g,72,.6);box(g,24,16,112,58);txt(g,'WARUNG RESEP',80,27,'#ffd250',6);box(g,30,32,100,16,'#2a2244','#e2552c');txt(g,'Sambal Neraka +25% · 40',80,42,'#fff',5);box(g,30,52,100,16,'#2a2244','#8a5a2a');txt(g,'Kopi Jos +50% · 80',80,62,'#fff',5)},
+  vis:'Di jeda antar-wave pemain membuka toko. Koin dari musuh ditukar resep penambah damage, masing-masing hanya bisa dibeli sekali.',aud:'Musik jeda lebih tenang.',dlg:''},
+]},
+{id:'V',name:'Wave 3 — Genderuwo',desc:'9 musuh, semua jenis, jeda 1 dtk. Puncak level.',frames:[
+ {t:'Bumi bergetar',shot:'Gameplay · screen shake',dur:'2 dtk',d:g=>{market(g,72,.3);hud(g,.65,12,3);person(g,30,52,'audrey');ghost(g,120,46,'genderuwo');txt(g,'!',126,40,'#ff5030',10)},
+  vis:'Genderuwo (HP 110, damage 18) berjalan sangat lambat. Layar bergoyang setiap langkahnya.',aud:'SFX langkah berat, geraman rendah.',dlg:''},
+ {t:'Kepungan',shot:'Gameplay · wide',dur:'—',d:g=>{market(g);hud(g,.4,40,3);person(g,40,52,'hyorie');proj(g,54,59,'#e8e0d0');ghost(g,70,50,'pocong');ghost(g,86,48,'kunti');ghost(g,104,52,'nenek');ghost(g,124,46,'genderuwo')},
+  vis:'Semua jenis hantu datang bersamaan. HP bar memerah. Puncak ketegangan.',aud:'Musik naik tempo, perkusi kendang.',dlg:''},
+ {t:'Pukulan terakhir',shot:'Gameplay · slow-mo',dur:'1,5 dtk',d:g=>{market(g);hud(g,.3,48,3);person(g,96,52,'audrey');px(g,106,56,10,2,'#fff');ghost(g,112,46,'genderuwo');px(g,0,0,160,90,'rgba(255,240,200,.18)')},
+  vis:'Musuh terakhir tumbang. Waktu melambat sebentar, kilat putih.',aud:'Hit berat + hening sejenak.',dlg:''},
+]},
+{id:'VI',name:'Akhir',desc:'Dua kemungkinan hasil, lalu kembali ke menu.',frames:[
+ {t:'Level selesai — subuh',shot:'Wide · fade',dur:'5 dtk',d:g=>{const s=g.createLinearGradient(0,0,0,72);s.addColorStop(0,'#f2a65a');s.addColorStop(1,'#ffd9a0');g.fillStyle=s;g.fillRect(0,0,160,72);px(g,0,72,160,18,'#5a4a50');['audrey','hyorie','april','richardo'].forEach((k,i)=>person(g,44+i*18,52,k));txt(g,'LEVEL SELESAI',80,24,'#5a2a12',9)},
+  vis:'Langit berubah oranye. Keempat pedagang berdiri bersama. Tampil skor, koin, dan bonus bertahan hidup.',aud:'Azan subuh samar di kejauhan, musik kemenangan.',dlg:'April: <q>Ayo beres-beres. Besok buka lagi.</q>'},
+ {t:'Game over',shot:'UI · overlay',dur:'—',d:g=>{market(g,72,.75);person(g,70,62,'hyorie');px(g,70,70,10,2,'#222');txt(g,'LAPAK TUTUP',80,30,'#e2552c',10);txt(g,'Skor 214  ·  Tekan R',80,44,'#fff',6)},
+  vis:'Jika HP habis: layar gelap, skor akhir dan skor tertinggi dari save.json, pilihan main lagi atau ke menu.',aud:'Musik berhenti, satu nada sedih.',dlg:''},
+ {t:'Menu dengan skor tertinggi',shot:'UI',dur:'—',d:g=>{market(g,72,.55);txt(g,'NIGHT MARKET',80,26,'#ffd250',9);txt(g,'DEFENDER',80,36,'#e2552c',9);txt(g,'HIGH SCORE 214',80,54,'#fff',6)},
+  vis:'Kembali ke menu utama, skor tertinggi diperbarui.',aud:'Loop musik menu.',dlg:''},
+]},
+];
+
+const fix=c=>{c.width=320;c.height=180;const g=c.getContext('2d');g.imageSmoothingEnabled=false;g.scale(2,2);return g};
+const cast=document.getElementById('cast');
+CAST.forEach(([k,n,r,s])=>{const d=document.createElement('div');d.className='who';const c=document.createElement('canvas');c.width=32;c.height=50;const g=c.getContext('2d');g.scale(2,2);person(g,3,3,k);d.append(c);d.insertAdjacentHTML('beforeend',`<div><b style="color:var(--${k})">${n}</b><small>${r}</small><small>${s}</small></div>`);cast.append(d)});
+let n=0;const acts=document.getElementById('acts');
+ACTS.forEach(a=>{const s=document.createElement('section');s.className='act';s.innerHTML=`<h2><em>Babak ${a.id}</em>${a.name}</h2><p>${a.desc}</p>`;const gr=document.createElement('div');gr.className='grid';
+ a.frames.forEach(f=>{n++;const fr=document.createElement('article');fr.className='frame';const c=document.createElement('canvas');f.d(fix(c));fr.append(c);
+  fr.insertAdjacentHTML('beforeend',`<div class="sheet"><div class="top"><span class="no">Panel ${String(n).padStart(2,'0')}</span><span>${f.shot} · ${f.dur}</span></div><h3>${f.t}</h3><dl><dt>Visual</dt><dd>${f.vis}</dd><dt>Audio</dt><dd>${f.aud}</dd>${f.dlg?`<dt>Dialog</dt><dd>${f.dlg}</dd>`:''}</dl></div>`);gr.append(fr)});
+ s.append(gr);acts.append(s)});
+</script>

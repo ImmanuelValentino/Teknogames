@@ -584,34 +584,6 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       },
     ],
   },
-  "nightmarket-defender": {
-    playMode: "SinglePlayer",
-    storyOverview: [
-      "Night Market Defender adalah game aksi pertahanan 2D bergaya pixel-art Nusantara. Anda bertugas menjaga gerobak pasar malam dari serbuan makhluk mistis ikonik seperti Pocong, Kuntilanak, Nenek Gayung, hingga bos Genderuwo di tengah suasana malam yang mencekam.",
-      "Pilih satu dari 4 penjaga pasar (Audrey, Hyorie, April, atau Richardo) yang masing-masing punya animasi serangan dan skill khusus, lalu kumpulkan koin untuk membeli upgrade kuliner lokal seperti Jahe Hangat, Kopi Jos, Sambal Pedas, Wedang Uwuh, dan Ronde Kilat.",
-    ],
-    mechanicsGuide:
-      "Bergerak di sepanjang jalur pasar malam (A/D atau Panah) untuk menghadang musuh yang datang dari kiri dan kanan sebelum mereka merusak gerobak. Gunakan Spasi untuk serangan utama, tekan E saat skill siap untuk menyapu gelombang besar, serta pilih kartu upgrade (1/2/3) di sela gelombang.",
-    strategyTips: [
-      "Simpan tombol Skill (E) untuk momen saat Kuntilanak atau Genderuwo muncul bersamaan dengan gerombolan Pocong.",
-      "Prioritaskan upgrade daya serang (Sambal Pedas / Kopi Jos) di gelombang awal sebelum memperkuat ketahanan gerobak (Kuah Gerobak).",
-      "Perhatikan perubahan cuaca malam dan arah suara musuh agar sempat berpindah sisi menjaga gerobak.",
-    ],
-    faqs: [
-      {
-        q: "Siapa saja karakter yang bisa dimainkan di Night Market Defender?",
-        a: "Tersedia 4 karakter penjaga yaitu Audrey, Hyorie, April, dan Richardo dengan gaya serangan serta skill khusus masing-masing.",
-      },
-      {
-        q: "Apakah progres dan skor tersimpan di browser?",
-        a: "Ya, build web Night Market Defender berjalan mandiri tanpa server eksternal dan menyimpan progres Anda langsung di localStorage browser.",
-      },
-      {
-        q: "Bagaimana cara memilih upgrade saat jeda gelombang?",
-        a: "Tekan angka 1, 2, atau 3 (atau klik kartu upgrade yang muncul di layar) untuk memperkuat karakter maupun gerobak.",
-      },
-    ],
-  },
   "dervish": {
     playMode: "SinglePlayer",
     storyOverview: [
@@ -637,6 +609,146 @@ const GAME_EDITORIAL_ID: Record<string, GameEditorialContent> = {
       {
         q: "Apakah skor dan pengaturan tersimpan otomatis?",
         a: "Ya, skor tertinggi, preferensi audio, kamera, dan progres tutorial otomatis tersimpan di localStorage browser Anda.",
+      },
+    ],
+  },
+  "tekno-chess": {
+    playMode: ["SinglePlayer", "MultiPlayer"],
+    storyOverview: [
+      "Tekno Chess menghadirkan permainan catur klasik dalam antarmuka gelap bergaya Modern Tactical dengan bidak vektor Staunton berketajaman tinggi. Seluruh aturan resmi catur diterapkan secara penuh mulai dari validasi anti-skak diri sendiri, Rokade sisi Raja maupun Menteri, En Passant, promosi pion, hingga deteksi skakmat, seri pat, materi tidak cukup, aturan 50 langkah, dan pengulangan 3 kali.",
+      "Anda dapat memilih 3 mode utama tanpa perlu login: berlatih melawan mesin AI Minimax Alpha-Beta (Easy, Tactical, Master) lengkap dengan tombol Undo, bertanding 2 pemain pada 1 perangkat dengan fitur Auto-Flip papan 180 derajat, atau menantang teman lintas perangkat melalui room kode 6 digit waktu nyata lengkap dengan jam catur, tawar seri, dan Room Chat.",
+    ],
+    mechanicsGuide:
+      "Ketuk bidak Anda untuk menyorot seluruh petak langkah sah dan lingkaran target tangkapan, lalu ketuk petak tujuan. Pilih kontrol waktu Tanpa Timer, Blitz 3 Menit, atau Rapid 10 Menit sebelum memulai pertandingan; riwayat notasi SAN, bidak yang termakan, dan statistik kemenangan Vs AI tersimpan otomatis di browser.",
+    strategyTips: [
+      "Kuasai empat petak pusat papan (d4, d5, e4, e5) di fase pembukaan lalu segera amankan Raja dengan Rokade sebelum melancarkan serangan sayap.",
+      "Gunakan tombol Undo saat berlatih melawan AI level Tactical atau Master untuk mengevaluasi ulang variasi langkah taktis yang terlewat.",
+      "Pada kontrol waktu Blitz 3 Menit, pantau indikator jam catur dan prioritaskan langkah pengembangan aktif agar tidak kehabisan waktu di fase akhir.",
+    ],
+    faqs: [
+      {
+        q: "Apakah Tekno Chess mendukung Rokade, En Passant, dan Promosi Pion?",
+        a: "Ya, mesin catur Tekno Chess memvalidasi penuh Rokade (O-O dan O-O-O), tangkapan En Passant, modal pilihan Promosi Pion (Queen, Rook, Bishop, Knight), serta seluruh kondisi seri resmi.",
+      },
+      {
+        q: "Bagaimana cara main catur online bersama teman di Tekno Chess?",
+        a: "Pilih tab Online 6 Digit, klik Buat Kode 6 Digit, lalu bagikan 6 angka room tersebut ke lawan Anda agar langsung masuk dan bermain real-time tanpa login.",
+      },
+      {
+        q: "Apakah statistik melawan AI tersimpan otomatis?",
+        a: "Ya, rekor menang, seri, dan kalah Anda terhadap AI tersimpan otomatis di localStorage browser dan tampil langsung di menu utama.",
+      },
+    ],
+  },
+  "tekno-block-blast": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Block Blast membawa sensasi puzzle balok 8x8 bergaya Cyber Neon tanpa gravitasi langsung di peramban HP dan desktop. Setiap ronde menyajikan 3 balok pilihan dari Smart Piece Generator yang menjaga keseimbangan papan, lengkap dengan Ghost Snap Preview dan sorotan cahaya saat baris atau kolom siap meledak.",
+      "Tersedia dua mode permainan lengkap: Classic Mode untuk mengejar High Score tanpa batas serta Stage Mode (Adventure) dengan target permata khusus yang tersimpan permanen. Setiap langkah otomatis tersimpan di browser dan dapat dipindahkan ke perangkat lain menggunakan Kode Simpan luring (TBB-...) tanpa perlu login.",
+    ],
+    mechanicsGuide:
+      "Seret balok dari tray bawah ke petak kosong di papan 8x8 (atau ketuk balok lalu ketuk petak tujuan). Melengkapi baris horizontal maupun kolom vertikal secara bersamaan memicu bonus Multi-Clear dan Combo Streak beruntun hingga 3 langkah antar-clear, ditambah bonus +500 jika berhasil mengosongkan seluruh papan (All Clear).",
+    strategyTips: [
+      "Sisakan satu area kosong berukuran 3x3 di salah satu sudut papan agar balok besar 3x3 atau balok panjang 1x5 tidak membuat permainan cepat buntu.",
+      "Susun dua hingga tiga baris hampir penuh sekaligus sebelum meletakkan balok penutup untuk memicu ledakan Multi-Clear dan mempertahankan Combo Streak.",
+      "Gunakan tombol Backup di pojok atas secara berkala untuk menyalin Kode Simpan jika ingin melanjutkan High Score dan Stage di perangkat lain.",
+    ],
+    faqs: [
+      {
+        q: "Apakah progres Tekno Block Blast hilang jika halaman di-refresh?",
+        a: "Tidak. Papan 8x8, sisa 3 balok di tray, skor, kombo, dan progres Stage otomatis tersimpan di localStorage setiap kali Anda meletakkan balok.",
+      },
+      {
+        q: "Bagaimana cara memindahkan progres ke HP atau PC lain tanpa login?",
+        a: "Klik ikon Backup di header, salin Kode Simpan berformat TBB-..., lalu tempelkan kode tersebut di kolom Impor pada perangkat baru Anda.",
+      },
+      {
+        q: "Apakah balok di layar HP tertutup jempol saat diseret?",
+        a: "Tidak, saat diseret dengan sentuhan layar HP, posisi visual balok otomatis terangkat sekitar 60 piksel di atas titik jari agar pembidikan tetap presisi.",
+      },
+    ],
+  },
+  "angkringan-game": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Angkringan Game: Penjaga Pasar Malam adalah game aksi pertahanan 2D pixel-art bertema kuliner malam Nusantara. Lindungi gerobak angkringan dari gelombang Pocong, Kuntilanak, Nenek Gayung, hingga bos Genderuwo di tengah suasana malam yang mencekam.",
+      "Pilih satu dari 4 karakter penjaga (Audrey, Hyorie, April, atau Richardo), kumpulkan koin untuk meracik upgrade kuliner seperti Jahe Hangat, Kopi Jos, Sambal Pedas, dan Wedang Uwuh, serta simpan progres akun lokal ber-password langsung di perangkat Anda.",
+    ],
+    mechanicsGuide:
+      "Bergerak ke kiri dan kanan jalur pasar malam (A/D atau Panah) untuk menghadang musuh sebelum merusak gerobak. Tekan Spasi untuk menyerang, aktifkan Skill karakter dengan tombol E saat gelombang padat datang, dan pilih kartu upgrade (1/2/3) di setiap jeda gelombang.",
+    strategyTips: [
+      "Daftar akun lokal terlebih dahulu di tab DAFTAR dengan password minimal 6 karakter agar progres dan skor tersimpan terpisah di perangkat.",
+      "Simpan Skill (E) untuk menyapu gelombang campuran saat Kuntilanak atau Genderuwo muncul bersamaan.",
+      "Ambil upgrade daya serang lebih awal agar gelombang musuh cepat tumbang sebelum menyentuh gerobak angkringan.",
+    ],
+    faqs: [
+      {
+        q: "Bagaimana cara mendaftar akun di Angkringan Game?",
+        a: "Pada layar awal, pilih tab DAFTAR lalu masukkan username dan password minimal 6 karakter. Akun dan progres Anda disimpan secara lokal di browser perangkat ini.",
+      },
+      {
+        q: "Karakter apa saja yang tersedia untuk dimainkan?",
+        a: "Anda dapat memilih Audrey, Hyorie, April, atau Richardo yang masing-masing memiliki animasi serangan dan skill khusus berbeda.",
+      },
+      {
+        q: "Apakah game ini membutuhkan server eksternal untuk berjalan?",
+        a: "Tidak, versi web Angkringan Game berjalan mandiri di browser dengan penyimpanan akun dan progres lokal di localStorage.",
+      },
+    ],
+  },
+  "fruit-split": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Split adalah game kasual presisi yang menantang Anda membelah 10 jenis buah asimetris (Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, dan Jeruk) menjadi dua bagian sama berat (50:50).",
+      "Karena bentuk buah tidak simetris dan muncul dalam rotasi acak, titik tengah visual sering kali menipu. Setiap potongan dihitung secara akurat berdasarkan luas area potongan kedua sisi hingga 1 angka desimal.",
+    ],
+    mechanicsGuide:
+      "Tarik garis bidik putus-putus melewati buah lalu lepas untuk mengiris. Raih PERFECT (selisih <= 1.0%, +100 poin + bonus Combo), GREAT (<= 3.0%, +70), atau GOOD (<= 6.0%, +40). Pada ronde lanjutan muncul variasi target 40:60 dan 30:70.",
+    strategyTips: [
+      "Pada buah berbentuk mengerucut seperti Pir, Alpukat, atau Stroberi, geser garis potong sedikit lebih dekat ke bagian yang gemuk agar luas kedua sisi seimbang.",
+      "Untuk Pisang yang melengkung, potong melintang mengikuti lekukan tengah daripada garis lurus vertikal.",
+      "Perhatikan indikator Target di atas layar karena ronde lanjutan dapat berubah dari 50:50 menjadi 40:60 atau 30:70.",
+    ],
+    faqs: [
+      {
+        q: "Apa bedanya Mode Endless dan Challenge 10 Ronde?",
+        a: "Mode Endless memberi 3 nyawa untuk mengejar skor tertinggi selama mungkin, sedangkan Challenge 10 Ronde menguji rata-rata akurasi dari 10 buah beruntun untuk meraih Grade S, A, B, atau C.",
+      },
+      {
+        q: "Bagaimana cara kerja perhitungan persentase berat potongan?",
+        a: "Game membelah poligon buah secara geometris tepat mengikuti garis iris Anda dan menghitung luas eksak kedua potongan hingga 1 desimal (misal 49.6% vs 50.4%).",
+      },
+      {
+        q: "Apakah skor tertinggi dan akurasi terbaik tersimpan otomatis?",
+        a: "Ya, skor tertinggi dan akurasi terbaik otomatis tersimpan di localStorage browser dan tercatat pada Papan Skor portal.",
+      },
+    ],
+  },
+  "fruit-christmas": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas) menghadirkan aksi tebas buah cepat dalam suasana malam musim dingin bersalju lengkap dengan lampu Natal berkedip, garland hijau, dan aksesoris topi Santa pada setiap buah.",
+      "Tebas 10 variasi buah & suguhan Natal termasuk Semangka, Apel, Jeruk, Pisang, Stroberi, Kelapa, Kiwi, Ceri Natal, Candy Cane, dan Gingerbread sambil memanfaatkan Kado Santa (Frost Freeze / Frenzy) serta Kristal Es pembeku bom.",
+    ],
+    mechanicsGuide:
+      "Geser jari atau mouse dengan cepat untuk memotong buah yang terlontar dari bawah layar. Potong 3 buah atau lebih sekaligus dalam satu sapuan untuk memicu 3x Combo, Christmas Combo, dan Jolly Combo. Pilih Mode Classic (3 nyawa lonceng Natal) atau Mode Blitz (60 detik).",
+    strategyTips: [
+      "Tunggu sejenak hingga beberapa buah mencapai titik puncak lintasan agar bisa menebas 3 hingga 5 buah sekaligus dalam satu garis untuk bonus Combo besar.",
+      "Prioritaskan menebas Kado Santa untuk memicu Frost Freeze (gerak lambat) atau Frenzy hujan buah bebas bom.",
+      "Saat Kristal Es aktif, bom yang membeku aman untuk ditebas dan memberi tambahan poin.",
+    ],
+    faqs: [
+      {
+        q: "Apa perbedaan Mode Classic dan Mode Blitz di Fruit Slice Christmas?",
+        a: "Mode Classic memberi 3 nyawa lonceng Natal (jatuh buah mengurangi nyawa dan menebas bom tak beku langsung mengakhiri permainan), sedangkan Mode Blitz memberi waktu 60 detik untuk mengejar skor tertinggi tanpa kehilangan nyawa dari buah jatuh.",
+      },
+      {
+        q: "Apa fungsi Kado Santa dan Kristal Es?",
+        a: "Kado Santa memicu Frost Freeze (melambatkan waktu) atau Frenzy (hujan buah cepat tanpa bom), sedangkan Kristal Es membekukan seluruh bom selama beberapa detik agar aman disentuh.",
+      },
+      {
+        q: "Apakah rekor Classic dan Blitz tersimpan terpisah?",
+        a: "Ya, skor tertinggi Mode Classic dan Mode Blitz tersimpan otomatis di localStorage browser dan dikirim ke Papan Skor portal saat permainan berakhir.",
       },
     ],
   },
@@ -1023,25 +1135,6 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "Can I speed up combat waves?", a: "Yes, press TAB during a run to cycle between 1x, 2x, and 3x game speed." },
     ],
   },
-  "nightmarket-defender": {
-    playMode: "SinglePlayer",
-    storyOverview: [
-      "Night Market Defender is a 2D pixel-art Indonesian folklore action defense game. Protect the night market cart against waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo bosses across atmospheric night stages.",
-      "Choose among 4 unique defenders—Audrey, Hyorie, April, or Richardo—and power up with street-food upgrades like Jahe Hangat, Kopi Jos, Sambal Pedas, and Wedang Uwuh.",
-    ],
-    mechanicsGuide:
-      "Patrol both sides of the cart with A/D or Arrow keys, strike enemies with Space, unleash your character skill with E to clear dense waves, and pick upgrades with keys 1, 2, or 3.",
-    strategyTips: [
-      "Hold your E skill for multi-lane surges when Kuntilanak or Genderuwo arrive.",
-      "Invest in offense upgrades early so waves clear before reaching the cart.",
-      "Listen for directional audio cues and weather shifts to anticipate incoming enemies.",
-    ],
-    faqs: [
-      { q: "Which playable characters are available?", a: "You can play as Audrey, Hyorie, April, or Richardo, each with unique attacks and skills." },
-      { q: "Does Night Market Defender save progress offline?", a: "Yes, the browser build stores your progress locally in browser localStorage with no external server required." },
-      { q: "How do I pick upgrades between waves?", a: "Press 1, 2, or 3—or click an upgrade card—to boost your defender and cart." },
-    ],
-  },
   "dervish": {
     playMode: "SinglePlayer",
     storyOverview: [
@@ -1059,6 +1152,101 @@ const GAME_EDITORIAL_EN: Record<string, GameEditorialContent> = {
       { q: "Why does Space not slide when standing still?", a: "Sliding requires movement momentum—run in a direction first (hold Shift for extra distance), then press Space." },
       { q: "What modes are playable in Dervish?", a: "Dervish includes a Roguelite mode with classes and Essence, plus single-player Arena modes like Deathmatch and Battle Royale." },
       { q: "Are high scores and settings saved?", a: "Yes, high scores, audio preferences, and camera settings are saved automatically in browser localStorage." },
+    ],
+  },
+  "tekno-chess": {
+    playMode: ["SinglePlayer", "MultiPlayer"],
+    storyOverview: [
+      "Tekno Chess brings classic chess into a sleek Modern Tactical dark interface with crisp Staunton SVG pieces. Every official rule is enforced—full legal-move validation, Kingside and Queenside castling, En Passant, pawn promotion, checkmate, stalemate, insufficient material, 50-move rule, and threefold repetition.",
+      "Play across 3 full modes without registration: challenge the 3-tier Alpha-Beta AI (Easy, Tactical, Master) with Undo support, enjoy 2-player local pass-and-play with 180-degree Auto-Flip, or duel friends online using a temporary 6-digit room code with live clocks, draw offers, and Room Chat.",
+    ],
+    mechanicsGuide:
+      "Tap any piece to highlight legal destination dots and capture rings, then tap the target square. Choose No Timer, 3-Minute Blitz, or 10-Minute Rapid; SAN move history, captured pieces, and Vs AI win/draw/loss records are tracked automatically.",
+    strategyTips: [
+      "Control the central squares (d4, d5, e4, e5) early and castle promptly to keep your King safe.",
+      "Use Undo while practicing against Tactical or Master AI to test alternative lines after tactical mistakes.",
+      "In 3-Minute Blitz games, watch the chess clock closely and prioritize active piece development.",
+    ],
+    faqs: [
+      { q: "Does Tekno Chess support Castling, En Passant, and Promotion?", a: "Yes, castling (O-O / O-O-O), en passant captures, pawn promotion choices (Q/R/B/N), and all official draw conditions are fully supported." },
+      { q: "How do I play online with a friend?", a: "Open the Online 6-Digit tab, create a room to generate a 6-digit code, and share it with your opponent to join instantly without login." },
+      { q: "Are my Vs AI stats saved?", a: "Yes, your wins, draws, and losses against the AI are automatically stored in browser localStorage." },
+    ],
+  },
+  "tekno-block-blast": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Block Blast delivers crisp 8x8 Cyber Neon block puzzle action with zero gravity. Each round offers 3 pieces from a Smart Piece Generator alongside Ghost Snap Previews and glowing line-clear highlights before you drop.",
+      "Play endless Classic Mode for top scores or tackle Stage Mode with gem targets. Every placement auto-saves locally, and offline Save Codes (TBB-...) let you transfer progress across devices without an account.",
+    ],
+    mechanicsGuide:
+      "Drag blocks from the bottom tray onto the 8x8 grid (or tap-select then tap-place). Clearing multiple rows and columns at once triggers Multi-Clear blasts, Combo Streaks within 3 moves, and a +500 All Clear bonus.",
+    strategyTips: [
+      "Keep a 3x3 pocket open in one corner so bulky 3x3 blocks or 1x5 bars never trap your run.",
+      "Line up two or more near-complete rows or columns to trigger high-multiplier Multi-Clear combos.",
+      "Export your offline Save Code via the top Backup icon whenever you want to continue on another device.",
+    ],
+    faqs: [
+      { q: "Will refreshing the page erase my current board?", a: "No, your 8x8 grid, tray pieces, score, combo, and Stage progress auto-save after every move." },
+      { q: "How do I transfer my progress without logging in?", a: "Open the Backup icon, copy your TBB-... Save Code, and paste it into the Import box on your other device." },
+      { q: "Does my thumb block the piece on mobile?", a: "No, touch dragging automatically offsets the piece roughly 60px above your finger for clear aiming." },
+    ],
+  },
+  "angkringan-game": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Angkringan Game: Night Market Guardian is a 2D pixel-art Indonesian folklore action defense game. Protect your angkringan cart against relentless waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo bosses across atmospheric night stages.",
+      "Pick among 4 unique defenders—Audrey, Hyorie, April, or Richardo—unlock Indonesian street-food upgrades like Jahe Hangat, Kopi Jos, Sambal Pedas, and Wedang Uwuh, and keep password-protected player profiles saved locally in your browser.",
+    ],
+    mechanicsGuide:
+      "Patrol both sides of the angkringan cart with A/D or Arrow keys, strike incoming enemies with Space, trigger your character skill with E to clear dense waves, and select upgrades with keys 1, 2, or 3.",
+    strategyTips: [
+      "Create a local profile on the DAFTAR tab with at least a 6-character password to keep your progress separate on this device.",
+      "Save your E skill for multi-lane surges when Kuntilanak or Genderuwo arrive.",
+      "Prioritize offense upgrades early so waves fall before reaching the angkringan cart.",
+    ],
+    faqs: [
+      { q: "How do I create an account in Angkringan Game?", a: "Select the DAFTAR tab on the login screen and enter a username plus a password (minimum 6 characters). Profiles are stored locally in your browser." },
+      { q: "Which characters can I play?", a: "You can play as Audrey, Hyorie, April, or Richardo, each featuring unique attacks and special skills." },
+      { q: "Does Angkringan Game work without an external backend?", a: "Yes, this browser build runs standalone and stores local accounts and progress in browser localStorage." },
+    ],
+  },
+  "fruit-split": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Split is a crisp precision-slicing game challenging you to split 10 asymmetric fruits—Watermelon, Apple, Pear, Avocado, Mango, Banana, Strawberry, Pineapple, Papaya, and Orange—into exact 50:50 weight halves.",
+      "Irregular fruit silhouettes and random rotations make the visual midpoint deceptive. Every cut computes the exact polygon area on both sides of your slice down to 0.1%.",
+    ],
+    mechanicsGuide:
+      "Drag a dashed aiming line across the fruit and release to slice. Score PERFECT (<= 1.0% diff, +100 pts + Combo bonus), GREAT (<= 3.0%, +70), or GOOD (<= 6.0%, +40). Later rounds introduce 40:60 and 30:70 split targets.",
+    strategyTips: [
+      "For tapered fruits like Pear, Avocado, or Strawberry, shift your cut slightly toward the wider base to balance total area.",
+      "Watch the top Target pill on later rounds as the goal can shift from 50:50 to 40:60 or 30:70.",
+      "Chain PERFECT slices to build Combo multipliers in Endless Mode.",
+    ],
+    faqs: [
+      { q: "What is the difference between Endless Mode and 10-Round Challenge?", a: "Endless Mode gives you 3 lives to chase a top score, while 10-Round Challenge grades your average deviation across 10 consecutive slices (S, A, B, or C)." },
+      { q: "How are the split percentages calculated?", a: "The game clips the fruit polygon along your exact slice line and measures both areas mathematically to one decimal place." },
+      { q: "Are high scores saved automatically?", a: "Yes, your high score and best accuracy are stored locally in browser storage and reported to the portal Leaderboard." },
+    ],
+  },
+  "fruit-christmas": {
+    playMode: "SinglePlayer",
+    storyOverview: [
+      "Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas) brings fast-paced arcade fruit slicing into a snowy winter night with twinkling garland lights, falling snow, and Santa-hatted fruits.",
+      "Slash 10 holiday fruits and treats—including Watermelon, Apple, Orange, Banana, Strawberry, Coconut, Kiwi, Christmas Cherry, Candy Cane, and Gingerbread—while triggering Santa's Gift and Ice Crystal power-ups.",
+    ],
+    mechanicsGuide:
+      "Swipe rapidly across launched fruits with your glowing ice blade. Slice 3 or more targets in a single swipe for 3x Combo, Christmas Combo, and Jolly Combo bonuses. Play Classic Mode (3 holiday bell lives) or 60-second Blitz Mode.",
+    strategyTips: [
+      "Time your swipes near the apex of the arc to slice 3 to 5 fruits at once for big Combo bonuses.",
+      "Always slice Santa's Gift boxes to trigger slow-motion Frost Freeze or bomb-free Frenzy showers.",
+      "While Ice Crystal is active, frozen bombs are safe to slice for extra bonus points.",
+    ],
+    faqs: [
+      { q: "How do Classic Mode and Blitz Mode differ?", a: "Classic Mode gives you 3 holiday bell lives where slicing an unfrozen bomb ends the run, while Blitz Mode is a 60-second score rush where bombs deduct 10 seconds." },
+      { q: "What do Santa's Gift and Ice Crystal do?", a: "Santa's Gift triggers Frost Freeze slow-motion or Frenzy fruit showers, while Ice Crystal freezes bombs for 6 seconds so they shatter safely." },
+      { q: "Are Classic and Blitz records saved separately?", a: "Yes, both high scores save locally in browser storage and report your final score to the portal Leaderboard." },
     ],
   },
 };

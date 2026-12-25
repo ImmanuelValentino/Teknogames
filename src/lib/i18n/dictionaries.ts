@@ -146,6 +146,10 @@ export const idDictionary = {
     allGames: "Semua Permainan",
     fullscreen: "Layar Penuh",
     exitFullscreen: "Keluar Layar Penuh",
+    exitShort: "Keluar",
+    landscapeFullscreen: "Layar Penuh Lanskap",
+    rotateHint: "Putar HP ke posisi mendatar (Lanskap) untuk area bermain lebih luas",
+    dismiss: "Tutup",
     reload: "Muat Ulang",
     favorite: "Favorit",
     share: "Bagikan",
@@ -432,17 +436,6 @@ export const idDictionary = {
         touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
       },
     },
-    "nightmarket-defender": {
-      description: "Lindungi gerobak pasar malam dari serangan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter unik dan racik upgrade kuliner Nusantara.",
-      controlsGuide: {
-        keyboard: [
-          "A / D atau Panah Kiri/Kanan : Bergerak",
-          "Spasi : Serang | E : Aktifkan Skill Karakter",
-          "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
-        ],
-        touch: "Direkomendasikan di PC/Laptop dengan keyboard",
-      },
-    },
     "dervish": {
       description: "Pertarungan arena geometris berkecepatan tinggi dengan mode Roguelite dan Arena! Kuasai sprint, slide momentum, skill Q, serta kombinasi senjata primer dan sekunder.",
       controlsGuide: {
@@ -452,6 +445,57 @@ export const idDictionary = {
           "Mouse : Bidik & Serang | Scroll : Zoom Kamera",
         ],
         touch: "Direkomendasikan di PC/Laptop dengan keyboard dan mouse",
+      },
+    },
+    "tekno-chess": {
+      description: "Catur klasik bertema taktis modern dengan 3 mode lengkap: lawan AI 3 level, 2 pemain lokal (Auto-Flip), dan duel Online kode room 6 digit!",
+      controlsGuide: {
+        keyboard: [
+          "Klik Bidak lalu Klik Petak Tujuan (Tap-to-Move)",
+          "Gunakan tombol Undo (Vs AI/2P), Putar Papan, Tawar Seri, Menyerah, & Room Chat",
+        ],
+        touch: "Ketuk bidak untuk melihat sorotan langkah sah, lalu ketuk petak tujuan",
+      },
+    },
+    "tekno-block-blast": {
+      description: "Susun balok neon di papan 8x8 tanpa gravitasi! Raih kombo multi-clear di Classic & Stage Mode dengan Auto-Save otomatis dan Kode Simpan luring.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Seret balok dari tray ke papan 8x8 (atau klik balok lalu klik petak tujuan)",
+          "Gunakan ikon Backup untuk menyalin/memuat Kode Simpan (TBB-...) antar perangkat",
+        ],
+        touch: "Seret balok ke papan 8x8 (otomatis terangkat di atas jari) atau ketuk pilih lalu ketuk papan",
+      },
+    },
+    "angkringan-game": {
+      description: "Pertahankan gerobak angkringan dari serbuan Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo! Pilih 4 karakter, racik upgrade kuliner, dengan akun lokal ber-password.",
+      controlsGuide: {
+        keyboard: [
+          "A / D atau Panah Kiri/Kanan : Bergerak",
+          "Spasi : Serang | E : Aktifkan Skill Karakter",
+          "1 / 2 / 3 : Pilih Upgrade | ESC / P : Jeda",
+        ],
+        touch: "Direkomendasikan di PC/Laptop dengan keyboard",
+      },
+    },
+    "fruit-split": {
+      description: "Potong 10 jenis buah asimetris menjadi dua bagian sama berat (50:50)! Uji akurasi potonganmu hingga 1 desimal di Endless Mode dan Challenge 10 Ronde.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Tarik Mouse melewati buah, lalu lepas untuk memotong",
+          "Klik lagi setelah hasil muncul untuk langsung lanjut ke buah berikutnya",
+        ],
+        touch: "Sentuh dan tarik jari melewati buah untuk mengiris tepat sesuai target persentase",
+      },
+    },
+    "fruit-christmas": {
+      description: "Tebas buah bertopi Santa, Candy Cane, dan Gingerbread di malam bersalju! Aktifkan Kado Santa & Kristal Es, raih Combo 3+, dan hindari bom Natal di Mode Classic & Blitz 60 detik.",
+      controlsGuide: {
+        keyboard: [
+          "Klik & Geser Mouse cepat melintasi buah untuk menebas dengan pedang es",
+          "Potong 3 buah atau lebih sekaligus untuk memicu Christmas & Jolly Combo",
+        ],
+        touch: "Geser jari cepat melintasi buah di layar, hindari bom hiasan Natal berduri",
       },
     },
   } as Record<string, GameTranslation>,
@@ -593,6 +637,10 @@ export const enDictionary: Dictionary = {
     allGames: "All Games",
     fullscreen: "Fullscreen",
     exitFullscreen: "Exit Fullscreen",
+    exitShort: "Exit",
+    landscapeFullscreen: "Landscape Fullscreen",
+    rotateHint: "Rotate your phone to Landscape for a wider play area",
+    dismiss: "Close",
     reload: "Reload",
     favorite: "Favorite",
     share: "Share",
@@ -879,17 +927,6 @@ export const enDictionary: Dictionary = {
         touch: "Best played on PC/Laptop with keyboard and mouse",
       },
     },
-    "nightmarket-defender": {
-      description: "Defend the night market cart from waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo! Pick from 4 unique defenders and unlock Indonesian street-food upgrades.",
-      controlsGuide: {
-        keyboard: [
-          "A / D or Left/Right Arrows : Move",
-          "Space : Attack | E : Trigger Character Skill",
-          "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
-        ],
-        touch: "Best played on PC/Laptop with keyboard",
-      },
-    },
     "dervish": {
       description: "High-speed geometric arena combat featuring Roguelite and Arena modes! Master sprint momentum slides, Q skills, and primary/secondary weapon loadouts.",
       controlsGuide: {
@@ -899,6 +936,57 @@ export const enDictionary: Dictionary = {
           "Mouse : Aim & Attack | Scroll : Camera Zoom",
         ],
         touch: "Best played on PC/Laptop with keyboard and mouse",
+      },
+    },
+    "tekno-chess": {
+      description: "Modern tactical chess with 3 full modes: 3-level AI, 2-player local pass-and-play (Auto-Flip), and real-time Online 6-digit room duels!",
+      controlsGuide: {
+        keyboard: [
+          "Click a piece then click a highlighted target square (Tap-to-Move)",
+          "Use Undo (Vs AI/2P), Flip Board, Offer Draw, Resign, and Room Chat controls",
+        ],
+        touch: "Tap a piece to highlight legal moves and capture targets, then tap the destination",
+      },
+    },
+    "tekno-block-blast": {
+      description: "Arrange cyber-neon blocks on a gravity-free 8x8 grid! Chain multi-clear combos in Classic & Stage Modes with per-move Auto-Save and offline Save Codes.",
+      controlsGuide: {
+        keyboard: [
+          "Click and drag blocks from the tray onto the 8x8 grid (or tap-select then tap-place)",
+          "Use the Backup icon to export or import an offline Save Code (TBB-...) across devices",
+        ],
+        touch: "Drag blocks onto the 8x8 board (lifted above your finger) or tap to select and place",
+      },
+    },
+    "angkringan-game": {
+      description: "Defend the angkringan street-food cart from waves of Pocong, Kuntilanak, Nenek Gayung, and Genderuwo! Pick 4 defenders, unlock culinary upgrades, and save local password-protected profiles.",
+      controlsGuide: {
+        keyboard: [
+          "A / D or Left/Right Arrows : Move",
+          "Space : Attack | E : Trigger Character Skill",
+          "1 / 2 / 3 : Choose Upgrade | ESC / P : Pause",
+        ],
+        touch: "Best played on PC/Laptop with keyboard",
+      },
+    },
+    "fruit-split": {
+      description: "Slice 10 asymmetric fruits into equal weight halves (50:50)! Test your precision down to 0.1% across Endless Mode and the 10-Round Challenge.",
+      controlsGuide: {
+        keyboard: [
+          "Click and drag across the fruit, then release to slice",
+          "Click after the result appears to jump straight to the next fruit",
+        ],
+        touch: "Drag your finger cleanly across the fruit to cut it to the target ratio",
+      },
+    },
+    "fruit-christmas": {
+      description: "Slice Santa-hat fruits, Candy Canes, and Gingerbread in a snowy winter night! Trigger Santa's Gift & Ice Crystal power-ups, chain 3+ Combos, and dodge holiday bombs in Classic & 60s Blitz modes.",
+      controlsGuide: {
+        keyboard: [
+          "Click and swipe rapidly across flying fruits with your glowing ice blade",
+          "Slice 3 or more fruits in one swipe to trigger Christmas and Jolly Combos",
+        ],
+        touch: "Swipe rapidly across fruits on screen while avoiding spiky holiday bombs",
       },
     },
   },

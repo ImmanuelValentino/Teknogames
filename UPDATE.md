@@ -54,6 +54,54 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
   - Menambahkan `target="_blank" rel="noopener noreferrer"` pada tombol `teknotama.com` di header kanan atas (desktop dan drawer mobile) agar membuka situs utama Teknotama di tab baru tanpa menutup Teknogames.
   - Dokumen SDD tercatat di `docs/specs/game-mabar-online/` (`spec.md`, `plan.md`, `tasks.md`).
 
+## [3.33.0] - 2026-12-21
+### Removed & Changed (Hapus Night Market Defender Versi Lama & Renew Preview CABHIK)
+- **Penghapusan Bersih `nightmarket-defender` (Versi Terlama):** Menghapus entri katalog, i18n, editorial, gradasi kartu, folder `public/games/nightmarket-defender/`, dan seluruh thumbnail `nightmarket-defender.{png,webp}` agar tidak duplikat dengan versi terbaru (`angkringan-game`) serta bebas file yatim dan 404 di `out/sitemap.xml`.
+- **Pembaruan Thumbnail `cahik` -> `CABHIK`:** Memperbarui desain preview `600x400` (`preview.png` 20 KB & `.webp` 16 KB, 0 emoji) dengan teks **"CABHIK"** dan menyinkronkannya ke seluruh 4 jalur aset portal (`public/games/cahik/preview.png`, `public/images/games/cahik.{png,webp}`, `public/games/images/games/cahik.webp`).
+
+## [3.32.0] - 2026-12-21
+### Added (Game Baru: Tekno Fruit Ninja: Christmas Edition — Fruit Slice Christmas)
+- **Fruit Slice Christmas (`public/games/fruit-christmas/index.html`, kategori `arcade`):** Membangun game aksi tebas buah *single-file HTML5* bertema malam Natal bersalju (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 buah & suguhan Natal beraksesoris topi Santa/pita/syal (*Semangka, Apel, Jeruk, Pisang, Stroberi, Kelapa, Kiwi, Ceri Natal, Candy Cane, Gingerbread*), bom hiasan Natal berduri, power-up **Kado Santa** (*Frost Freeze* / *Frenzy*) & **Kristal Es** (pembeku bom), Mode Classic (3 nyawa lonceng SVG) & Mode Blitz (60 detik), Combo 3+ (*3x / Christmas / Jolly Combo!*), jejak pedang es biru, Web Audio Natal + Mute SVG, Pointer Events (`touch-action: none`), i18n `ID`/`EN` (`LANG_CHANGE`), `teknogames_fruit_christmas_highscore`, dan `postMessage` `GAME_OVER`.
+- **Thumbnail & Katalog Portal:** Membuat thumbnail `600x400` (`preview.png` 9 KB & `.webp` 23 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+
+## [3.31.0] - 2026-12-21
+### Added (Game Baru: Tekno Fruit Split — Potong Buah Presisi 50:50)
+- **Tekno Fruit Split (`public/games/fruit-split/index.html`, kategori `casual`):** Membangun game kasual/arkade *single-file HTML5* mandiri (0 CDN, 0 emoji, 0 `alert`/`confirm`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan 10 jenis buah asimetris Canvas 2D (*Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, Jeruk*), pemotongan poligon presisi (*Sutherland-Hodgman clipping* + rumus *Shoelace* hingga 1 desimal), 2 mode (**Endless Mode** 3 nyawa & **Challenge 10 Ronde** Grade `S/A/B/C`), variasi target `50:50` / `40:60` / `30:70`, efek partikel jus, Web Audio API synth + Mute SVG, Pointer Events (`touch-action: none`), dwibahasa `ID`/`EN` (`LANG_CHANGE`), penyimpanan `teknogames_fruit_split_highscore`, dan `postMessage` `GAME_OVER`.
+- **Thumbnail & Katalog Portal:** Membuat thumbnail `600x400` (`preview.png` 15 KB & `.webp` 20 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`.
+
+## [3.30.0] - 2026-12-21
+### Added (Undercover: Anti-Repeat Word History, Auto-Reset Pool & Indikator Sisa Kata)
+- **Riwayat Kata Anti-Duplikat (`public/games/undercover/words-data.js`, `offline-engine.js`, `online-supabase.js`, `app.js`, `index.html`):** Menambahkan pelacakan `usedWordIds` di `localStorage` (`teknogames_undercover_used_words`) dan `game_state.usedWordIds` pada tabel `undercover_rooms` sehingga pasangan kata tidak berulang antar ronde Offline maupun Online/Rematch; auto-reset khusus kategori saat pool habis 100% dengan toast non-emoji dwibahasa (`ID`/`EN`); serta indikator `Sisa Kata: X/Y` dan tombol sekunder **Reset Riwayat Kata** di Lobi Offline & Online Host.
+
+## [3.29.0] - 2026-12-21
+### Fixed & Changed (Scroll Mobile Tekno Chess, Standarisasi Subheader & Konsistensi Bahasa ID/EN)
+- **Perbaikan Scroll Mobile (`public/games/tekno-chess/styles.css` & 25 `public/games/*/index.html`):** Mengaktifkan scroll vertikal mulus (`overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y`), padding mobile ringkas, serta tombol CTA Mulai *sticky* di bawah menu `tekno-chess` agar selalu terjangkau pada `360x800`; memperluas aturan `#tg-mobile-viewport-fix` pada seluruh 25 game ke `@media (max-height: 640px), (max-width: 640px)` agar menu dalam iframe `64dvh` tidak terpotong.
+- **Standarisasi Subheader & Konsistensi Bahasa Penuh ID/EN (`dictionaries.ts`, `PlayPageView.tsx`, `tekno-chess`, `undercover`):** Menyelaraskan tombol `Layar Penuh Lanskap` (`ID`) / `Landscape Fullscreen` (`EN`), `aria-label` breadcrumb terlokalisasi, lokalisasi penuh `tekno-chess` (`Papan Taktis`/`Tactical Board`, `Mudah/Taktis/Master`, `Kilat 3m/Cepat 10m`, `Urungkan`, `Obrolan Room`), serta sinkronisasi `LANG_CHANGE` + `teknogame-lang` pada `undercover`.
+
+## [3.28.1] - 2026-12-16
+### Changed (Docs: Pembaruan Design.md Sesuai Desain Web Aktual)
+- **Pembaruan Dokumentasi Desain (`Design.md`):** Menyelaraskan seluruh isi `Design.md` dengan desain web aktual pada `globals.css` dan `src/components/`: token warna mode terang (`#fffafa`, `#e5d9d5`, `#101010`, merah brand `#d9141d`) & mode gelap (`#17181c`, `#202127`, `#292a31`, `#ff6b70`), tipografi `Segoe UI` / system-ui, susunan Navbar + Hero (`16px` section spacing, 2 kartu thumbnail bertumpuk), kartu katalog `3:2`, halaman bermain dengan Dual-Layer & Landscape Fullscreen, Modal Feedback, audit viewport 25 game, dan lokalisasi ID/EN.
+
+## [3.28.0] - 2026-12-16
+### Added (Responsivitas Mobile, Landscape Fullscreen & Audit Viewport 25 Game)
+- **Dual-Layer & Landscape Fullscreen (`GameFrame.tsx`, `PlayPageView.tsx`, `games-data.ts`, `dictionaries.ts`, `globals.css`):** Menambahkan mekanisme fullscreen ganda (Native Fullscreen API + CSS Viewport Fallback `fixed inset-0 z-[9999] w-screen h-[100dvh]` dengan lock scroll body untuk dukungan iOS Safari), properti `preferredOrientation` untuk 15 game landscape, tombol **Landscape Fullscreen** dengan `screen.orientation.lock('landscape')` / `unlock()`, banner petunjuk rotasi non-emoji saat tetap di portrait, floating controls aman safe-area (`Keluar` & `Muat Ulang`), serta perbaikan tinggi frame mobile (`min-h-[380px] h-[64dvh] max-h-[560px]`) dan wrap bilah kontrol bebas overflow di `360px`.
+- **Audit Viewport 25 Game (`public/games/*/index.html`):** Menyeragamkan tag `<meta name="viewport" ... viewport-fit=cover>` tunggal, menambahkan CSS scroll modal/menu pada layar landscape pendek (`max-height: 500px`), serta handler `orientationchange` dan `visualViewport` untuk memicu kalkulasi ulang ukuran kanvas/DPR secara dinamis; terverifikasi 20/20 PASS di Chrome headless terisolasi (`360x800`, `800x360`, `844x390`, `1920x1080`).
+
+## [3.27.0] - 2026-12-15
+### Added (Game Baru: Angkringan Game — Penjaga Pasar Malam)
+- **Angkringan Game (`public/games/angkringan-game/`, kategori `action`):** Mengompilasi source Python/Pygame `Angkringan-Game-main` ke WebAssembly melalui `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` tanpa backend server, autentikasi akun lokal ber-password SHA-256, dan perbaikan rasio canvas web) dengan `<meta name="robots" content="noindex, follow">` serta canonical `/games/play/angkringan-game`.
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` 134 KB & `.webp` 40 KB) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`) dan dokumen SDD `docs/specs/angkringan-game/`.
+
+## [3.26.0] - 2026-12-14
+### Added (Game Baru: Tekno Block Blast — Cyber Neon 8x8 + Auto-Save & Save Code)
+- **Tekno Block Blast (`public/games/tekno-block-blast/index.html`, kategori `puzzle`):** Membangun game puzzle balok 8x8 *single-file HTML5* bertema Cyber Neon (0 CDN, 0 emoji, 0 `alert`/`prompt`, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan Smart Piece Generator, Ghost Snap Preview, Line Clear Glow Highlight, Combo Streak + Multi-Clear + All Clear + partikel, Classic & Stage Mode, Pointer Events + 62px touch drag offset + Tap-to-Place, Web Audio API synth, Auto-Save dual-key (`teknogames_block_blast_stats` & `teknogames_block_blast_session`), serta Backup/Restore Save Code (`TBB-<base64>-<checksum>`).
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` & `.webp`) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
+## [3.25.0] - 2026-12-14
+### Added (Game Baru: Tekno Chess — 3 Mode: Vs AI, 2P Lokal & Online 6 Digit)
+- **Tekno Chess (`public/games/tekno-chess/`, kategori `puzzle`):** Membangun game catur modular multi-file (*Modern Tactical Chess*, 12 bidak Staunton SVG vektor, 0 emoji, 0 Unicode bidak, Web Audio API synth, `noindex, follow`, AdSense `ca-pub-2185327779136938`) dengan mesin aturan catur penuh (`chess-engine.js`: FEN, SAN, rokade `O-O`/`O-O-O`, *en passant*, promosi pion SVG, skakmat, pat, materi tidak cukup, aturan 50 langkah, pengulangan 3 kali), AI Minimax + Alpha-Beta + PST 3 level (`ai-engine.js`), mode 2P lokal dengan Auto-Flip 180 derajat, dan mode Online 6 digit Supabase (`online-supabase.js` + `supabase-chess-schema.sql`: CAS `updated_at`, Realtime, Broadcast Room Chat, `sessionStorage` + URL sync, `pagehide` keepalive, auto-cleanup 30s & >2h).
+- **Katalog, Thumbnail & Editorial:** Menambahkan thumbnail `600x400` (`preview.png` & `.webp`) di 4 jalur aset portal serta mendaftarkan metadata, i18n ID/EN, dan konten editorial + FAQ (`games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, `GameCard.tsx`).
+
 ## [3.21.0] - 2026-12-11
 ### Added (Fitur Feedback Pengguna & Lapor Bug via Web3Forms)
 - **Komponen Modal Feedback ([src/components/FeedbackModal.tsx](src/components/FeedbackModal.tsx), [src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [.env.example](.env.example)):**

@@ -8,9 +8,101 @@
 - **Status Akhir:** READY
 - **Dibuat oleh:** AI Agent
 
+
+### 2026-12-21 - Pemeliharaan Katalog: Hapus Night Market Defender (Versi Lama) & Renew Preview CABHIK
+- **Folder Game:** `public/games/nightmarket-defender` (dihapus), `public/games/cahik` (preview diperbarui)
+- **Deskripsi:** Menghapus permanen game `nightmarket-defender` versi terlama (rilis 2026-12-08) beserta seluruh aset yatim & entri katalognya sambil mempertahankan versi terbaru `angkringan-game`; serta memperbarui thumbnail preview `cahik` menjadi bertuliskan **"CABHIK"** secara seragam di 4 jalur aset portal (`600x400`, < 20 KB, 0 emoji).
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-21 - Tekno Fruit Ninja: Christmas Edition (Fruit Slice Christmas)
+- **Folder Game:** `public/games/fruit-christmas`
+- **Deskripsi:** Game aksi arkade *single-file HTML5* (`public/games/fruit-christmas/index.html`, 0 CDN, 0 emoji) bertema malam Natal bersalju dengan 10 buah & suguhan Natal beraksesoris topi Santa/pita/syal, bom berduri, power-up Kado Santa (Frost Freeze / Frenzy) & Kristal Es (pembeku bom), Mode Classic (3 nyawa lonceng SVG) & Mode Blitz (60 detik), Combo 3+ (*3x / Christmas / Jolly Combo!*), jejak pedang es biru, Web Audio Natal, Pointer Events, i18n ID/EN (`LANG_CHANGE`), `localStorage` (`teknogames_fruit_christmas_highscore`), dan `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji, `noindex, follow`, AdSense `ca-pub-2185327779136938`)
+  - [x] Suasana Malam Natal Bersalju + Garland Lampu + 10 Buah/Suguhan Natal + Bom & 2 Power-Up
+  - [x] Mode Classic (3 Lonceng SVG) & Mode Blitz (60 Detik) + Combo 3+ + Web Audio Natal
+  - [x] Preview Thumbnail `600x400` (`preview.png` 9 KB & `.webp` 23 KB) + Terdaftar di Katalog, i18n, dan Editorial
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-21 - Tekno Fruit Split (Precision 50:50 Fruit Slicing)
+- **Folder Game:** `public/games/fruit-split`
+- **Deskripsi:** Game kasual/arkade *single-file HTML5* (`public/games/fruit-split/index.html`, 0 CDN, 0 emoji) memotong 10 buah asimetris (Semangka, Apel, Pir, Alpukat, Mangga, Pisang, Stroberi, Nanas, Pepaya, Jeruk) berdasarkan luas area eksak (*Sutherland-Hodgman polygon clipping* + *Shoelace*) hingga 1 desimal, dilengkapi Endless Mode (3 nyawa), Challenge 10 Ronde (Grade `S/A/B/C`), variasi target `50:50`/`40:60`/`30:70`, Web Audio synth, Pointer Events, i18n ID/EN (`LANG_CHANGE`), `localStorage` (`teknogames_fruit_split_highscore`), dan `postMessage` `GAME_OVER`.
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN, 0 Emoji, `noindex, follow`, AdSense `ca-pub-2185327779136938`)
+  - [x] 10 Buah Asimetris Canvas 2D + Polygon Clipping Area Akurat (1 Desimal) + Partikel Jus
+  - [x] Endless Mode (3 Nyawa) & Challenge 10 Ronde (Grade S/A/B/C) + Web Audio API Synth
+  - [x] Preview Thumbnail `600x400` (`preview.png` 15 KB & `.webp` 20 KB) + Terdaftar di Katalog, i18n, dan Editorial
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-21 - Undercover: Anti-Repeat Word History & Reset Riwayat Kata
+- **Folder Game:** `public/games/undercover`
+- **Deskripsi:** Menambahkan pelacakan `usedWordIds` (`teknogames_undercover_used_words` di `localStorage` dan `game_state.usedWordIds` di `undercover_rooms`) agar pasangan kata tidak pernah berulang pada mode Offline maupun Online/Rematch, auto-reset khusus kategori saat 100% kata habis dengan toast non-emoji dwibahasa, serta indikator `Sisa Kata: X/Y` dan tombol `Reset Riwayat Kata` di Lobi.
+- **Fitur Utama:**
+  - [x] Pelacakan `usedWordIds` bersama untuk Mode Offline & Mode Online
+  - [x] Auto-reset per kategori saat pool habis + toast notifikasi ID/EN (0 emoji)
+  - [x] Indikator `Sisa Kata` & tombol `Reset Riwayat Kata` di Lobi Offline & Online Host
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-21 - Perbaikan Scroll Mobile (Tekno Chess & 25 Game) + Sinkronisasi i18n ID/EN
+- **Folder Game:** `public/games/tekno-chess`, `public/games/undercover`, dan seluruh 25 `public/games/*/index.html`
+- **Deskripsi:** Memperbaiki scroll menu `tekno-chess` di layar mobile `360x800` (scroll vertikal mulus + tombol Mulai *sticky* + padding ringkas), memperluas aturan scroll menu `#tg-mobile-viewport-fix` di 25 game ke `@media (max-height: 640px), (max-width: 640px)`, serta menyinkronkan penuh teks header, subheader, kesulitan (`Mudah/Taktis/Master`), timer, dan tombol dengan toggle `ID`/`EN` portal (`LANG_CHANGE` + `teknogame-lang`).
+- **Fitur Utama:**
+  - [x] Scroll mobile mulus & tombol Mulai selalu terjangkau di `360x800`
+  - [x] Sinkronisasi penuh `ID` <-> `EN` pada `tekno-chess` & `undercover` tanpa bahasa campur aduk
+  - [x] Terverifikasi 10/10 PASS di Chrome headless terisolasi (`360x800` & `1920x1080`)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-16 - Audit Viewport Portrait/Landscape Seluruh 25 Game
+- **Folder Game:** `public/games/*` (seluruh 25 game aktif)
+- **Deskripsi:** Penyeragaman `<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">` tunggal (menghapus duplikasi viewport pada 3 build Pygbag), penambahan aturan CSS scroll vertikal modal/menu pada tinggi layar pendek (`max-height: 500px`, `max-height: 100dvh; overflow-y: auto`), dan injeksi listener `orientationchange` + `visualViewport.resize` untuk sinkronisasi ukuran kanvas/DPR saat beralih ke Landscape Fullscreen.
+- **Fitur Utama:**
+  - [x] Viewport tunggal `viewport-fit=cover` pada 25/25 game (0 emoji baru, `noindex` & AdSense utuh)
+  - [x] Scrollable overlay/menu pada layar landscape pendek (`800x360` & `844x390`)
+  - [x] Sinkronisasi `orientationchange` -> `resize` (0ms, 120ms, 320ms)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-15 - Angkringan Game: Penjaga Pasar Malam
+- **Folder Game:** `public/games/angkringan-game`
+- **Deskripsi:** Game aksi pertahanan 2D pixel-art Nusantara dari source `Angkringan-Game-main` untuk melindungi gerobak angkringan dari gelombang Pocong, Kuntilanak, Nenek Gayung, dan Genderuwo. Dibangun ke WebAssembly via `tools/build_web.py` (Pygbag 0.9.3, mode offline `localStorage` dengan autentikasi akun lokal ber-password SHA-256 serta perbaikan rasio canvas web).
+- **Fitur Utama:**
+  - [x] Build WebAssembly Pygbag (`nightmarketdefender.apk` + `nightmarketdefender.tar.gz` + `index.html`)
+  - [x] Mode Offline Browser `localStorage` dengan Akun Lokal Ber-Password & Perbaikan Rasio Canvas
+  - [x] Meta `noindex, follow` + Canonical `/games/play/angkringan-game`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, `games-editorial.ts`, dan `GameCard.tsx`
+- **Status Akhir:** READY
+- **Dibuat oleh:** Tim Game (di-build & diintegrasikan oleh AI Agent)
+
 ### 2026-12-09 - Undercover: Classified Dossier (Hotfix Multiplayer Mr. White & Voting)
 - **Folder Game:** public/games/undercover
 - **Perbaikan:** Guard render per-fase (`lastMrWhiteKey`, `lastVotingKey`, dll.), deadline lokal anti-clock-skew, Host-only timeout dengan grace period 4s, dukungan Enter, catch-up sync saat `SUBSCRIBED`, dan `.maybeSingle()` bebas HTTP 406; lulus simulasi E2E 5 instance Chrome terisolasi (Ronde 1 eliminasi & tebakan Mr. White -> Ronde 2 voting -> eliminasi Undercover -> Game Over) dengan 0 error.
+
+### 2026-12-14 - Tekno Block Blast (Cyber Neon 8x8 Block Puzzle)
+- **Folder Game:** public/games/tekno-block-blast
+- **Deskripsi:** Game puzzle balok 8x8 *single-file HTML5* (`public/games/tekno-block-blast/index.html`, 0 CDN, 0 emoji) bertema Cyber Neon dengan Smart Piece Generator, Ghost Snap Preview, Line Clear Glow Highlight, Combo Streak + Multi-Clear + All Clear, Classic Mode & Stage Mode (target permata), kontrol Pointer Events + 62px touch drag offset + Tap-to-Place, Web Audio API synth, Auto-Save per langkah (`teknogames_block_blast_stats` & `teknogames_block_blast_session`), serta modal internal Backup/Restore Save Code (`TBB-<base64>-<checksum>`).
+- **Fitur Utama:**
+  - [x] Single-File HTML5 Standalone (0 CDN Eksternal, 0 Emoji, 0 `alert`/`prompt`) + AdSense `ca-pub-2185327779136938` & `noindex, follow`
+  - [x] Classic & Stage Mode, Smart Piece Generator, Ghost Snap & Line Clear Glow, Combo Streak & Partikel Neon
+  - [x] Auto-Save Otomatis Per Langkah + Offline Base64 Save Code (`TBB-...`) dengan Validasi Checksum
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+### 2026-12-14 - Tekno Chess (Strategy / Board Game: Vs AI, 2P Local & Online 6-Digit)
+- **Folder Game:** public/games/tekno-chess
+- **Deskripsi:** Game catur klasik bertema *Modern Tactical Chess* dengan 12 bidak vektor Staunton SVG, mesin aturan catur penuh (FEN, SAN, rokade, *en passant*, promosi pion SVG, skakmat, pat, materi tidak cukup, aturan 50 langkah, pengulangan 3 kali), AI Minimax + Alpha-Beta + PST 3 level (*Easy, Tactical, Master*) + Undo, mode 2P lokal dengan Auto-Flip 180 derajat, dan mode Online room 6 digit Supabase Realtime (CAS `updated_at`, Tawar Seri, Menyerah, Room Chat Broadcast, `sessionStorage` + URL sync, auto-cleanup).
+- **Fitur Utama:**
+  - [x] Arsitektur Modular Multi-File (`chess-engine.js`, `ai-engine.js`, `online-supabase.js`, `svg-pieces.js`, `audio.js`, `app.js`, `supabase-chess-schema.sql`)
+  - [x] 12 Bidak Staunton SVG Tajam (0 Emoji, 0 Unicode Bidak) + Web Audio Synth + Modal Internal (0 `alert`/`confirm`)
+  - [x] Statistik `teknogames_tekno_chess_stats` + `postMessage` `GAME_OVER` + Meta `noindex, follow` + AdSense `ca-pub-2185327779136938`
+  - [x] Preview Thumbnail `600x400` (`preview.png` & `.webp`) + Terdaftar di `games-data.ts`, `dictionaries.ts`, dan `games-editorial.ts`
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
 
 ### 2026-12-08 - Dervish (Geometric Arena & Roguelite)
 - **Folder Game:** public/games/dervish

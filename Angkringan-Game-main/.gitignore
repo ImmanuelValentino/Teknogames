@@ -1,0 +1,20 @@
+# data pribadi: akun + hash password, progres lokal, alamat server
+backend/nightmarket.db
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+save.json
+server.txt
+
+# hasil build & file lokal
+dist/
+*.zip
+*.log
+__pycache__/
+*.pyc
+.venv/
+venv/
+.claude/
+.vscode/
+.idea/
