@@ -35,9 +35,12 @@ export async function generateMetadata({
   const games = getGamesByCategory(category);
   const isEmpty = games.length === 0;
   const isMabar = validCat.id === "game-mabar-online";
+  const isNusantara = validCat.id === "game-nusantara";
   const title = isMabar
     ? "Game Mabar Online Gratis Tanpa Download"
-    : `Game ${validCat.label} Online Gratis Tanpa Download`;
+    : isNusantara
+      ? "Game Nusantara Online Gratis Tanpa Download"
+      : `Game ${validCat.label} Online Gratis Tanpa Download`;
   const featuredList = games
     .slice(0, 3)
     .map((g) => g.title.split(":")[0])
@@ -46,7 +49,9 @@ export async function generateMetadata({
     ? `Koleksi game ${validCat.label.toLowerCase()} HTML5 gratis di Teknogames sedang disiapkan.`
     : isMabar
       ? `Mainkan ${games.length} game mabar online gratis seperti ${featuredList} bareng teman langsung di browser tanpa download.`
-      : `Mainkan ${games.length} game ${validCat.label.toLowerCase()} online gratis seperti ${featuredList} langsung di browser tanpa download.`;
+      : isNusantara
+        ? `Mainkan ${games.length} game bertema Indonesia seperti ${featuredList} dengan nuansa Jogja, Bali, hingga Banjarmasin gratis di browser.`
+        : `Mainkan ${games.length} game ${validCat.label.toLowerCase()} online gratis seperti ${featuredList} langsung di browser tanpa download.`;
   const description = formatMetaDescription(rawDescription, 155);
   const canonicalUrl = getGamePortalUrl(`/category/${validCat.id}`);
   const previewImage = getGameThumbnailUrl(games[0]?.slug || "");
@@ -100,16 +105,21 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
   const games = getGamesByCategory(category);
   const canonicalUrl = getGamePortalUrl(`/category/${validCat.id}`);
   const isMabar = validCat.id === "game-mabar-online";
+  const isNusantara = validCat.id === "game-nusantara";
 
   const jsonLdCollection = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
     name: isMabar
       ? "Game Mabar Online Gratis - Teknogames"
-      : `Game ${validCat.label} Online Gratis - Teknogames`,
+      : isNusantara
+        ? "Game Nusantara Online Gratis - Teknogames"
+        : `Game ${validCat.label} Online Gratis - Teknogames`,
     description: isMabar
       ? "Kumpulan game mabar online HTML5 gratis tanpa instalasi di Teknogames."
-      : `Kumpulan game ${validCat.label.toLowerCase()} HTML5 gratis tanpa instalasi di Teknogames.`,
+      : isNusantara
+        ? "Kumpulan game Nusantara bertema daerah, kuliner, dan budaya Indonesia gratis di Teknogames."
+        : `Kumpulan game ${validCat.label.toLowerCase()} HTML5 gratis tanpa instalasi di Teknogames.`,
     url: canonicalUrl,
     inLanguage: "id-ID",
     mainEntity: {

@@ -1,3 +1,15 @@
+### 2026-12-25 - Koleksi Game Nusantara, Tekno Chess Mabar & 100% GA4 game_complete (26/26 Game)
+- **Folder Game:** `public/games/undercover`, `public/games/werewolf`, `public/games/cahik`, `public/games/angkringan-game`, `public/games/ashes-of-oakhaven`, `public/games/dervish`
+- **Deskripsi:** Menambahkan `tekno-chess` ke kategori `game-mabar-online` (total 6 game), merilis kategori koleksi `game-nusantara` untuk 12 game lokal Indonesia (`out/sitemap.xml` 39 URL), serta melengkapi hook `postMessage` penyelesaian permainan pada 6 game (tanpa mengubah arsip biner `.apk`/`.tar.gz`) agar 26/26 game memicu event GA4 `game_complete` di `GameFrame.tsx`.
+- **Fitur Utama:**
+  - [x] Kategori `game-nusantara` (12 game lokal, ikon SVG `MapPin`, editorial ID/EN, meta `<= 155` karakter)
+  - [x] `tekno-chess` masuk `game-mabar-online` (6 game online/duel)
+  - [x] 26/26 game mengirim sinyal selesai (`GAME_OVER` / `GAME_COMPLETE` / `GAME_SCORE` / `teknogames_game_over`) dengan dedupe guard
+  - [x] Terverifikasi Chrome headless terisolasi (`390x844` & `1440x900`) dan unit test JS bridge (0 error, 0 overflow, 0 emoji baru)
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
+
 ### 2026-12-25 - Tekno Tetris & Tekno Memory (Mobile UX & Safari iOS / Webview Compatibility)
 - **Folder Game:** `public/games/tetris`, `public/games/tekno-memory`
 - **Deskripsi:** Perbaikan tata letak mobile Tekno Tetris (`390x844`) agar 0 overlap antara kotak NEXT/COMBO dengan tombol Audio/Pause & tombol virtual 180 (papan meningkat ke `204x404px`), panduan kontrol sentuh otomatis di layar awal mobile, serta perbaikan kompatibilitas Safari iOS & In-App Webview (`100dvh`, `overscroll-behavior: none`, `touch-action`, `AudioContext` unlock, `try/catch` `localStorage`, flex HUD, dan transisi kartu 2D anti-blank pada Tekno Memory).

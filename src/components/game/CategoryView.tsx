@@ -98,9 +98,13 @@ export default function CategoryView({
               ? lang === "en"
                 ? "Online Multiplayer Games"
                 : "Koleksi Game Mabar Online"
-              : lang === "en"
-                ? `${catLabel} Games`
-                : `Permainan ${catLabel}`
+              : categoryId === "game-nusantara"
+                ? lang === "en"
+                  ? "Indonesian Local Games"
+                  : "Koleksi Game Nusantara"
+                : lang === "en"
+                  ? `${catLabel} Games`
+                  : `Permainan ${catLabel}`
           }
         />
       )}

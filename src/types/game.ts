@@ -1,6 +1,7 @@
 export type GameCategory =
   | "all"
   | "game-mabar-online"
+  | "game-nusantara"
   | "arcade"
   | "adventure"
   | "puzzle"

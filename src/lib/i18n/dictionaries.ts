@@ -34,6 +34,7 @@ export const idDictionary = {
   categories: {
     all: "Semua Permainan",
     "game-mabar-online": "Game Mabar Online",
+    "game-nusantara": "Game Nusantara",
     arcade: "Arkade",
     adventure: "Petualangan",
     puzzle: "Teka-teki",
@@ -525,6 +526,7 @@ export const enDictionary: Dictionary = {
   categories: {
     all: "All Games",
     "game-mabar-online": "Online Multiplayer",
+    "game-nusantara": "Indonesian Local Games",
     arcade: "Arcade",
     adventure: "Adventure",
     puzzle: "Puzzle",

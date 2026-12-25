@@ -3,6 +3,7 @@ import {
   Compass,
   Dumbbell,
   Gamepad2,
+  MapPin,
   Puzzle,
   Users,
   Zap,
@@ -13,6 +14,7 @@ import { GameCategory } from "@/types/game";
 const icons: Record<GameCategory, LucideIcon> = {
   all: Gamepad2,
   "game-mabar-online": Users,
+  "game-nusantara": MapPin,
   arcade: Gamepad2,
   adventure: Compass,
   puzzle: Puzzle,

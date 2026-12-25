@@ -96,7 +96,8 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
       if (
         msgType === "GAME_OVER" ||
         msgType === "teknogames_game_over" ||
-        msgType === "GAME_COMPLETE"
+        msgType === "GAME_COMPLETE" ||
+        msgType === "GAME_SCORE"
       ) {
         const score = Number(e.data.score) || 0;
         if (msgType === "GAME_OVER") {

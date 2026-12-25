@@ -41,9 +41,9 @@ Fokus revisi SEO adalah **kelengkapan, keunikan, dan akurasi metadata esensial**
 - **Semantik HTML:** Pastikan hanya ada **1 tag `<h1>`** utama yang memuat kata kunci permainan di halaman beranda, diikuti hierarki `<h2>` untuk setiap blok kategori/seksi.
 
 ### C. Halaman Kategori (`src/app/category/[category]/page.tsx`)
-- **Wajib Implementasi `generateMetadata()`:** Setiap kategori aktif (`game-mabar-online`, `action`, `arcade`, `casual`, `puzzle`, `adventure`, `sports`) dilarang mewarisi title/description default dari `layout.tsx`.
+- **Wajib Implementasi `generateMetadata()`:** Setiap kategori aktif (`game-mabar-online`, `game-nusantara`, `action`, `arcade`, `casual`, `puzzle`, `adventure`, `sports`) dilarang mewarisi title/description default dari `layout.tsx`.
 - **Format Metadata Dinamis:**
-  - `title`: `Game [Nama Kategori] Online Gratis Tanpa Download` (hindari duplikasi kata pada kategori seperti `game-mabar-online` -> `Game Mabar Online Gratis Tanpa Download`).
+  - `title`: `Game [Nama Kategori] Online Gratis Tanpa Download` (hindari duplikasi kata pada kategori seperti `game-mabar-online` -> `Game Mabar Online Gratis Tanpa Download` dan `game-nusantara` -> `Game Nusantara Online Gratis Tanpa Download`).
   - `description`: Deskripsi dinamis maksimal 155 karakter yang menyebut jumlah game dan beberapa judul unggulan kategori tersebut.
   - `alternates.canonical`: `https://teknotama.com/games/category/[category]`
   - `openGraph` & `twitter`: Gunakan title, description, URL kategori, dan gambar preview game unggulan dari kategori tersebut (atau fallback logo portal).
@@ -65,7 +65,7 @@ Fokus revisi SEO adalah **kelengkapan, keunikan, dan akurasi metadata esensial**
 - **Konten On-Page, Tracking & Internal Linking:**
   - Pastikan teks deskripsi, Fitur Utama, Tips Bermain, dan Spesifikasi Teknis dirender langsung di HTML statis (SSR/SSG), bukan hanya muncul setelah *client-side fetch*.
   - Pastikan bagian rekomendasi (*Permainan Lainnya Untuk Anda*) menggunakan tag `<a href>` (Next.js `<Link>`) yang dapat dirayapi bot.
-  - Pastikan event GA4 `game_start` dan `game_complete` terkirim dengan parameter `game_slug` dan `game_category` untuk pengukuran Key Events.
+  - Pastikan event GA4 `game_start` dan `game_complete` terkirim dengan parameter `game_slug` dan `game_category` untuk pengukuran Key Events (26/26 game telah terhubung ke listener `GAME_OVER` / `teknogames_game_over` / `GAME_COMPLETE` / `GAME_SCORE` di `GameFrame.tsx`).
 
 ### E. Halaman Admin CMS (`src/app/manage-games/page.tsx`)
 - **Wajib `noindex`:** Tambahkan metadata di `src/app/manage-games/layout.tsx`:
@@ -101,7 +101,7 @@ Sitemap: https://teknotama.com/games/sitemap.xml
 ### B. Audit & Pembersihan `sitemap.xml`
 Pastikan `sitemap.xml` (dari `src/app/sitemap.ts` -> `out/sitemap.xml`) hanya mencantumkan URL kanonik berstatus HTTP 200:
 - Halaman Beranda (`https://teknotama.com/games/`)
-- Seluruh halaman kategori aktif (`https://teknotama.com/games/category/<kategori>`) termasuk `game-mabar-online`
+- Seluruh halaman kategori aktif (`https://teknotama.com/games/category/<kategori>`) termasuk `game-mabar-online` (6 game termasuk `tekno-chess`) dan `game-nusantara` (12 game lokal Indonesia) — total 39 URL kanonik di `out/sitemap.xml`.
 - Seluruh halaman `https://teknotama.com/games/play/<slug>` untuk game aktif
 - Halaman kepercayaan AdSense (`/about`, `/privacy-policy`, `/terms`, `/contact`)
 

@@ -12,6 +12,16 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.25.0] - 2026-12-25
+### Added & Improved (Koleksi Game Nusantara, Tekno Chess Mabar, & 100% GA4 `game_complete`)
+- **Penyempurnaan `game-mabar-online` & Koleksi Baru `game-nusantara` ([src/types/game.ts](src/types/game.ts), [src/lib/games-data.ts](src/lib/games-data.ts), [src/components/game/CategoryIcon.tsx](src/components/game/CategoryIcon.tsx), [src/app/globals.css](src/app/globals.css), [src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [src/lib/games-editorial.ts](src/lib/games-editorial.ts), [src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx), [src/components/game/CategoryView.tsx](src/components/game/CategoryView.tsx)):**
+  - Menambahkan `tekno-chess` ke `additionalCategories: ["game-mabar-online"]` sehingga kategori Game Mabar Online memuat tepat **6 game** (`werewolf`, `undercover`, `cahik`, `garuda-penalty`, `smash-badminton`, `tekno-chess`).
+  - Menambahkan kategori koleksi baru `game-nusantara` (`Game Nusantara` / `Indonesian Local Games`, ikon SVG `MapPin`) untuk **12 game bertema lokal Indonesia** (`nusantara-runner`, `kapal-feri`, `becak-drift`, `candi-stacker`, `layangan-sanur`, `kopi-klotok`, `pasar-terapung`, `buah-nusantara-merge`, `angkringan-game`, `garuda-penalty`, `smash-badminton`, `cahik`) lengkap dengan editorial ID/EN, SEO `<= 155` karakter tanpa duplikasi kata, JSON-LD `CollectionPage`, dan `out/sitemap.xml` **39 URL**.
+- **Penutupan 100% Pelacakan GA4 `game_complete` (26/26 Game) ([src/components/game/GameFrame.tsx](src/components/game/GameFrame.tsx) + 6 game):**
+  - Menambahkan dukungan `msgType === "GAME_SCORE"` pada `GameFrame.tsx` tanpa memunculkan banner toast skor untuk event non-`GAME_OVER`.
+  - Melengkapi pengiriman sinyal selesai dengan dedupe guard pada `undercover` (online `renderGameOver`), `werewolf` (`app.js`, `offline-engine.js`, `online-supabase.js`), `cahik` (`js/game_bridge.js` host & klien tanpa mengubah `.apk`/`.tar.gz`), `angkringan-game` (`index.html` storage observer tanpa mengubah `.apk`/`.tar.gz`), `ashes-of-oakhaven` (`js/entities.js`, `js/main.js`), dan `dervish` (`game-1.js`, `game-2.js`).
+  - Dokumen SDD tercatat di `docs/specs/nusantara-and-ga4-completion/`.
+
 ## [3.24.1] - 2026-12-25
 ### Fixed & Docs (Pembersihan SEO, `SEO.md`, & Penyeragaman `_blank` Teknotama)
 - **Dokumentasi [SEO.md](SEO.md):**

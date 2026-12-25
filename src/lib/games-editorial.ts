@@ -1265,10 +1265,19 @@ const CATEGORY_EDITORIAL_ID: Record<GameCategory, CategoryEditorialContent> = {
     kicker: "Main Bareng Tanpa Download",
     title: "Koleksi Game Mabar Online Gratis di Browser",
     paragraphs: [
-      "Cari game mabar online gratis tanpa download bareng teman tongkrongan atau di Discord? Teknogames menghadirkan pilihan game party dan duel seru mulai dari Werewolf, Undercover, CAHIK Cindaku Arena, hingga duel 2 pemain di Garuda Penalty dan Smash Badminton.",
+      "Cari game mabar online gratis tanpa download bareng teman tongkrongan atau di Discord? Teknogames menghadirkan pilihan game party, strategi, dan duel seru mulai dari Werewolf, Undercover, CAHIK Cindaku Arena, Tekno Chess (kode room 6 digit online dan 2 pemain lokal), hingga duel olahraga di Garuda Penalty dan Smash Badminton.",
       "Cukup buka link game langsung dari browser HP atau laptop, buat room atau main bergiliran dalam satu perangkat, tanpa perlu instal aplikasi tambahan.",
     ],
-    highlights: ["Mabar Online & 2P Lokal", "Cocok untuk Discord & Nongkrong", "Gratis Tanpa Download"],
+    highlights: ["Mabar Online & 2P Lokal", "Kode Room & Pass-and-Play", "Gratis Tanpa Download"],
+  },
+  "game-nusantara": {
+    kicker: "Karya & Budaya Lokal Indonesia",
+    title: "Koleksi Game Nusantara Bertema Daerah & Kuliner Indonesia",
+    paragraphs: [
+      "Jelajahi kekayaan destinasi, tradisi, dan cerita rakyat Indonesia lewat 12 game HTML5 bertema lokal di Teknogames. Berkeliling Malioboro dan Keraton Yogyakarta di Becak Drift, melesat ke Pantai Kuta dan Bromo di Nusantara Runner, menumpuk batu andesit Candi Borobudur di Candi Stacker, hingga mengemudikan kapal penyeberangan Selat Sunda rute Merak-Bakauheni.",
+      "Nikmati pula adu layangan bebean Pantai Sanur Bali di Layangan Sanur, menangkap buah tropis dengan perahu jukung Sungai Martapura Banjarmasin di Pasar Terapung, meracik Kopi Klotok dan menjaga gerobak di Angkringan Game, menggabungkan buah khas di Buah Nusantara Merge, mengungkap mitos Harimau Cindaku dari Kerinci Sumatra di CAHIK, serta merasakan atmosfer stadion nasional lewat Garuda Penalty dan Smash Badminton Istora Senayan.",
+    ],
+    highlights: ["12 Game Tema Lokal Indonesia", "Ikon Kota & Budaya Daerah", "Gratis di Browser HP & PC"],
   },
   arcade: {
     kicker: "Uji Kecepatan Refleks",
@@ -1340,10 +1349,19 @@ const CATEGORY_EDITORIAL_EN: Record<GameCategory, CategoryEditorialContent> = {
     kicker: "Play Together in Browser",
     title: "Free Online Multiplayer & Party Browser Games",
     paragraphs: [
-      "Play free online multiplayer and local 2-player games with friends directly in your browser—featuring Werewolf, Undercover, CAHIK Cindaku Arena, Garuda Penalty, and Smash Badminton.",
+      "Play free online multiplayer, strategy, and local 2-player games with friends directly in your browser—featuring Werewolf, Undercover, CAHIK Cindaku Arena, Tekno Chess (6-digit online room codes and local 2P), Garuda Penalty, and Smash Badminton.",
       "Share a room code over Discord or pass one device around with zero app downloads required.",
     ],
-    highlights: ["Online Rooms & 2P Duels", "Discord-Friendly Party Games", "Zero Installation"],
+    highlights: ["Online Rooms & 2P Duels", "Room Codes & Pass-and-Play", "Zero Installation"],
+  },
+  "game-nusantara": {
+    kicker: "Indonesian Culture & Landmarks",
+    title: "Indonesian-Themed Browser Games Collection",
+    paragraphs: [
+      "Explore iconic destinations, folklore, and street food from across Indonesia in 12 locally inspired HTML5 games—from drifting past Malioboro and the Yogyakarta Palace in Becak Drift, running to Bromo and Kuta Beach in Nusantara Runner, stacking Borobudur stone blocks in Candi Stacker, to navigating the Merak-Bakauheni Sunda Strait ferry crossing.",
+      "Duel bebean kites on Sanur Beach in Bali, paddle a Martapura River jukung boat in Banjarmasin's Pasar Terapung, brew Kopi Klotok and defend a night market cart in Angkringan Game, merge tropical fruits in Buah Nusantara Merge, uncover the Cindaku legend of Kerinci Sumatra in CAHIK, and compete in national-arena sports with Garuda Penalty and Smash Badminton at Istora Senayan.",
+    ],
+    highlights: ["12 Indonesian Local Titles", "Iconic Regions & Folklore", "Free on Mobile & Desktop"],
   },
   arcade: {
     kicker: "Fast Reflex Loops",

@@ -747,6 +747,12 @@ aside[aria-label="Iklan Bawah Layar"] div.border-dashed[class*="bg-white"] [clas
   --category-icon-on-dark: #fda4af;
 }
 
+.category-icon-game-nusantara {
+  --category-icon-light: #b91c1c;
+  --category-icon-dark: #fda4af;
+  --category-icon-on-dark: #fda4af;
+}
+
 .category-icon {
   color: var(--category-icon-light);
 }
