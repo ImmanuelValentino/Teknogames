@@ -12,6 +12,19 @@ Dokumen ini mencatat seluruh riwayat pembaruan, perbaikan bug, penambahan fitur,
 
 
 
+## [3.24.0] - 2026-12-25
+### Fixed & Improved (Mobile UX Tekno Tetris & Kompatibilitas Safari iOS / In-App Webview)
+- **Kontainer Iframe & Fullscreen Fallback ([src/components/game/GameFrame.tsx](src/components/game/GameFrame.tsx)):**
+  - Memperbarui tinggi kontainer iframe mobile memakai `h-[min(78dvh,660px)] min-h-[540px]` (`sm:h-[580px] md:h-[620px]`), `overscroll-contain`, dan `touch-manipulation`.
+  - Menambahkan CSS pseudo-fullscreen fallback (`fixed inset-0 z-[100] h-[100dvh] w-screen`) + tombol keluar layar penuh untuk Safari iOS dan In-App Webview yang tidak mendukung `Element.requestFullscreen()` pada `<div>`.
+- **Layout Mobile & Touch UX Tekno Tetris ([public/games/tetris/index.html](public/games/tetris/index.html)):**
+  - Mencegah overflow `.arena` dan `.side-col`, menyesuaikan tinggi `nextCanvas` & `holdCanvas` secara dinamis di layar mobile (3 piece `NEXT` ringkas), sehingga 0 overlap dengan tombol Audio/Pause maupun tombol virtual `180`, dan ukuran papan di `390x844` meningkat dari `164x324px` menjadi `204x404px`.
+  - Menampilkan panduan **Kontrol Sentuh** secara otomatis pada layar awal untuk perangkat touch/mobile, menambahkan `100dvh`, `overscroll-behavior: none`, `touch-action: none`, `AudioContext` unlock pada gestur sentuh pertama, `{ passive: false }` pada gestur papan, dan binding `pointerdown` pada tombol kontrol virtual.
+- **Kompatibilitas Safari iOS & Webview Tekno Memory ([public/games/tekno-memory/index.html](public/games/tekno-memory/index.html)):**
+  - Membungkus seluruh akses `localStorage` (`safeGetStorage`/`safeSetStorage`) dan `AudioContext` dengan `try/catch` agar tidak crash `SecurityError` di In-App Webview.
+  - Mengubah `#hud` dari `position: absolute` ke flex header normal (`100dvh`) agar bebas tabrakan dengan `#grid-container`, menambahkan `touch-action: manipulation` + `overscroll-behavior: none`, dan mengganti flip 3D `rotateY(180deg)` menjadi transisi 2D stabil anti-blank di Safari iOS.
+  - Teruji pada viewport `390x844` di instance Chrome headless terisolasi (0 overlap, 0 horizontal overflow, 0 page error); dokumen SDD tercatat di `docs/specs/mobile-ux-safari-webview/`.
+
 ## [3.23.0] - 2026-12-25
 ### Changed & Added (Perbaikan SEO Teknis & Tracking GA4 Key Events)
 - **H1 Beranda & Meta Description Dinamis ([src/lib/i18n/dictionaries.ts](src/lib/i18n/dictionaries.ts), [src/components/game/GameHero.tsx](src/components/game/GameHero.tsx), [src/lib/site.ts](src/lib/site.ts), [src/app/layout.tsx](src/app/layout.tsx), [src/app/page.tsx](src/app/page.tsx), [src/app/play/[slug]/page.tsx](src/app/play/[slug]/page.tsx), [src/app/category/[category]/page.tsx](src/app/category/[category]/page.tsx)):**

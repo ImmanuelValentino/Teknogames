@@ -1,3 +1,13 @@
+### 2026-12-25 - Tekno Tetris & Tekno Memory (Mobile UX & Safari iOS / Webview Compatibility)
+- **Folder Game:** `public/games/tetris`, `public/games/tekno-memory`
+- **Deskripsi:** Perbaikan tata letak mobile Tekno Tetris (`390x844`) agar 0 overlap antara kotak NEXT/COMBO dengan tombol Audio/Pause & tombol virtual 180 (papan meningkat ke `204x404px`), panduan kontrol sentuh otomatis di layar awal mobile, serta perbaikan kompatibilitas Safari iOS & In-App Webview (`100dvh`, `overscroll-behavior: none`, `touch-action`, `AudioContext` unlock, `try/catch` `localStorage`, flex HUD, dan transisi kartu 2D anti-blank pada Tekno Memory).
+- **Fitur Utama:**
+  - [x] Responsif Mobile `390x844` (0 Overlap, 0 Horizontal Overflow, Teruji di Chrome Headless Terisolasi)
+  - [x] Panduan Kontrol Sentuh Dinamis & `pointerdown` Tanpa Delay pada Tekno Tetris
+  - [x] Anti-Crash `localStorage` & `AudioContext` Unlock untuk Safari iOS & In-App Webview
+- **Status Akhir:** READY
+- **Dibuat oleh:** AI Agent
+
 ### 2026-12-09 - Undercover: Classified Dossier (Hotfix Multiplayer Mr. White & Voting)
 - **Folder Game:** public/games/undercover
 - **Perbaikan:** Guard render per-fase (`lastMrWhiteKey`, `lastVotingKey`, dll.), deadline lokal anti-clock-skew, Host-only timeout dengan grace period 4s, dukungan Enter, catch-up sync saat `SUBSCRIBED`, dan `.maybeSingle()` bebas HTTP 406; lulus simulasi E2E 5 instance Chrome terisolasi (Ronde 1 eliminasi & tebakan Mr. White -> Ronde 2 voting -> eliminasi Undercover -> Game Over) dengan 0 error.

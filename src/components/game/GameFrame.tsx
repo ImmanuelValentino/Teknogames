@@ -48,6 +48,7 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const hasTrackedStartRef = useRef(false);
   const [isFullscreen, setIsFullscreen] = useState(false);
+  const [isPseudoFullscreen, setIsPseudoFullscreen] = useState(false);
   const [isFavorite, setIsFavorite] = useState(false);
   const [showToast, setShowToast] = useState(false);
   const [toastMessage, setToastMessage] = useState("");
@@ -102,11 +103,23 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
 
   useEffect(() => {
     const handleFullscreenChange = () => {
-      setIsFullscreen(!!document.fullscreenElement);
+      const nativeFs = !!document.fullscreenElement;
+      setIsFullscreen(nativeFs);
+      if (!nativeFs) setIsPseudoFullscreen(false);
     };
     document.addEventListener("fullscreenchange", handleFullscreenChange);
     return () => document.removeEventListener("fullscreenchange", handleFullscreenChange);
   }, []);
+
+  // Lock body scroll saat pseudo-fullscreen aktif (Safari iOS / Webview fallback)
+  useEffect(() => {
+    if (!isPseudoFullscreen) return;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    return () => {
+      document.body.style.overflow = prevOverflow;
+    };
+  }, [isPseudoFullscreen]);
 
   const syncIframeLanguage = React.useCallback(
     (targetLang: "id" | "en") => {
@@ -134,12 +147,35 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
     setTimeout(() => setShowToast(false), 2000);
   };
 
+  const isAnyFullscreen = isFullscreen || isPseudoFullscreen;
+
   const handleFullscreen = () => {
     if (!containerRef.current) return;
+    if (isPseudoFullscreen) {
+      setIsPseudoFullscreen(false);
+      return;
+    }
     if (!document.fullscreenElement) {
-      containerRef.current.requestFullscreen().catch(() => {});
+      const el = containerRef.current as HTMLDivElement & {
+        webkitRequestFullscreen?: () => Promise<void> | void;
+      };
+      if (typeof el.requestFullscreen === "function") {
+        el.requestFullscreen().catch(() => {
+          setIsPseudoFullscreen(true);
+        });
+      } else if (typeof el.webkitRequestFullscreen === "function") {
+        try {
+          el.webkitRequestFullscreen();
+        } catch {
+          setIsPseudoFullscreen(true);
+        }
+      } else {
+        setIsPseudoFullscreen(true);
+      }
     } else {
-      document.exitFullscreen().catch(() => {});
+      document.exitFullscreen().catch(() => {
+        setIsPseudoFullscreen(false);
+      });
     }
   };
 
@@ -187,10 +223,25 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
         suppressHydrationWarning
         data-grammarly-skip="true"
         data-enable-grammarly="false"
-        className={`relative w-full rounded-2xl overflow-hidden bg-black/60 border border-white/10 shadow-lg transition-all ${
-          isFullscreen ? "h-screen rounded-none" : "h-[450px] sm:h-[540px] md:h-[600px]"
+        className={`relative w-full overflow-hidden bg-black/60 border border-white/10 shadow-lg transition-all overscroll-contain touch-manipulation ${
+          isPseudoFullscreen
+            ? "fixed inset-0 z-[100] h-[100dvh] w-screen rounded-none border-0 bg-black"
+            : isFullscreen
+              ? "h-[100dvh] rounded-none border-0"
+              : "rounded-2xl h-[min(78dvh,660px)] min-h-[540px] sm:h-[580px] md:h-[620px]"
         }`}
       >
+        {isPseudoFullscreen && (
+          <button
+            type="button"
+            onClick={() => setIsPseudoFullscreen(false)}
+            aria-label={t.play.exitFullscreen}
+            className="absolute top-3 right-3 z-40 inline-flex min-h-10 items-center gap-1.5 rounded-full border border-white/25 bg-black/75 px-3 py-1.5 text-xs font-semibold text-white shadow-lg backdrop-blur-sm cursor-pointer"
+          >
+            <Minimize className="w-3.5 h-3.5" />
+            <span>{t.play.exitFullscreen}</span>
+          </button>
+        )}
         <iframe
           ref={iframeRef}
           src={gameSrc}
@@ -315,10 +366,10 @@ export default function GameFrame({ game, onOpenLeaderboard }: GameFrameProps) {
           <button
             type="button"
             onClick={handleFullscreen}
-            aria-label={isFullscreen ? t.play.exitFullscreen : t.play.fullscreen}
+            aria-label={isAnyFullscreen ? t.play.exitFullscreen : t.play.fullscreen}
             className="min-h-11 min-w-11 px-3.5 py-2 rounded-xl btn-primary-clean text-xs font-semibold flex items-center gap-1.5 cursor-pointer"
           >
-            {isFullscreen ? (
+            {isAnyFullscreen ? (
               <>
                 <Minimize className="w-4 h-4" />
                 <span className="hidden sm:inline">{t.play.exitFullscreen}</span>
